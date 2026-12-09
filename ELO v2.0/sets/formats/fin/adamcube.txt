@@ -260,3 +260,19 @@
 1,1,Boros,Maxime
 0,2,Sultai,Eric K
 0,2,Izzet,Nathan
+2,0,Azorius,Noah
+2,0,Naya,Kent
+1,1,Orzhov,An
+1,1,Izzet,David K
+1,1,Rakdos,Luke
+1,1,Izzet,Jim
+0,2,Sultai,Tony
+0,2,Sultai,Nathan
+2,0,Selesnya,Nathan
+2,0,Sultai,Adam S
+1,1,Orzhov,Travis
+1,1,Azorius,Tony
+1,1,Izzet,An
+1,1,Jeskai,Matt Y
+0,2,Selesnya,Mark
+0,2,Jeskai,Luke

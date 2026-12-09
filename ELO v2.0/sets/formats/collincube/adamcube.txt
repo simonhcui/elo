@@ -88,3 +88,13 @@
 1,1,Simic,Thana
 0,2,Rakdos,Luke
 0,2,Temur,Eric K
+2,0,Esper,Tony
+2,0,4c no black,Noah
+1,1,Boros,Nathan
+1,1,Simic,Clayton
+1,1,Jund,Collin
+1,1,Dimir,David K
+1,1,Azorius,Jim
+1,1,Izzet,Felix
+0,2,Rakdos,Kelvin
+0,2,Orzhov,Adam S

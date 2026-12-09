@@ -84,3 +84,15 @@
 1,1,5c,Nathan
 0,2,Orzhov,Noah
 0,2,Abzan,Luke
+2,0,Jeskai,Eric K
+2,0,Orzhov,Thana
+1,1,Temur,Simon
+1,1,Golgari,Andre
+0,2,Temur,Jackson
+0,2,5c,Nathan
+2,0,Boros,Eric K
+2,0,Orzhov,Thana
+1,1,Abzan,David K
+1,1,4c no red,Noah
+0,2,Mardu,Jackson
+0,2,Izzet,Nathan
