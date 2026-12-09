@@ -1,0 +1,331 @@
+4th Edition
+Forest (B)	4 NM @ $0.09	$0.36
+Forest (C)	5 NM @ $0.04	$0.20
+Mountain (A)	4 NM @ $0.09	$0.36
+Forest (B)	6 EX @ $0.07	$0.42
+Forest (C)	1 EX @ $0.03	$0.03
+Mountain (A)	4 EX @ $0.07	$0.28
+Plains (C)	1 EX @ $0.04	$0.04
+Forest (B)	1 VG @ $0.06	$0.06
+Forest (C)	1 VG @ $0.03	$0.03
+Mountain (A)	1 VG @ $0.06	$0.06
+ 
+5th Edition
+Forest (B)	2 NM @ $0.09	$0.18
+Forest (C)	4 NM @ $0.09	$0.36
+Forest (D)	5 NM @ $0.25	$1.25
+Island (C)	1 NM @ $0.24	$0.24
+Plains (C)	4 NM @ $0.06	$0.24
+Forest (A)	1 EX @ $0.06	$0.06
+Forest (B)	1 EX @ $0.07	$0.07
+Island (C)	1 EX @ $0.19	$0.19
+Mountain (B)	3 EX @ $0.07	$0.21
+Plains (C)	1 EX @ $0.05	$0.05
+Plains (D)	2 EX @ $0.09	$0.18
+ 
+9th Edition
+Swamp (341 C)	4 NM @ $0.08	$0.32
+Swamp (341 C)	1 EX @ $0.06	$0.06
+ 
+2011 Core Set
+Doom Blade	1 NM @ $0.03	$0.03
+Doom Blade	3 EX @ $0.02	$0.06
+ 
+2012 Core Set
+Pentavite Token	1 NM @ $0.05	$0.05
+Pentavite Token	1 EX @ $0.04	$0.04
+ 
+Adventures in the Forgotten Realms Foil
+Demilich	1 NM @ $0.15	$0.15
+ 
+Aether Revolt
+Battle at the Bridge	1 NM @ $0.03	$0.03
+Metallic Rebuke	4 NM @ $0.04	$0.16
+Whir of Invention	1 EX @ $3.60	$3.60
+ 
+Aetherdrift Foil
+Agonasaur Rex	1 NM @ $0.38	$0.38
+ 
+Aetherdrift
+Country Roads	1 NM @ $0.03	$0.03
+Foul Roads	2 NM @ $0.03	$0.06
+Guardian Sunmare	1 NM @ $0.05	$0.05
+Marauding Mako	1 NM @ $0.09	$0.09
+Perilous Snare	1 NM @ $0.06	$0.06
+Reef Roads	2 NM @ $0.01	$0.02
+Vnwxt, Verbose Host	1 NM @ $0.33	$0.33
+ 
+Aetherdrift Commander Decks Variants
+Aetherflux Conduit (0033 - Extended Art)	1 NM @ $0.11	$0.11
+Prophet of the Scarab (0025 - Extended Art)	2 NM @ $0.09	$0.18
+ 
+Aetherdrift Variants Foil
+District Mascot (0344 - Borderless)	1 NM @ $0.38	$0.38
+ 
+Aetherdrift Variants
+Aatchik, Emerald Radian (0360 - Borderless)	1 NM @ $0.08	$0.08
+Caradora, Heart of Alacria (0362 - Borderless)	1 NM @ $0.03	$0.03
+Daretti, Rocketeer Engineer (0358 - Borderless)	1 NM @ $0.05	$0.05
+Possession Engine (0302 - Borderless)	1 NM @ $0.04	$0.04
+ 
+Commander 2019
+Prairie Stream	1 NM @ $0.03	$0.03
+ 
+Commander Legends
+Preordain	2 NM @ $0.30	$0.60
+ 
+Commander Legends: Battle for Baldur's Gate
+Cliffgate	1 NM @ $0.24	$0.24
+Guildsworn Prowler	2 NM @ $0.01	$0.02
+ 
+Commander Legends: Battle for Baldur's Gate Variants Foil
+Mahadi, Emporium Master (Showcase)	1 NM @ $0.75	$0.75
+ 
+Commander Legends: Battle for Baldur's Gate Variants
+Stick Together (Extended Art)	1 NM @ $0.03	$0.03
+ 
+Commander Masters
+Kodama's Reach	1 NM @ $1.75	$1.75
+ 
+Core Set 2019
+Emblem (Ajani)	1 NM @ $0.05	$0.05
+Reclamation Sage	1 NM @ $0.03	$0.03
+ 
+Core Set 2020
+Chandra's Regulator	1 NM @ $0.03	$0.03
+ 
+Dominaria United
+Serra Redeemer	1 NM @ $0.04	$0.04
+Squee, Dubious Monarch	1 NM @ $0.40	$0.40
+ 
+Duskmourn: House of Horror
+Ethereal Armor	1 NM @ $0.09	$0.09
+Horrid Vigor	1 NM @ $0.01	$0.01
+Plains (0272)	1 NM @ $0.32	$0.32
+ 
+Edge of Eternities
+Lumen-Class Frigate	1 NM @ $0.09	$0.09
+ 
+Edge of Eternities Variants Foil
+Possibility Technician (0295 - Borderless)	1 NM @ $0.12	$0.12
+ 
+Final Fantasy
+Black Mage's Rod	1 NM @ $0.02	$0.02
+Plains (0295)	1 NM @ $0.04	$0.04
+ 
+Foundations Foil
+Kiora, the Rising Tide	1 NM @ $0.16	$0.16
+ 
+Foundations
+Consuming Aberration	1 NM @ $0.04	$0.04
+Kykar, Zephyr Awakener	1 NM @ $0.25	$0.25
+Time Stop	1 NM @ $0.03	$0.03
+ 
+Guilds of Ravnica
+Deafening Clarion	1 NM @ $0.04	$0.04
+Omnispell Adept	1 NM @ $0.03	$0.03
+ 
+Innistrad Remastered Foil
+Angelfire Ignition	1 NM @ $0.45	$0.45
+Hopeful Initiate	1 NM @ $0.45	$0.45
+ 
+Innistrad Remastered
+Angelfire Ignition	1 NM @ $0.33	$0.33
+Invasion of Innistrad	1 NM @ $0.25	$0.25
+Young Wolf	1 NM @ $0.01	$0.01
+ 
+Innistrad Remastered Variants
+Mountain (0295 - Retro Frame)	1 NM @ $0.10	$0.10
+Young Wolf (0425 - Retro Frame)	1 NM @ $0.08	$0.08
+ 
+Innistrad: Crimson Vow
+Mountain (274)	1 NM @ $0.15	$0.15
+Plains (269)	1 NM @ $0.06	$0.06
+ 
+Innistrad: Crimson Vow Variants Foil
+Creepy Puppeteer (Extended Art)	1 NM @ $0.16	$0.16
+ 
+Innistrad: Midnight Hunt
+DFC Helper Card (1)	1 NM @ $0.04	$0.04
+ 
+Jumpstart
+Swamp (057)	1 NM @ $0.03	$0.03
+Swamp (060)	1 NM @ $0.11	$0.11
+ 
+Kamigawa: Neon Dynasty
+Go-Shintai of Hidden Cruelty	1 NM @ $0.01	$0.01
+ 
+Kamigawa: Neon Dynasty Variants
+Selfless Samurai (Showcase)	1 NM @ $0.02	$0.02
+ 
+Khans of Tarkir
+Goblinslide	1 NM @ $0.01	$0.01
+Kheru Lich Lord	1 NM @ $0.04	$0.04
+ 
+March of the Machine Foil
+Kraken Token	1 NM @ $0.10	$0.10
+ 
+March of the Machine
+Pile On	1 NM @ $0.06	$0.06
+ 
+March of the Machine Variants
+Glissa, Herald of Predation (0308 - Borderless)	1 NM @ $0.08	$0.08
+ 
+Marvel Super Heroes Eternal-Legal
+Swordsman's Steel	1 NM @ $9.50	$9.50
+ 
+Modern Horizons
+Segovian Angel	1 NM @ $0.02	$0.02
+Wall of Blossoms	1 NM @ $0.06	$0.06
+ 
+Modern Horizons 2
+Arcus Acolyte	1 NM @ $0.01	$0.01
+Seal of Cleansing	1 NM @ $0.02	$0.02
+Yusri, Fortune's Flame	1 NM @ $0.03	$0.03
+ 
+Modern Horizons 2 Variants
+Blazing Rootwalla (Retro Frame)	1 NM @ $0.01	$0.01
+ 
+Modern Horizons 3
+Accursed Marauder	1 NM @ $0.17	$0.17
+Crabomination	1 NM @ $0.09	$0.09
+Grim Servant	1 NM @ $0.02	$0.02
+ 
+Murders at Karlov Manor
+Illicit Masquerade	1 NM @ $0.03	$0.03
+ 
+Murders at Karlov Manor Commander Decks Variants
+Eye of Duskmantle (Extended Art)	1 NM @ $0.24	$0.24
+ 
+Mystery Booster/The List
+Accorder Paladin (Mirrodin Besieged)	1 NM @ $0.02	$0.02
+Curse of Verbosity (Commander 2017)	1 NM @ $0.33	$0.33
+Flickerwisp (Eventide)	1 NM @ $0.32	$0.32
+Island (Jumpstart - 050)	1 NM @ $0.65	$0.65
+Khalni Garden (Duel Decks: Nissa vs. Ob Nixilis)	1 NM @ $0.40	$0.40
+Spirited Companion (Kamigawa: Neon Dynasty)	1 NM @ $0.04	$0.04
+Vampiric Link (Planar Chaos)	1 NM @ $0.40	$0.40
+ 
+Onslaught
+Island (336 B)	3 NM @ $0.08	$0.24
+Island (337 C)	2 NM @ $0.08	$0.16
+ 
+Outlaws of Thunder Junction
+Harrier Strix	2 NM @ $0.03	$0.06
+Hell to Pay	1 NM @ $0.30	$0.30
+Island (0273)	1 NM @ $0.09	$0.09
+One Last Job	1 NM @ $0.03	$0.03
+Pitiless Carnage	1 NM @ $0.04	$0.04
+Reckless Lackey	1 NM @ $0.02	$0.02
+Sandstorm Verge	2 NM @ $0.02	$0.04
+Snakeskin Veil	1 NM @ $0.05	$0.05
+Wylie Duke, Atiin Hero	1 NM @ $0.04	$0.04
+ 
+Outlaws of Thunder Junction Commander Decks Variants
+Dead Before Sunrise (0062 - Extended Art)	1 NM @ $0.08	$0.08
+ 
+Outlaws of Thunder Junction The Big Score Foil
+Greed's Gambit (0073 - Extended Art)	1 NM @ $1.80	$1.80
+ 
+Phyrexia: All Will Be One
+Vraska, Betrayal's Sting	1 NM @ $2.75	$2.75
+ 
+Promotional
+Arcane Signet (Commander's Bundle Promo)	2 NM @ $2.05	$4.10
+Deadeye Navigator (Release Foil)	1 NM @ $1.00	$1.00
+Flawless Maneuver (Commander's Bundle Promo)	1 NM @ $11.50	$11.50
+Frodo, Sauron's Bane (Bundle Foil)	1 NM @ $0.03	$0.03
+Obscuring Haze (Commander's Bundle Promo)	2 NM @ $7.25	$14.50
+Sol Ring (Commander's Bundle Promo)	2 NM @ $4.20	$8.40
+Swiftfoot Boots (Commander's Bundle Promo)	2 NM @ $1.00	$2.00
+ 
+Ravnica Allegiance
+Frog Lizard Token	1 NM @ $0.02	$0.02
+Plaza of Harmony	1 NM @ $0.11	$0.11
+Zombie Token	1 NM @ $0.02	$0.02
+Ooze Token	1 EX @ $0.04	$0.04
+ 
+Streets of New Capenna
+Glittering Stockpile	1 NM @ $0.08	$0.08
+Tainted Indulgence	1 NM @ $0.01	$0.01
+ 
+Tarkir: Dragonstorm Foil
+Plains (0272)	1 NM @ $0.12	$0.12
+Tempest Hawk	1 NM @ $1.80	$1.80
+Venerated Stormsinger	1 NM @ $0.10	$0.10
+ 
+Tarkir: Dragonstorm
+Auroral Procession	1 NM @ $0.10	$0.10
+Mardu Siegebreaker	1 NM @ $0.06	$0.06
+Sandsteppe Citadel	1 NM @ $0.05	$0.05
+Temur Battlecrier	1 NM @ $0.30	$0.30
+ 
+Tarkir: Dragonstorm Variants Foil
+Sarkhan, Dragon Ascendant (0302 - Showcase)	1 NM @ $0.90	$0.90
+The Sibsig Ceremony (0340 - Borderless)	1 NM @ $0.75	$0.75
+ 
+The Brothers' War Foil
+Bear Token	1 NM @ $0.15	$0.15
+Powerstone Token	3 NM @ $0.08	$0.24
+Powerstone Token	6 EX @ $0.06	$0.36
+Powerstone Token	1 VG @ $0.04	$0.04
+ 
+The Brothers' War Commander Decks Variants
+Disciple of Caelus Nin (Extended Art)	2 NM @ $0.03	$0.06
+ 
+The Brothers' War Retro Artifacts
+Quicksilver Amulet	1 NM @ $1.15	$1.15
+ 
+The Hobbit
+Bilbo, Thief in the Night	1 NM @ $3.80	$3.80
+Elrond, Moon-Reader	1 NM @ $0.19	$0.19
+ 
+The Lord of the Rings: Tales of Middle-earth Commander Decks Variants
+Boromir, Gondor's Hope (Extended Art)	1 NM @ $0.33	$0.33
+ 
+The Lord of the Rings: Tales of Middle-earth Variants
+Isildur's Fateful Strike (0356 - Extended Art)	1 NM @ $0.05	$0.05
+ 
+The Lost Caverns of Ixalan Foil
+Captain Storm, Cosmium Raider	1 NM @ $0.10	$0.10
+Pugnacious Hammerskull	1 NM @ $0.10	$0.10
+Tarrian's Soulcleaver	1 NM @ $1.80	$1.80
+ 
+The Lost Caverns of Ixalan Commander Decks Variants
+Admiral Brass, Unsinkable (0025 - Extended Art)	1 NM @ $0.15	$0.15
+ 
+The Lost Caverns of Ixalan Variants
+Restless Reef (0349 - Borderless)	1 NM @ $1.00	$1.00
+ 
+Theros Beyond Death
+Temple of Abandon	1 NM @ $0.08	$0.08
+ 
+Universes Beyond: Assassin's Creed Foil
+Jacob Frye	1 NM @ $0.16	$0.16
+ 
+Universes Beyond: Doctor Who Foil
+Talisman of Indulgence (0252 - Traditional Foil)	1 NM @ $4.95	$4.95
+ 
+Wilds of Eldraine
+Crystal Grotto	1 NM @ $0.11	$0.11
+Greta, Sweettooth Scourge	2 NM @ $0.05	$0.10
+Mountain (0265)	3 NM @ $0.07	$0.21
+Ruby, Daring Tracker	2 NM @ $0.04	$0.08
+Two-Headed Hunter	3 NM @ $0.01	$0.03
+ 
+Amonkhet
+Cascading Cataracts	1 EX @ $1.08	$1.08
+ 
+Champions of Kamigawa
+Forest (306 D)	1 EX @ $0.06	$0.06
+Island (292 B)	5 EX @ $0.03	$0.15
+Island (292 B)	1 VG @ $0.03	$0.03
+ 
+Mercadian Masques
+Swamp (341 C)	1 EX @ $0.06	$0.06
+ 
+Mirrodin
+Plains (287 A)	1 EX @ $0.02	$0.02
+ 
+Return to Ravnica
+Rakdos, Lord of Riots	1 VG @ $0.91	$0.91
