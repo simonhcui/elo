@@ -5,8 +5,15 @@ Thana,Nathan,3,2
 Thana,David K,4,1
 Simon,Adam,2,3
 
+Nathan,Clayton,3,2,11-24-2026
+Nathan,Clayton,2,3,11-24-2026
+
 Collin,Adam,3,2,12-3-2026
 Felix,Luke,2,3
 Felix,Luke,2,2
 Luke,Felix,3,1
 Luke,Nathan,3,0
+
+Nathan,Felix,2,3,12-10-2026
+Collin,Luke,5,0
+Nathan,Luke,1,2
