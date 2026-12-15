@@ -1,0 +1,2963 @@
+Jesse Luong,Alan,0,TLA,1-1-2026
+Adam S,Collin,0
+Eric K,Noah,1
+Clayton,Bastion,1
+Eric K,Alan,0
+Noah,Jesse Luong,1
+Adam S,Bastion,0
+Collin,Clayton,0
+
+Travis,Jacob,0,Chaos,1-1-2026
+Nick D,Stephen,1
+Luis,Aaron,1
+David E,Walski,0
+Kevin S,Thana,0
+Jacob,Walski,1
+Luis,Thana,0
+Travis,Kevin S,0
+Stephen,David E,1
+Aaron,Nick D,0
+
+Travis,Stephen,0,Chaos,1-1-2026
+Adam S,Frank,1
+Marco,Kevin S,0
+Walski,Luis,1
+Marco,Travis,0
+Kevin S,Stephen,1
+Luis,Frank,1
+Walski,Adam S,1
+
+Luke,Hamzah,1,MB2,1-1-2026
+Alan,Noah,0
+Thana,Jacob,1
+Nick D,Clayton,0
+Collin,Eric K,0
+Luke,Eric K,0
+Hamzah,Nick D,1
+Collin,Thana,1
+Clayton,Noah,0
+Alan,Jacob,1
+
+Jacob,Wesley,1,Chaos,1-1-2026
+Walski,Thana,1
+Nick D,Andrew D,1
+Stephen,Luis,1
+Marco,Kevin S,0
+Jacob,Kevin S,0
+Marco,Stephen,0
+Andrew D,Luis,0
+Walski,Nick D,0
+Wesley,Thana,0
+
+Luke,Adam S,0,Collin Cube,1-1-2026
+Alan,Eric K,0
+David O,Collin,1
+Noah,Clayton,1
+Noah,Eric K,0
+Clayton,Alan,0
+David O,Adam S,0
+Collin,Luke,0
+
+Walski,Marco,1,Chaos,1-1-2026
+John C,Andrew D,1
+Thana,Wesley,1
+Walski,Thana,1
+Marco,John C,0
+Andrew D,Wesley,1
+
+Aaron,Marco,1,Chaos,1-8-2026
+Luke,Jacob,1
+Kevin S,Walski,0
+John C,Wesley,1
+Tony,Chris A,0
+Wesley,Marco,0
+Aaron,Chris A,1
+Walski,John C,1
+Jacob,Kevin S,0
+Tony,Luke,0
+
+Adam S,Simon,0,TLA,1-8-2026
+Charles,Noah,0
+Collin,Matt Y,0
+Clayton,Mike,1
+Clayton,Noah,1
+Mike,Charles,0
+Collin,Adam S,0
+Matt Y,Simon,0
+
+Chris A,Marco,1,Chaos,1-8-2026
+Tony,Walski,0
+Kevin S,Luke,0
+Jacob,Wesley,0
+Kevin S,Marco,1
+Luke,Chris A,1
+Walski,Wesley,0
+Jacob,Tony,0
+
+Adam S,Noah,0,DMU,1-8-2026
+John C,Mike,0
+Andrew D,Clayton,0
+Collin,Thana,1
+Andrew D,Adam S,1
+Clayton,Noah,1
+Collin,Mike,1
+Thana,John C,1
+Clayton,Collin,1
+
+Patrick P,Simon,0,Chaos,1-10-2026
+Will,Matt H,1
+Walski,David O,1
+John K,Luis,0
+Walski,Simon,1
+Patrick P,David O,0
+John K,Matt H,1
+Luis,Will,1
+
+Winston,Clayton,0,MB2,1-10-2026
+Chris A,Hamzah,1
+Thana,Zane,0
+Christiaan,Nick D,0
+Chris A,Nick D,0
+Clayton,Zane,1
+Winston,Thana,1
+Hamzah,Christiaan,0
+
+Luis,John K,1,Chaos,1-10-2026
+Matt H,Patrick P,0
+Kevin S,David O,1
+Will,Walski,1
+Luis,Kevin S,1
+John K,David O,0
+Will,Patrick P,1
+Walski,Matt H,1
+
+Winston,Christiaan,1,MB2,1-10-2026
+Thana,Nick D,0
+Simon,Zane,1
+Clayton,Wesley,0
+Simon,Winston,0
+Zane,Christiaan,0
+Wesley,Nick D,0
+Clayton,Thana,1
+
+Collin,Nick D,0,Chaos,1-10-2026
+Kevin S,Will,1
+Walski,Patrick P,1
+Luis,Aaron,1
+Walski,Nick D,0
+Patrick P,Collin,0
+Aaron,Will,1
+Luis,Kevin S,1
+
+Luke,Nick D,0,Chaos,1-10-2026
+Collin,Walski,0
+Patrick P,Luis,1
+Luke,Collin,1
+Nick D,Luis,1
+Patrick P,Walski,0
+
+Matt Y,Wesley,1,FIN,1-10-2026
+Noah,Clayton,1
+Thana,Adam S,0
+Eric K,Brian H,1
+Wesley,Thana,0
+Noah,Eric K,0
+Clayton,Brian H,1
+
+Simon,Brian H,1,MB2,1-10-2026
+Eric K,Clayton,0
+Thana,Noah,1
+Simon,Eric K,0
+Clayton,Noah,1
+Thana,Brian H,0
+Simon,Noah,0
+Thana,Eric K,1
+Clayton,Brian H,0
+
+Luke,Stephen,1,Chaos,1-15-2026
+Mike,Kevin S,1
+Walski,John C,0
+Wesley,Luis,0
+Luke,John C,0
+Mike,Luis,0
+Kevin S,Wesley,1
+
+Collin,Clayton,0,Noah Cube,1-15-2026
+Simon,Adam S,1
+Noah,Tony,1
+Eric K,David O,0
+Collin,Tony,0
+Clayton,Noah,1
+Simon,David O,0
+Adam S,Eric K,0
+
+Thana,Mike,1,Chaos,1-15-2026
+Walski,Wesley,1
+Luis,Luke,1
+John C,Stephen,0
+Kevin S,David O,0
+Luis,David O,0
+Kevin S,Wesley,0
+Luke,Mike,1
+Stephen,Walski,1
+Thana,John C,0
+
+Felix,Hamzah,0,Collin Cube,1-15-2026
+Collin,Tony,1
+Adam S,Clayton,1
+Noah,Eric K,1
+Noah,Collin,1
+Eric K,Tony,0
+Adam S,Hamzah,0
+Clayton,Felix,1
+
+Noah,Collin,0,NEO,1-22-2026
+Luke,Tony,0
+Daniel L,Chris A,0
+Clayton,Eric K,0
+Chris A,Collin,0
+Daniel L,Noah,0
+Luke,Clayton,1
+Tony,Eric K,0
+
+Tony,Thana,1,KHM,1-22-2026
+Noah,Eric K,1
+Luke,Felix,0
+Collin,Clayton,0
+Collin,Eric K,1
+Clayton,Noah,1
+Tony,Felix,1
+Luke,Thana,0
+
+Luke,Chris A,0,FIN,1-29-2026
+Jacob,Clayton,0
+Tony,Matt Y,0
+Eric K,Noah,0
+Jacob,Eric K,0
+Clayton,Noah,1
+Matt Y,Chris A,0
+Tony,Luke,1
+
+David O,Collin,0,RVR,1-29-2026
+Hamzah,Clayton,0
+Tony,Chris A,0
+Noah,Eric K,0
+Tony,David O,1
+Collin,Chris A,0
+Clayton,Eric K,1
+Hamzah,Noah,1
+
+Mike,Nick D,0,MH1,2-5-2026
+Daniel L,Eric K,1
+Stephen,Clayton,0
+Matt Y,Travis,1
+Daniel L,Matt Y,1
+Eric K,Travis,0
+Stephen,Mike,1
+Clayton,Nick D,1 
+
+Thana,Clayton,0,ONE,2-5-2026
+Eric K,Simon,1
+Chris A,Stephen,1
+Nathan,Mike,0
+Eric K,Mike,1
+Simon,Nathan,0
+Clayton,Chris A,1
+Thana,Stephen,1
+Thana,Nathan,0
+
+Tony,Aaron,1,Chaos,2-5-2026
+Frank,Chris A,0
+Marco,Alberto,1
+Marco,Tony,0
+Chris A,Aaron,0
+Alberto,Frank,1
+
+Simon,Grant,0,DFT,2-7-2026
+Jim,David O,0
+Thana,Clayton,1
+Aaron,Chris A,0
+Eric K,Luke,1
+Simon,Luke,0
+Chris A,Thana,0
+Eric K,Jim,1
+Grant,David O,0
+Aaron,Clayton,0
+
+Grant,Clayton,0,MB2,2-7-2026
+Thana,David O,0
+Eric K,Chris A,1
+Simon,Luke,1
+Eric K,Clayton,0
+Chris A,Grant,0
+Simon,David O,0
+Luke,Thana,1
+
+Clayton,Simon,1,FIN,2-12-2026
+Matt Y,Nathan,0
+Travis,Eric K,0
+Jacob,Noah,0
+Travis,Simon,0
+Eric K,Clayton,0
+Noah,Nathan,1
+Jacob,Matt Y,0
+
+Clayton,Eric K,1,KLD/AER,2-12-2026
+Hamzah,Nathan,0
+Grant,Andrew D,0
+Noah,Travis,1
+Clayton,Andrew D,1
+Grant,Eric K,0
+Noah,Nathan,0
+Travis,Hamzah,0
+
+Tony,Aaron,1,Chaos,2-12-2026
+Luke,Walski,1
+Chris A,Stephen,0
+Aaron,Walski,0
+Stephen,Luke,1
+Tony,Chris A,1
+
+Thana,Chris A,0,Chaos,2-12-2026
+Stephen,Walski,1
+Walski,Thana,0
+
+Collin,Grant,1,Noah Cube,2-19-2026
+Jacob,Noah,1
+Clayton,Eric K,1
+Collin,David K,1
+Eric K,Noah,1
+Clayton,Jacob,1
+Grant,Alex M,1
+
+Eric K,Grant,1,Felix Cube,2-19-2026
+Felix,Noah,0
+Clayton,Thana,1
+Collin,Alex M,0
+
+Collin,Nathan,0,DOM,2-26-2026
+Matt Y,Eric K,1
+Clayton,Noah,1
+Charles,Nathan,1
+Matt Y,Clayton,1
+Eric K,Noah,1
+
+Clayton,Thana,0,NEO,2-26-2026
+Adam S,Nathan,0
+Collin,Eric K,1
+Noah,Kevin S,0
+Kevin S,Nathan,0
+Noah,Adam S,1
+Clayton,Eric K,0
+Thana,Collin,1
+
+Jacob,Kevin S,0,Chaos,2-26-2026
+Chris A,Tony,0
+Frank,Stephen,1
+Frank,Tony,0
+Jacob,Stephen,0
+Chris A,Kevin S,1
+
+Chris A,Marco,1,Chaos,2-26-2026
+Alberto,Tony,1
+Stephen,Walski,0
+Chris A,Walski,0
+Alberto,Stephen,0
+Tony,Marco,1
+
+Matt Y,Jim,0,FIN,2-27-2026
+Vincent V,Nathan,1
+Clayton,Eric K,1
+Gavin,Zoe,1
+Noah,Andrew K,1
+Nathan,Andrew K,0
+Clayton,Jim,1
+Zoe,Noah,0
+Vincent V,Gavin,1
+Matt Y,Eric K,0
+Eric K,Vincent V,0
+Clayton,Noah,1
+Andrew K,Matt Y,0
+Zoe,Nathan,0
+
+Kevin S,Luis,0,Chaos,2-28-2026
+Walski,Will,1
+Frank,Patrick P,0
+Frank,Will,1
+Walski,Kevin S,1
+Luis,Patrick P,1
+
+Matt Y,Andrew N,1,MH1,2-28-2026
+Nathan,Clayton,0
+Christiaan,Jesse Luong,0
+Noah,Juwan,0
+Noah,Nathan,1
+Clayton,Juwan,0
+Jesse Luong,Matt Y,1
+Christiaan,Andrew N,0
+
+Nick D,Eric K,1,MB2,2-28-2026
+Stephen,Thana,1
+Matt H,Chris A,1
+Adam S,Collin,0
+Nick D,Matt H,1
+Eric K,Chris A,1
+Stephen,Collin,1
+Thana,Adam S,1
+
+Kevin S,Will,0,Chaos,2-28-2026
+Frank,Walski,0
+Luis,Patrick P,1
+Frank,Patrick P,1
+Luis,Kevin S,1
+Will,Walski,1
+Will,Luis,0
+
+Christiaan,Thana,0,MH1,2-28-2026
+Adam S,Stephen,1
+Nick D,Matt H,0
+Collin,Chris A,1
+Adam S,Collin,0
+Stephen,Chris A,0
+Christiaan,Nick D,0
+Matt H,Thana,0
+
+Juwan,Noah,0,FIN,2-28-2026
+Andrew N,Nathan,0
+Matt Y,Eric K,0
+Clayton,Jesse Luong,1
+Clayton,Nathan,0
+Andrew N,Jesse Luong,0
+Matt Y,Juwan,1
+Eric K,Noah,1
+
+Thana,Nathan,1,Chaos,2-28-2026
+Patrick P,Nick D,0
+Walski,Chris A,1
+Luis,Andrew N,1
+Nick D,Luis,0
+Patrick P,Andrew N,0
+Nathan,Chris A,1
+Thana,Walski,0
+
+Eric K,Adam S,0,Collin Cube,2-28-2026
+Juwan,Clayton,0
+Collin,Felix,0
+Noah,Simon,0
+Collin,Eric K,0
+Felix,Adam S,0
+Simon,Clayton,0
+Noah,Juwan,0
+
+Nathan,Chris A,0,Chaos,2-28-2026
+Thana,Nick D,1
+Patrick P,Walski,1
+Patrick P,Nathan,1
+Walski,Nick D,0
+Thana,Chris A,0
+
+Clayton,Thana,1,Chaos,2-28-2026
+Noah,Nathan,1
+Adam S,Chris A,1
+Collin,Patrick P,1
+Eric K,Walski,0
+Eric K,Chris A,1
+Walski,Collin,1
+Patrick P,Noah,0
+Thana,Nathan,0
+Clayton,Adam S,0
+
+Nathan,Adam S,1,MB2,2-28-2026
+Eric K,Noah,0
+Clayton,Collin,1
+Eric K,Adam S,1
+Clayton,Noah,0
+Nathan,Collin,1
+Clayton,Adam S,0
+Nathan,Noah,0
+Eric K,Collin,0
+
+Aaron,Marco,1,Chaos,3-5-2026
+Collin,Chris A,0
+Stephen,Gavin,1
+Alberto,Walski,1
+Alberto,Chris A,0
+Walski,Collin,1
+Stephen,Aaron,0
+Gavin,Marco,0
+
+Felix,Clayton,0,DSK,3-5-2026
+Jacob,Adam S,1
+Tony,Noah,0
+Matt Y,Nathan,1
+Felix,Tony,1
+Clayton,Noah,0
+Matt Y,Jacob,1
+Nathan,Adam S,1
+
+Clayton,Tony,1,IKO,3-5-2026
+Adam S,Thana,0
+Noah,Stephen,1
+Collin,Nathan,0
+Noah,Clayton,1
+Stephen,Tony,0
+Thana,Nathan,0
+Adam S,Collin,0
+
+Simon,Thana,0,FIN,3-6-2026
+Noah,Nick D,0
+David K,Matt Y,0
+Nathan,Eric K,0
+Andrew K,Clayton,1
+Matt Y,Nathan,1
+Eric K,Andrew K,1
+Nick D,Thana,1
+Clayton,Noah,0
+
+David K,Eric K,1,IKO,3-6-2026
+Thana,Noah,1
+Andrew K,Nick D,1
+Nathan,Clayton,0
+David K,Andrew K,0
+Eric K,Nick D,1
+Thana,Clayton,0
+Noah,Nathan,0
+Clayton,Andrew K,0
+Thana,David K,1
+
+Jacob,Jim,1,Noah Cube,3-12-2026
+Adam S,Eric K,1
+Collin,Nathan,1
+Tony,Noah,1
+Clayton,Grant,0
+Collin,Adam S,0
+Nathan,Jim,1
+Eric K,Clayton,0
+Noah,Grant,1
+
+Thana,Felix,0,Adam Cube,3-12-2026
+Clayton,Adam S,0
+Eric K,Grant,1
+Tony,Nathan,1
+Collin,Noah,1
+Nathan,Thana,1
+Eric K,Collin,1
+Tony,Grant,0
+Adam S,Felix,1
+Noah,Clayton,0
+
+Kevin S,John C,1,Chaos,3-12-2026
+Walski,Daniel L,1
+Marco,Stephen,0
+Alberto,Chris A,1
+Kevin S,Walski,1
+John C,Daniel L,1
+Chris A,Marco,0
+Alberto,Stephen,1
+
+Alberto,Marco,0,Chaos,3-12-2026
+Kevin S,Simon,1
+Walski,John C,0
+Stephen,Chris A,0
+Alberto,Walski,1
+Marco,John C,0
+Kevin S,Chris A,1
+
+Matt Y,Noah,0,FIN,3-13-2026
+Thana,Grace L,0
+Nathan,Clayton,0
+Eric K,David K,1
+Eric K,Grace L,0
+David O,Thana,0
+Matt Y,Nathan,1
+Noah,Clayton,1
+
+Eric K,Clayton,0,OTJ,3-13-2026
+Thana,Simon,0
+Noah,Grace L,1
+Zoe,David K,1
+Thana,David K,1
+Simon,Zoe,1
+Noah,Clayton,1
+Grace L,Eric K,0
+Thana,Eric K,0
+David K,Grace L,0
+Zoe,Clayton,0
+
+Collin,Zane,0,MH1,3-14-2026
+Kevin S,Frank,0
+Luis,Eric K,1
+David K,Walski,1
+Matt Y,Nick D,0
+Collin,Luis,1
+Nick D,David K,1
+Frank,Zane,0
+Kevin S,Matt Y,1
+Eric K,Walski,1
+
+Eric K,Walski,1,MH2,3-14-2026
+Collin,Zane,1
+Matt Y,Luis,0
+David K,Nick D,0
+Frank,Kevin S,1
+Eric K,Collin,0
+Walski,Zane,1
+Frank,David K,1
+Kevin S,Matt Y,1
+Nick D,Luis,0
+
+Thana,Walski,0,Chaos,3-14-2026
+Nick D,David K,1
+Kevin S,Simon,0
+Chris A,Luis,0
+Walski,Simon,1
+Thana,Kevin S,0
+Chris A,David K,1
+Luis,Nick D,0
+
+Juwan,Bastion,0,Adam Cube,3-14-2026
+Nathan,Clayton,0
+Collin,David O,0
+Eric K,Noah,0
+Nathan,Eric K,0
+Clayton,Noah,0
+Collin,Juwan,0
+David O,Bastion,1
+Clayton,Bastion,1
+Noah,David O,1
+Eric K,Juwan,1
+Nathan,Collin,1
+
+Walski,Chris A,0,Chaos,3-14-2026
+Luis,Thana,1
+Kevin S,Marco,1
+Walski,Luis,0
+Chris A,Kevin S,1
+Marco,Thana,1
+
+Simon,Nathan,1,Chaos,3-14-2026
+Collin,Clayton,0
+Thana,Walski,0
+Adam S,Chris A,0
+Collin,Adam S,0
+Clayton,Chris A,1
+Simon,Walski,1
+Nathan,Thana,1
+
+Jacob,Grant,1,WAR,3-19-2026
+Simon,Noah,0
+Clayton,Eric K,0
+Nathan,David K,1
+Simon,David K,1
+Noah,Nathan,0
+Clayton,Grant,0
+Eric K,Jacob,0
+
+Noah,Clayton,1,NEO,3-19-2026
+Felix,Nathan,0
+Thana,Eric K,1
+Grant,David K,1
+Noah,Thana,1
+Clayton,Eric K,1
+David K,Felix,0
+Grant,Nathan,0
+
+David K,Nathan,0,FIN,3-20-2026
+Jim,Thana,1
+Eric K,Noah,0
+Matt Y,Clayton,1
+Eric K,David K,1
+Noah,Nathan,1
+Matt Y,Jim,1
+Clayton,Thana,1
+
+Thana,Eric K,1,DFT,3-20-2026
+Noah,Simon,1
+David K,Clayton,1
+Nathan,Jim,0
+Thana,David K,1
+Eric K,Clayton,1
+Simon,Nathan,0
+
+Eric K,Simon,0,MOM,3-20-2026
+David K,Nathan,0
+Clayton,Thana,0
+Eric K,Thana,1
+David K,Simon,0
+Clayton,Nathan,1
+Eric K,Nathan,1
+Clayton,Simon,0
+David K,Thana,0
+
+David K,Brian H,0,WOE,3-26-2026
+Grace L,Travis,1
+Clayton,Nathan,0
+Eric K,Noah,1
+Eric K,Grace,0
+Noah,Travis,1
+Clayton,David K,1
+Nathan,Brian H,1
+
+Alberto,Walski,0,Chaos,3-26-2026
+Collin,Marco,1
+Tony,Chris A,0
+Kevin S,Simon,0
+Kevin S,Marco,1
+Simon,Collin,0
+Tony,Alberto,1
+Chris A,Walski,1
+
+Hamzah,Tony,0,Chaos,3-26-2026
+Collin,David K,1
+Thana,Kevin S,0
+Collin,Hamzah,1
+Thana,Tony,0
+Kevin S,David K,1
+
+Grace,Brian H,1,TSR,3-26-2026
+Noah,Travis,1
+Nathan,Eric K,1
+Zane,Clayton,0
+Zane,Travis,1
+Clayton,Noah,0
+Nathan,Grace,0
+Eric K,Brian H,1
+
+Simon,David O,0,Chaos,3-27-2026
+Thana,Clayton,0
+Felix,Andrew K,0
+Nathan,Noah,0
+David K,Eric K,0
+Noah,Eric K,1
+Thana,David O,0
+Simon,David K,1
+Andrew K,Clayton,0
+Felix,Nathan,1
+
+Ken,David O,0,Chaos,3-27-2026
+Noah,Nathan,1
+Thana,Eric K,0
+Felix,David K,1
+Clayton,Andrew K,0
+Clayton,Nathan,1
+Ken,Andrew K,1
+Felix,Noah,0
+David K,Thana,0
+David O,Eric K,0
+
+Jacob,Noah,1,WOE,4-2-2026
+Tony,Eric K,0
+Brian H,Grace,1
+Clayton,Nathan,1
+Tony,Nathan,0
+Eric K,Clayton,0
+Grace,Noah,0
+
+Stephen,Walski,1,Chaos,4-2-2026
+Collin,Aaron,1
+David K,Kevin S,0
+Marco,Daniel L,1
+Aaron,Walski,0
+Stephen,Collin,0
+Marco,Kevin S,0
+Daniel L,David K,0
+
+Grace,Tony,1,SOI/EMN,4-2-2026
+Eric K,Clayton,1
+Collin,Noah,1
+Travis,Nathan,0
+Grace,Collin,1
+Tony,Noah,0
+Eric K,Nathan,0
+Clayton,Travis,1
+
+Simon,Gavin,1,Chaos,4-2-2026
+Kevin S,Thana,0
+Hamzah,David O,0
+David K,Thana,1
+Kevin S,Gavin,0
+Simon,Hamzah,0
+
+Clayton,Noah,1,FIN,4-3-2026
+Thana,Andrew K,1
+Eric K,Brian H,1
+Nathan,Maxime,0
+Maxime,Thana,1
+Eric K,Clayton,0
+Noah,David K,1
+Andrew K,Brian H,1
+Jim,Nathan,1
+
+Simon,Jim,0,OTJ,4-3-2026
+Thana,Brian H,0
+Noah,Nathan,1
+Maxime,Clayton,0
+Andrew K,Eric K,0
+Simon,Maxime,0
+Andrew K,Thana,1
+Eric K,Noah,0
+Brian H,Jim,0
+Clayton,Nathan,1
+
+Nathan,PlaceHolderA,0,BBD,3-28-2026
+Thana,PlaceHolderA,0
+Noah,PlaceHolderA,1
+Eric K,PlaceHolderA,1
+Simon,PlaceHolderA,1
+Meng,PlaceHolderA,1
+Alex M,PlaceHolderA,0
+David O,PlaceHolderA,0
+Simon,PlaceHolderA,1
+Meng,PlaceHolderA,1
+Eric K,PlaceHolderA,0
+Noah,PlaceHolderA,0
+Nathan,PlaceHolderA,0
+Thana,PlaceHolderA,0
+David O,PlaceHolderA,1
+Alex M,PlaceHolderA,1
+Simon,PlaceHolderA,1
+Meng,PlaceHolderA,1
+Nathan,PlaceHolderA,0
+Thana,PlaceHolderA,0
+David O,PlaceHolderA,1
+Alex M,PlaceHolderA,1
+Eric K,PlaceHolderA,0
+Noah,PlaceHolderA,0
+
+Simon,PlaceHolderA,1,BBD,3-28-2026
+Meng,PlaceHolderA,1
+Noah,PlaceHolderA,0
+Eric K,PlaceHolderA,0
+Thana,PlaceHolderA,0
+David O,PlaceHolderA,0
+Clayton,PlaceHolderA,1
+Alex M,PlaceHolderA,1
+Clayton,PlaceHolderA,0
+Alex M,PlaceHolderA,0
+Simon,PlaceHolderA,1
+Meng,PlaceHolderA,1
+Thana,PlaceHolderA,1
+David O,PlaceHolderA,1
+Noah,PlaceHolderA,0
+Eric K,PlaceHolderA,0
+Simon,PlaceHolderA,1
+Meng,PlaceHolderA,1
+David O,PlaceHolderA,0
+Thana,PlaceHolderA,0
+Clayton,PlaceHolderA,0
+Alex M,PlaceHolderA,0
+Eric K,PlaceHolderA,1
+Noah,PlaceHolderA,1
+
+Noah,Eric K,0,Noah Cube,4-4-2026
+Simon,Brian H,1
+Nathan,Clayton,0
+Noah,Clayton,0
+Simon,Eric K,1
+Nathan,Brian H,0
+Simon,Clayton,0
+Noah,Brian H,0
+Nathan,Eric K,0
+
+Collin,Thana,1,MOM,4-4-2026
+Nathan,Jim,1
+Clayton,David K,1
+Collin,Clayton,1
+Thana,Nathan,0
+Jim,David K,1
+
+Walski,Aaron,1,Chaos,4-9-2026
+Stephen,Daniel L,0
+Kevin S,Marco,1
+Chris A,David K,1
+Chris A,Kevin S,0
+David K,Marco,0
+Walski,Daniel L,1
+Aaron,Stephen,1
+
+Jacob,Clayton,0,Collin Cube,4-9-2026
+Grant,David K,0
+Noah,Nathan,0
+Eric K,Collin,1
+Clayton,Nathan,0
+David K,Eric K,1
+Grant,Collin,0
+Jacob,Noah,0
+
+Thana,Walski,1,Chaos,4-9-2026
+David K,Kevin S,0
+Hamzah,Marco,1
+Chris A,Stephen,1
+Thana,Hamzah,1
+Walski,Marco,0
+David K,Stephen,1
+Kevin S,Chris A,0
+
+Collin,Eric K,1,Felix Cube,4-9-2026
+Grant,David K,0
+Nathan,Clayton,0
+Felix,Noah,0
+Grant,Felix,0
+David K,Noah,0
+Collin,Clayton,0
+Eric K,Nathan,1
+
+Nathan,Andrew K,0,FIN,4-10-2026
+Thana,Eric K,1
+Maxime,Jim,0
+Simon,Noah,1
+Jim,Andrew K,1
+Maxime,Nathan,1
+Simon,Thana,1
+Eric K,Noah,0
+
+Andrew K,Jim,1,DSK,4-10-2026
+David K,Noah,0
+Maxime,Eric K,0
+Thana,Nathan,0
+Maxime,Jim,0
+Eric K,Andrew K,0
+Thana,David K,1
+Nathan,Noah,1
+
+Eric K,David O,1,MB2,4-11-2026
+Thana,Collin,0
+Patrick H,Chris A,0
+Nathan,Noah,0
+Thana,Nathan,0
+Collin,Noah,1
+Chris A,Eric K,0
+Patrick H,David O,0
+
+Nick D,David K,1,MH1,4-11-2026
+Juwan,Jesse Luong,0
+Stephen,Grace,1
+Nick C,Ana,0
+Nick C,Juwan,1
+Ana,Jesse Luong,1
+Stephen,Nick D,1
+Grace,David O,0
+
+Luis,Patrick P,1,Chaos,4-11-2026
+Kevin S,Rob,0
+Walski,Frank,0
+Matt H,Will,1
+Walski,Patrick P,1
+Frank,Luis,0
+Kevin S,Will,1
+Rob,Matt H,1
+
+Patrick P,Walski,1,Chaos,4-11-2026
+Will,Matt H,0
+Kevin S,Rob,0
+Luis,Frank,0
+Patrick P,Rob,0
+Walski,Kevin S,0
+Will,Luis,0
+Matt H,Frank,1
+
+Jesse Luong,Nick D,0,MH1,4-11-2026
+Grace,Nick C,1
+David K,Ana,0
+Juwan,Stephen,1
+David K,Jesse Luong,0
+Ana,Nick D,0
+Grace,Juwan,1
+Nick C,Stephen,0
+
+Eric K,Collin,0,MB2,4-11-2026
+Patrick H,Thana,1
+Nathan,Chris A,1
+David O,Noah,0
+Patrick H,Noah,0
+Thana,David O,0
+Eric K,Chris A,1
+Collin,Nathan,0
+
+Luis,Kevin S,1,Chaos,4-11-2026
+Patrick P,Rob,0
+Simon,Walski,0
+Simon,Kevin S,1
+Luis,Rob,0
+Walski,Patrick P,1
+
+Thana,David K,1,Noah Cube,4-11-2026
+Collin,David O,0
+Eric K,Nathan,1
+Thana,Eric K,0
+Collin,Nathan,1
+David K,David O,0
+
+Thana,Nathan,1,Chaos,4-11-2026
+Simon,Rob,0
+Collin,Walski,1
+Thana,Collin,0
+Simon,Nathan,1
+Rob,Walski,1
+
+Jacob,Grace,1,SOS,4-16-2026
+Noah,Clayton,1
+Charles,Jim,1
+Grant,Nathan,0
+Noah,Nathan,0
+Clayton,Grant,0
+Charles,Jacob,1
+Jim,Grace,1
+
+Stephen,Collin,1,Chaos,4-16-2026
+Chris A,Mike,1
+Kevin S,Zane,1
+Kevin S,Chris A,1
+Collin,Mike,1
+Stephen,Zane,0
+
+Alberto,Stephen,1,Chaos,4-16-2026
+Walski,Mike,0
+Kevin S,Chris A,1
+Kevin S,Alberto,0
+Walski,Stephen,1
+Mike,Chris A,0
+
+Thana,Andre,0,SOS,4-16-2026
+Noah,Clayton,1
+Grace,Collin,0
+Charles,Grant,0
+Matt H,Nathan,0
+Nathan,Noah,0
+Charles,Collin,1
+Clayton,Grace,1
+Andre,Grant,1
+Matt H,Thana,1
+
+Luke,Walski,1,Chaos,4-23-2026
+David K,Aaron,0
+Chris A,Stephen,1
+Luke,Aaron,1
+Chris A,David K,1
+Walski,Stephen,1
+
+Collin,Jacob,1,DMR,4-23-2026
+Matt Y,Grace,1
+Tony,Simon,1
+Travis,Clayton,0
+Tony,Collin,0
+Simon,Jacob,1
+Grace,Travis,1
+Matt Y,Clayton,0
+
+Thana,David K,1,NEO,4-23-2026
+Travis,Luke,1
+Stephen,Clayton,0
+Grace,Collin,1
+Stephen,David K,0
+Clayton,Thana,1
+Grace,Travis,1
+Collin,Luke,1
+
+Ryan S,David K,1,ECL,4-24-2026
+Grace,Thana,1
+Nathan,Clayton,1
+Eric K,Nick D,0
+Ryan S,Nathan,0
+David K,Clayton,1
+Grace,Nick D,1
+Thana,Eric K,0
+
+Simon,Ken,1,SOS,4-24-2026
+Clayton,Nick D,1
+Grace,Eric K,1
+Thana,Nathan,0
+Ryan S,David K,1
+David K,Eric K,0
+Nick D,Ken,1
+Simon,Ryan S,0
+Grace,Thana,1
+Clayton,Nathan,0
+
+Thana,Nathan,1,SOS,4-28-2026
+Luke,Clayton,0
+Noah,Eric K,1
+Grace,Simon,0
+Luke,Grace,1
+Simon,Clayton,1
+Thana,Noah,0
+Eric K,Nathan,1
+
+Luke,Nathan,1,SOS,4-28-2026
+Thana,Clayton,0
+Simon,Grace,1
+Eric K,Noah,0
+Noah,Clayton,0
+Eric K,Thana,0
+Simon,Luke,0
+Grace,Nathan,0
+
+Nathan,Daniel L,1,MB2,5-7-2026
+Travis,Clayton,0
+Chris A,Noah,0
+Luke,Collin,0
+Noah,Nathan,1
+Daniel L,Chris A,0
+Travis,Luke,0
+Collin,Clayton,0
+
+Marco,Aaron,0,Chaos,5-7-2026
+Simon,Kevin S,1
+Adam S,Stephen,1
+Marco,Kevin S,1
+Aaron,Adam S,0
+Simon,Stephen,0
+
+Stephen,Clayton,0,Chaos,5-7-2026
+Kevin S,Luke,1
+Marco,Hamzah,0
+Adam S,Thana,1
+Stephen,Marco,1
+Clayton,Hamzah,1
+Kevin S,Adam S,1
+Luke,Thana,0
+
+Zane,Travis,1,UMA,5-7-2026
+Nathan,Noah,1
+Collin,Tony,0
+Vinnie,Chris A,0
+Zane,Tony,1
+Travis,Collin,0
+Nathan,Chris A,1
+Noah,Vinnie,1
+Noah,Chris A,1
+Zane,Nathan,1
+
+Simon,Noah,1,MH1,5-8-2026
+Thana,Clayton,0
+Grace,Nathan,0
+Eric K,Matt Y,1
+Nick D,David K,1
+Simon,Nick D,1
+Clayton,Eric K,1
+David K,Thana,0
+Noah,Grace,0
+Nathan,Matt Y,1
+
+Noah,Simon,1,SOS,5-8-2026
+Clayton,David K,1
+Eric K,Nick D,1
+Thana,Grace,0
+Andre,Nathan,0
+Andre,Simon,1
+Nick D,David K,1
+Eric K,Grace,1
+Noah,Thana,0
+Clayton,Nathan,1
+
+Collin,Ivan,1,Noah Cube,5-14-2026
+Clayton,Jim,1
+Eric K,Noah,1
+Adam S,Grant,0
+Collin,Eric K,1
+Noah,Ivan,1
+Jim,Adam S,1
+Clayton,Grant,1
+
+Luke,Thana,1,Chaos,5-14-2026
+Aaron,Tony,1
+Simon,David K,1
+John C,Chris A,1
+John C,Aaron,1
+Chris A,Tony,0
+Simon,Luke,0
+David K,Thana,0
+
+Felix,Luke,0,Adam Cube,5-14-2026
+Noah,Adam S,1
+Collin,Clayton,0
+Eric K,Grant,0
+Jim,Tony,1
+Grant,Clayton,0
+Noah,Luke,1
+Jim,Collin,1
+Adam S,Eric K,1
+
+Stephen,David K,1,Chaos,5-14-2026
+Hamzah,Kevin S,0
+Thana,John C,0
+Kevin S,David K,1
+Stephen,John C,0
+Thana,Hamzah,1
+
+David K,Thana,0,MB2,5-15-2026
+Clayton,Nick D,0
+Simon,Noah,0
+Nick D,David K,0
+Simon,Clayton,0
+Noah,Thana,1
+
+Thana,Felix,1,SOS,5-15-2026
+Andre,Clayton,1
+Nick D,Noah,0
+Zoe,David K,0
+Thana,Noah,1
+Felix,Nick D,1
+Andre,David K,1
+Clayton,Zoe,1
+Noah,David K,1
+
+Chris A,Eric K,0,MB2,5-16-2026
+Clayton,Patrick H,1
+Christiaan,Winston,0
+Winston,Eric K,1
+Clayton,Christiaan,1
+Chris A,Patrick H,0
+
+Matt H,Luis,0,Chaos,5-16-2026
+Zane,Tony,1
+Rob,Walski,0
+Will,Kevin S,0
+Will,Tony,0
+Zane,Kevin S,1
+Matt H,Rob,1
+Luis,Walski,1
+
+Matt H,Will,0,Chaos,5-16-2026
+Kevin S,Walski,0
+Zane,Luis,1
+Tony,Rob,1
+Will,Zane,1
+Luis,Matt H,1
+Kevin S,Rob,0
+Walski,Tony,0
+
+Thana,John C,0,ECL VG,5-16-2026
+Luke,Collin,0
+Jim,David O,0
+Noah,Stephen,1
+Noah,Collin,1
+Stephen,Luke,0
+Thana,Jim,1
+John C,David O,1
+
+Christiaan,Clayton,0,MB2,5-16-2026
+Winston,Eric K,0
+Winston,Chris A,1
+Eric K,Clayton,0
+
+Collin,Thana,0,Collin Cube VG,5-16-2026
+Clayton,Luke,1
+Eric K,Noah,0
+Collin,Clayton,0
+Luke,Eric K,1
+Noah,Thana,1
+
+Clayton,Chris A,1,Chaos,5-16-2026
+Eric K,Noah,0
+Collin,Luke,0
+Eric K,Collin,1
+Clayton,Noah,1
+Luke,Chris A,0
+
+Simon,Luke,0,Chaos,5-21-2026
+Jacob,Adam S,1
+Will,Stephen,0
+Collin,John C,1
+Jacob,Collin,0
+Adam S,John C,1
+Simon,Will,0
+Luke,Stephen,1
+
+Matt Y,Eric K,1,RNA,5-21-2026
+Karen,Nathan,1
+Clayton,Noah,1
+Tony,Felix,1
+Tony,Karen,0
+Felix,Nathan,0
+Matt Y,Clayton,0
+Eric K,Noah,0
+
+Nathan,Eric K,1,MB2,5-21-2026
+Luke,John C,0
+Tony,Noah,0
+Zoe,Clayton,0
+Nathan,Noah,0
+Tony,Eric K,1
+Luke,Zoe,1
+John C,Clayton,0
+
+Chris A,Stephen,1,Chaos,5-21-2026
+Thana,Simon,1
+Adam S,Collin,0
+Stephen,Adam S,1
+Chris A,Simon,1
+Thana,Collin,1
+
+Thana,David K,1,MOM,5-22-2026
+Felix,Eric K,0
+Nathan,Noah,0
+Nathan,David K,1
+Noah,Felix,1
+Eric K,Thana,1
+
+Luke,Eric K,0,MB2,5-22-2026
+Reece,Thana,1
+Nick D,David K,1
+Nathan,Noah,1
+Nathan,Reece,1
+Noah,Thana,0
+Nick D,Eric K,0
+David K,Luke,0
+
+Jacob,Noah,0,AKH/HOU,5-28-2026
+Matt Y,Charles,1
+Nathan,Tony,1
+Clayton,Eric K,0
+Nathan,Noah,1
+Tony,Jacob,1
+Matt Y,Eric K,1
+Charles,Clayton,1
+
+Simon,Luis,0,Chaos,5-28-2026
+Collin,Wesley,0
+Bryce,Adam S,0
+Kevin S,David K,0
+Adam S,Luis,0
+Simon,Bryce,1
+David K,Wesley,1
+
+David K,Adam S,0,Chaos,5-28-2026
+Collin,Luis,0
+Stephen,Hamzah,1
+Hamzah,Collin,0
+Stephen,Adam S,0
+David K,Luis,0
+
+Nathan,Eric K,0,NEO,5-28-2026
+Kevin S,Clayton,0
+Zoe,Noah,0
+Tony,Thana,1
+Tony,Clayton,0
+Thana,Kevin S,1
+Zoe,Nathan,0
+Noah,Eric K,1
+
+David K,Clayton,0,MH1,5-29-2026
+Nick D,Matt Y,1
+Thana,Nathan,0
+Thana,Nick D,0
+Clayton,Nathan,1
+David K,Matt Y,0
+
+Clayton,Matt Y,1,MH1,5-29-2026
+Nathan,Thana,1
+David K,Simon,0
+Simon,Nathan,0
+Matt Y,David K,0
+Clayton,Thana,1
+
+Eric K,Travis,1,DMU,6-4-2026
+Adam S,Clayton,0
+Nathan,Noah,1
+Stephen,David K,0
+Adam S,Stephen,1
+Clayton,David K,1
+Eric K,Nathan,0
+Travis,Noah,1
+
+Thana,Noah,0,WOE,6-4-2026
+Clayton,Zoe,1
+Eric K,David K,1
+Adam S,Nathan,0
+Thana,David K,1
+Eric K,Noah,1
+Clayton,Nathan,1
+
+Wesley,Luke,1,Chaos,6-4-2026
+Marco,Collin,0
+Chris A,Bryce,1
+Bryce,Luke,0
+Wesley,Marco,1
+Collin,Chris A,0
+
+Marco,Collin,0,Chaos,6-4-2026
+Stephen,Luke,1
+Chris A,Hamzah,1
+Luke,Hamzah,0
+Marco,Chris A,0
+Collin,Stephen,1
+
+Noah,Matt Y,1,DSK,6-5-2026
+David K,Thana,0
+Eric K,Nathan,1
+Clayton,Luke,1
+Noah,Eric K,0
+Matt Y,Nathan,1
+David K,Luke,0
+Thana,Clayton,0
+
+Nathan,Clayton,1,MH3,6-5-2026
+Eric K,David K,1
+Thana,Luke,1
+Simon,Noah,0
+Nathan,Thana,0
+Clayton,Luke,1
+Eric K,Noah,0
+David K,Simon,0
+
+Will,Luis,1,Chaos,6-6-2026
+Rich,Kevin S,0
+Patrick P,Walski,0
+Walski,Will,0
+Kevin S,Luis,0
+Rich,Patrick P,0
+
+Winston,Juwan,1,MH1,6-6-2026
+Thana,Clayton,1
+Matt Y,David K,1
+Todd,Stephen,0
+Thana,Stephen,1
+Clayton,Todd,1
+David K,Juwan,0
+
+Nick D,Eric K,1,MB2,6-6-2026
+Collin,Buncha,1
+Nathan,Luke,1
+Chris A,Noah,1
+Chris A,Collin,0
+Noah,Buncha,1
+Nathan,Nick D,0
+Luke,Eric K,0
+
+Rich,Patrick P,0,Chaos,6-6-2026
+Kevin S,Walski,0
+Will,Luis,0
+Luis,Kevin S,1
+Rich,Will,0
+Walski,Patrick P,1
+
+Eric K,Nathan,0,MB2,6-6-2026
+Collin,Luke,1
+Nick D,Buncha,1
+Collin,Nick D,1
+Nathan,Buncha,1
+Eric K,Luke,0
+
+Todd,Thana,0,MH1,6-6-2026
+Stephen,Winston,0
+Clayton,David K,1
+Matt Y,Juwan,0
+Todd,David K,0
+Thana,Clayton,0
+Winston,Juwan,0
+
+Kevin S,Nick D,0,Chaos,6-6-2026
+Luis,Marco,1
+Patrick P,Walski,0
+Patrick P,Kevin S,1
+Nick D,Marco,1
+Luis,Walski,0
+
+Simon,Collin,1,Felix Cube,6-6-2026
+David K,Thana,0
+Clayton,Felix,1
+Eric K,Nathan,1
+Clayton,Simon,1
+Felix,Collin,1
+Thana,Eric K,0
+Nathan,David K,1
+
+Clayton,Nathan,1,Chaos,6-6-2026
+Patrick P,Nick D,0
+Simon,Thana,0
+Collin,Walski,1
+Nick D,Collin,1
+Walski,Patrick P,1
+Simon,Nathan,0
+Thana,Clayton,0
+
+Nathan,Simon,1,Chaos,6-6-2026
+Clayton,Patrick P,1
+Walski,Thana,1
+Nathan,Thana,0
+Clayton,Simon,0
+Walski,Patrick P,1
+Nathan,Patrick P,1
+Clayton,Thana,0
+Walski,Simon,0
+
+Adam S,Jacob,1,Adam Cube,6-11-2026
+Noah,Grant,1
+Nathan,Clayton,1
+Collin,Felix,1
+Eric K,Daniel L,1
+Adam S,Nathan,0
+Collin,Clayton,0
+Noah,Eric K,0
+Felix,Grant,0
+Jacob,Daniel L,0
+
+Eric K,Grant,0,Felix Cube,6-11-2026
+Collin,Felix,1
+Adam S,Clayton,0
+Noah,Nathan,1
+Eric K,Adam S,1
+Grant,Clayton,0
+Collin,Noah,1
+Felix,Nathan,0
+
+Noah,Thana,1,MB2,6-12-2026
+Eric K,Clayton,1
+Simon,Nathan,0
+Eric K,Simon,0
+Clayton,Thana,0
+Noah,Nathan,0
+
+Clayton,Thana,1,MB2,6-12-2026
+Noah,Simon,1
+Nathan,Eric K,1
+Simon,Clayton,0
+Eric K,Thana,0
+Noah,Nathan,0
+
+Nick D,Clayton,0,MB2,6-13-2026
+Luke,Thana,1
+Simon,Nathan,0
+Noah,Tony,1
+Nick D,Simon,1
+Clayton,Nathan,0
+Luke,Noah,0
+Thana,Tony,0
+
+Thana,Nathan,0,MB2,6-13-2026
+Ethan,Noah,0
+Clayton,Nick D,1
+Luke,Tony,1
+Ethan,Tony,1
+Noah,Luke,1
+Thana,Nick D,0
+Nathan,Clayton,1
+
+Tony,Collin,0,MSH,6-18-2026
+Nathan,Noah,0
+Stephen,Clayton,0
+Matt Y,Eric K,0
+Clayton,Collin,1
+Tony,Stephen,1
+Noah,Eric K,0
+
+Jacob,Daniel L,0,MSH,6-18-2026
+Wesley,Luke,0
+Simon,Ethan,1
+Mike,Matt L,1
+Simon,Daniel L,1
+Jacob,Ethan,0
+Wesley,Matt L,1
+Luke,Mike,0
+
+Collin,Ethan,1,MSH,6-18-2026
+Thana,Noah,0
+Tony,Luke,1
+Clayton,Hamzah,0
+Eric K,Nathan,1
+Hamzah,Noah,0
+Nathan,Thana,1
+Luke,Clayton,0
+Eric K,Ethan,1
+Tony,Collin,1
+
+Noah,Matt Y,0,MSH,6-19-2026
+Collin,Nathan,0
+Thana,David K,0
+Clayton,Andrew K,1
+Clayton,Nathan,0
+Collin,Andrew K,0
+Noah,Thana,0
+Matt Y,David K,1
+
+Clayton,Andrew K,0,MSH,6-19-2026
+David K,Nathan,0
+Collin,Thana,1
+Noah,Andy,1
+Clayton,Thana,1
+Andrew K,Collin,1
+David K,Andy,0
+Nathan,Noah,1
+
+Luke,Matt L,1,Chaos,6-25-2026
+Tony,Daniel L,1
+Collin,David K,1
+Collin,Matt L,1
+Luke,Tony,0
+David K,Daniel L,0
+
+Marco,Luke,0,Chaos,6-25-2026
+Thana,Stephen,1
+Simon,Chris A,0
+Collin,Tony,0
+Simon,Marco,1
+Luke,Chris A,0
+Tony,Thana,0
+Collin,Stephen,1
+
+Nathan,Noah,0,WAR,6-25-2026
+Zoe,David O,0
+Jacob,Clayton,1
+Eric K,Ethan,1
+Noah,Jacob,1
+Clayton,Nathan,1
+David O,Eric K,1
+Zoe,Ethan,1
+
+Eric K,Ethan,1,MH3,6-25-2026
+Clayton,Nathan,0
+Zoe,Noah,1
+David K,David O,0
+David O,Nathan,0
+Clayton,David K,1
+Ethan,Noah,0
+Eric K,Zoe,1
+
+Thana,Clayton,0,MB2,6-26-2026
+Nathan,David K,1
+Noah,Nick D,1
+Noah,Nathan,1
+Clayton,Nick D,1
+Thana,David K,1
+
+Simon,Nathan,0,MH2,6-26-2026
+Ethan,David K,0
+Andy,Nick D,0
+Matt Y,Noah,0
+Thana,Clayton,0
+Simon,Ethan,1
+Matt Y,Thana,1
+Clayton,Andy,1
+Nick D,David K,1
+Noah,Nathan,1
+
+Stephen,Jacob,1,MB2,7-2-2026
+Collin,Noah,0
+Nathan,Zane,1
+David O,Clayton,1
+Stephen,Nathan,0
+Jacob,Zane,0
+Collin,Clayton,1
+Noah,David O,0
+
+Thana,Collin,0,BFZ/OGW,7-2-2026
+Tony,Sonny L,0
+Noah,David O,0
+Clayton,Nathan,1
+Noah,Thana,0
+David O,Collin,0
+Clayton,Sonny L,0
+Nathan,Tony,0
+
+Matt L,Mike,0,Chaos,7-2-2026
+Daniel L,Sonny L,0
+Tony,Luke,1
+Luke,Mike,0
+Matt L,Daniel L,0
+
+Matt Y,Thana,1,MH1,7-3-2026
+Noah,David K,1
+Nick D,Nathan,1
+Nick D,David K,0
+Noah,Matt Y,0
+Thana,Nathan,1
+
+David K,Nathan,0,MB2,7-3-2026
+Nick D,Thana,0
+Eric K,Andy,0
+Noah,Simon,0
+Nick D,Noah,0
+Thana,Simon,1
+Nathan,Andy,1
+Eric K,David K,1
+
+Thana,Simon,0,NEO,7-3-2026
+Andy,Nathan,0
+David K,Eric K,0
+David K,Andy,0
+Nathan,Simon,1
+Eric K,Thana,0
+
+Will,Kevin S,1,Chaos,7-4-2026
+Walski,Marco,0
+Chris A,Rich,1
+Patrick P,Luis,0
+Marco,Luis,0
+Walski,Patrick P,1
+Rich,Kevin S,0
+Will,Chris A,1
+
+Simon,Jack,1,MB2,7-4-2026
+Thana,Todd,0
+Collin,Juwan,1
+Eric K,David K,1
+Thana,Jack,1
+Collin,Simon,0
+Luke,Juwan,1
+Eric K,Todd,0
+David K,Nathan,0
+
+Patrick P,Marco,1,Chaos,7-4-2026
+Will,Kevin S,1
+Walski,Rich,1
+Chris A,Luis,0
+Marco,Rich,1
+Patrick P,Walski,0
+Will,Luis,0
+Kevin S,Chris A,1
+
+Simon,Thana,0,MB2,7-4-2026
+Todd,Kian,0
+Collin,Luke,1
+Juwan,Eric K,0
+Nathan,David K,1
+Simon,Collin,1
+Juwan,David K,0
+Eric K,Kian,1
+Nathan,Thana,1
+Luke,Todd,0
+
+Simon,Collin,0,DOM,7-9-2026
+Wesley,David O,1
+Nathan,Matt Y,1
+Stephen,Eric K,0
+Simon,Matt Y,0
+Collin,Nathan,0
+Wesley,Eric K,1
+David O,Stephen,1
+
+Daniel L,Daniel C,0,Chaos,7-9-2026
+Matt L,Chris A,0
+Marco,Patrick H,0
+Tony,Luke,1
+Daniel L,Marco,1
+Daniel C,Patrick H,0
+Matt L,Luke,0
+Chris A,Tony,1
+
+Nathan,Collin,1,DMU,7-9-2026
+David O,Stephen,1
+Thana,Kent,0
+Eric K,Wesley,1
+David O,Eric K,1
+Stephen,Wesley,1
+Collin,Thana,1
+Nathan,Kent,1
+
+Collin,Ethan,1,M20,7-16-2026
+Matt Y,David K,1
+Clayton,Noah,1
+Tony,Nathan,1
+Noah,David K,1
+Collin,Tony,1
+Matt Y,Clayton,1
+Nathan,Ethan,1
+
+Matt L,Luke,0,Chaos,7-16-2026
+Chris A,Aaron,1
+Marco,Stephen,1
+Mike,Daniel L,1
+Marco,Luke,1
+Stephen,Matt L,1
+Chris A,Mike,1
+Aaron,Daniel L,0
+
+Luke,Chris A,1,Chaos,7-16-2026
+Marco,Stephen,0
+Collin,Mike,1
+Mike,Luke,0
+Collin,Stephen,1
+Marco,Chris A,0
+
+Thana,Kent,1,NEO,7-16-2026
+Felix,Noah,0
+Zoe,Clayton,0
+Nathan,David K,1
+Felix,David K,1
+Noah,Nathan,1
+Thana,Clayton,0
+Kent,Zoe,1
+
+David O,Grant,1,Collin Cube,7-23-2026
+Wesley,David K,1
+Eric K,Collin,0
+Clayton,Felix,1
+David O,Clayton,1
+Wesley,Collin,0
+Eric K,David K,1
+Felix,Grant,0
+
+Thana,Noah,1,Noah Cube,7-23-2026
+Grant,David K,1
+Collin,Eric K,1
+David O,Clayton,1
+Noah,Eric K,1
+Clayton,David K,1
+Thana,Collin,1
+David O,Grant,1
+
+Nathan,Chris A,0,STX,7-30-2026
+Matt L,Collin,0
+Aaron,Clayton,1
+Daniel L,Eric K,0
+Aaron,Chris A,0
+Clayton,Nathan,1
+Matt L,Daniel L,0
+Collin,Eric K,1
+
+Noah,Eric K,1,ECL,7-30-2026
+Simon,Kent,1
+Clayton,Grant,0
+Thana,Nathan,0
+Simon,Nathan,0
+Kent,Thana,0
+Noah,Grant,1
+Eric K,Clayton,1
+
+Hamzah,Marco,0,Chaos,7-30-2026
+Tony,Collin,1
+Patrick H,Chris A,0
+Patrick H,Tony,0
+Hamzah,Collin,1
+Marco,Chris A,1
+
+Simon,Clayton,0,MH1,7-31-2026
+Nathan,Daniel C,0
+Matt Y,David K,0
+Thana,Jackson,1
+Simon,Matt Y,1
+Clayton,David K,1
+Nathan,Jackson,0
+Daniel C,Thana,0
+
+Thana,Simon,0,MB2,7-31-2026
+Andy,Nathan,0
+Jackson,Noah,1
+David K,Clayton,0
+Thana,Noah,1
+Simon,Jackson,1
+Andy,David K,1
+Nathan,Clayton,0
+
+Zoe,Clayton,0,MB2,8-1-2026
+Kian,Daniel L,1
+Zane,Christiaan,1
+Andrew N,Kent,0
+Andrew N,Daniel L,0
+Kent,Kian,0
+Zoe,Christiaan,1
+Clayton,Zane,1
+
+Jesse Luong,Jackson,0,Nuzlocke,8-1-2026
+Collin,David O,0
+Thana,Noah,1
+Nathan,Eric K,0
+Nathan,Collin,1
+Eric K,David O,1
+Thana,Jackson,0
+Noah,Jesse Luong,0
+
+Christiaan,Hamzah,1,MB2,8-1-2026
+Andrew N,Kent,1
+Clayton,Zoe,1
+Zane,Chris A,1
+Zane,Andrew N,0
+Chris A,Kent,1
+Clayton,Christiaan,1
+Zoe,Hamzah,0
+
+Stephen,David O,0,Nuzlocke,8-1-2026
+Jackson,Collin,1
+Thana,Noah,0
+Eric K,Nathan,0
+Stephen,Thana,0
+David O,Noah,1
+Jackson,Nathan,1
+Collin,Eric K,0
+
+Wesley,Chris A,1,Chaos,8-6-2026
+Stephen,Luke,1
+Sonny L,Patrick H,1
+Jacob,Marco,0
+Wesley,Sonny L,0
+Chris A,Patrick H,1
+Stephen,Marco,0
+Luke,Jacob,1
+
+Sonny L,Hamzah,1,Chaos,8-6-2026
+Stephen,Chris A,0
+Thana,Luke,0
+Thana,Hamzah,1
+Stephen,Sonny L,1
+Chris A,Luke,1
+
+Nathan,Jim,0,HOB,8-6-2026
+Matt Y,Kent,1
+Collin,Eric K,1
+Mike,David K,0
+Kian,Charles,1
+Matt Y,Kian,1
+David K,Collin,0
+Eric K,Nathan,1
+Jim,Mike,1
+
+Jim,Nathan,0,HOB,8-6-2026
+Kent,Charles,0
+Eric K,Collin,0
+David K,Kian,0
+Mike,Noah,0
+Charles,Kian,1
+Kent,Noah,0
+Jim,Mike,1
+Eric K,David K,1
+Nathan,Collin,0
+
+Matt Y,Bryce,1,HOB,8-7-2026
+Andrew K,Simon,0
+Thana,Daniel C,1
+David K,Nathan,1
+Matt Y,Thana,1
+Simon,David K,0
+Nathan,Andrew K,1
+Daniel L,Bryce,0
+Thana,Nathan,1
+David K,Andrew K,0
+
+Wesley,Eric K,0,TLA,8-13-2026
+Kent,Daniel C,0
+David K,Jackson,0
+Nathan,Kian,0
+Eric K,Jackson,0
+David K,Wesley,1
+Kent,Nathan,1
+
+Collin,John C,1,Chaos,8-13-2026
+Kevin S,Luke,1
+Tony,Chris A,1
+Collin,Kevin S,1
+Luke,Chris A,0
+Tony,John C,0
+
+Eric K,Kent,1,BLB,8-13-2026
+Noah,Jackson,0
+David K,John C,0
+Jim,Nathan,0
+Jackson,Nathan,0
+Jim,Noah,0
+Eric K,John C,1
+Kent,David K,1
+
+Luke,Thana,1,Chaos,8-13-2026
+Chris A,Sonny L,1
+Collin,Tony,0
+Wesley,Kevin S,0
+Collin,Wesley,1
+Kevin S,Tony,0
+Chris A,Luke,1
+Sonny L,Thana,1
+
+Marco,Chris A,1,Chaos,8-20-2026
+Matt L,Tony,1
+Wesley,Daniel L,1
+Bryce,Stephen,1
+Marco,Matt L,1
+Tony,Chris A,1
+Wesley,Bryce,1
+Stephen,Daniel L,1
+
+Jacob,Tony,1,Chaos,8-20-2026
+Chris A,Bryce,1
+Marco,Travis,1
+Stephen,Wesley,1
+Travis,Wesley,1
+Chris A,Jacob,1
+Stephen,Marco,1
+Tony,Bryce,1
+
+John C,Eric K,1,Grant Cube,8-20-2026
+Felix,Collin,1
+Nathan,Luke,1
+Grant,David K,1
+Felix,John C,1
+Eric K,Collin,1
+Nathan,Grant,1
+Luke,David K,1
+
+Nathan,Collin,1,Collin Cube,8-20-2026
+Grant,Luke,1
+Thana,David K,1
+John C,Eric K,1
+Nathan,John C,1
+Collin,Eric K,1
+Grant,Thana,1
+David K,Luke,1
+
+Daniel L,Travis,1,Chaos,8-27-2026
+Chris A,Aaron,1
+Matt L,Marco,1
+Daniel L,Chris A,1
+Travis,Matt L,1
+Marco,Aaron,1
+
+Luke,Jim,1,Felix Cube,8-27-2026
+David K,Felix,1
+Nathan,Eric K,1
+John C,Jackson,1
+David K,Nathan,1
+Felix,Eric K,1
+John C,Luke,1
+Jackson,Jim,1
+
+Felix,Kent,0,SOS,9-3-2026
+An,Eric K,0
+David K,Luke,1
+Nathan,Noah,1
+Kent,David K,0
+Luke,Felix,1
+Noah,An,1
+Nathan,Eric K,0
+
+Tony,Walski,0,Chaos,9-3-2026
+Chris A,Sonny L,1
+Stephen,Collin,0
+Kevin S,Bradley Schlesinger,1
+Tony,Stephen,1
+Walski,Collin,0
+Chris A,Kevin S,0
+Sonny L,Bradley Schlesinger,1
+
+Luke,Chris A,0,Chaos,9-3-2026
+Stephen,Thana,1
+Collin,Alberto,0
+Chris A,Stephen,0
+Thana,Collin,1
+Alberto,Luke,0
+
+Kent,Eric K,1,DMU,9-3-2026
+Bradley Schlesinger,David K,1
+Noah,Nathan,0
+An,Hamzah,1
+Bradley Schlesinger,An,0
+David K,Hamzah,0
+Noah,Eric K,0
+Nathan,Kent,1
+
+Nick D,Kent,1,MH1,9-4-2026
+Jackson,Luke,1
+Thana,Nathan,1
+Adam E,David K,0
+An,Noah,0
+Nick D,Noah,1
+Jackson,An,1
+Nathan,Kent,1
+Adam E,Thana,0
+Luke,David K,1
+
+Luke,David K,1,MB2,9-4-2026
+Noah,Nathan,0
+Andy,An,1
+Thana,Adam E,1
+Nick D,Jackson,1
+An,Noah,0
+Adam E,David K,1
+Nathan,Nick D,1
+Jackson,Luke,1
+Andy,Thana,0
+Luke,An,0
+
+Kevin S,Rob,1,Chaos,9-5-2026
+Nick D,Will,0
+Simon,Chris A,1
+Andrew N,Walski,0
+Simon,Kevin S,0
+Chris A,Rob,1
+Andrew N,Nick D,0
+Walski,Will,1
+
+Patrick H,Zane,1,MB2,9-5-2026
+Jim,Collin,1
+Bradley Schlesinger,David O,1
+Nathan,Juwan,1
+Bradley Schlesinger,Patrick H,0
+David O,Zane,1
+Nathan,Jim,1
+Juwan,Collin,0
+
+Adam S,Jesse Luong,0,Backdraft,9-5-2026
+Thana,Noah,0
+Stephen,Winston,0
+Eric K,Luke,1
+Adam S,Stephen,0
+Thana,Luke,1
+Winston,Jesse Luong,0
+Noah,Eric K,1
+
+Kevin S,Chris A,1,Chaos,9-5-2026
+Will,Walski,1
+Patrick H,Rob,0
+Walski,Patrick H,1
+Rob,Kevin S,1
+Will,Chris A,0
+
+Collin,Bradley Schlesinger,0,MB2,9-5-2026
+David O,Zane,1
+Nathan,Nick D,0
+Jim,Juwan,1
+Collin,Nathan,1
+Bradley Schlesinger,Nick D,0
+David O,Jim,0
+Zane,Juwan,1
+
+David K,Stephen,0,SOS,9-5-2026
+Thana,Eric K,0
+Luke,Noah,0
+Adam S,Winston,1
+David K,Luke,0
+Stephen,Noah,0
+Thana,Winston,0
+Eric K,Adam S,1
+
+Bradley Schlesinger,Rob,1,Chaos,9-5-2026
+Patrick H,Walski,0
+Chris A,Nick D,0
+Chris A,Patrick H,1
+Nick D,Bradley Schlesinger,1
+Walski,Rob,0
+
+Thana,Luke,1,MB2,9-5-2026
+David K,Rob,0
+Adam S,Walski,1
+Chris A,Nick D,1
+Simon,Bradley Schlesinger,1
+Simon,Nick D,0
+Thana,Chris A,1
+Adam S,Rob,1
+Walski,Bradley Schlesinger,0
+David K,Luke,0
+
+Stephen,Alberto,0,Chaos,9-10-2026
+Matt L,Simon,0
+Daniel L,Chris A,0
+Marco,Aaron,1
+Stephen,Daniel L,0
+Simon,Marco,0
+Matt L,Aaron,0
+Chris A,Alberto,1
+
+An,Felix,1,Adam Cube,9-10-2026
+Adam E,Nathan,0
+Adam S,Noah,0
+David K,Eric K,0
+Luke,Collin,0
+Luke,Nathan,0
+Felix,Adam S,1
+An,Noah,0
+Collin,Eric K,1
+Adam E,David K,1
+
+Hamzah,Thana,0,Noah Cube,9-10-2026
+David K,Nathan,0
+Noah,Collin,0
+Adam S,Luke,1
+Eric K,Adam E,1
+Eric K,Hamzah,1
+Adam E,Noah,0
+Adam S,Thana,0
+Luke,David K,1
+Collin,Nathan,0
+
+Noah,Daniel C,1,DOM,9-11-2026
+Matt Y,Nick D,1
+Thana,David K,1
+Nathan,An,1
+David K,Daniel C,0
+An,Nick D,0
+Matt Y,Nathan,0
+Noah,Thana,1
+
+Curtis,David K,1,MB2,9-11-2026
+Simon,An,0
+Thana,Nathan,0
+Noah,Nick D,1
+Curtis,Nathan,0
+David K,Thana,0
+Simon,Nick D,0
+An,Noah,0
+
+Chris A,Matt L,1,Chaos,9-17-2026
+Daniel C,Walski,1
+Daniel L,Aaron,0
+Marco,Luke,0
+Chris A,Aaron,0
+Matt L,Daniel L,0
+Daniel C,Luke,1
+Walski,Marco,1
+
+Matt Y,Collin,0,RNA,9-17-2026
+Noah,Nathan,1
+Tony,An,1
+Kent,David K,1
+Matt Y,An,0
+Collin,Tony,0
+Noah,Kent,0
+Nathan,David K,0
+
+Thana,Chris A,0,Chaos,9-17-2026
+Travis,Marco,1
+Luke,Walski,0
+Travis,Walski,0
+Luke,Chris A,0
+Thana,Marco,0
+
+An,Collin,1,FRF/FRF/KTK,9-17-2026
+David K,Matt Y,0
+Noah,Nathan,1
+Tony,Hamzah,1
+An,Noah,1
+Collin,Nathan,0
+David K,Hamzah,1
+Matt Y,Tony,1
+
+Noah,Nathan,0,MH1,9-18-2026
+Thana,David K,1
+Jackson,Nick D,0
+Curtis,Sonny L,1
+Matt Y,Kent,1
+Sonny L,Jackson,0
+Kent,Nick D,1
+Thana,Matt Y,1
+Nathan,Curtis,1
+Noah,David K,1
+
+Nathan,Curtis,1,MB2,9-18-2026
+Nick D,Sonny L,1
+Thana,David K,0
+Jackson,Noah,0
+Nathan,David K,1
+Curtis,Thana,1
+Nick D,Noah,1
+Sonny L,Jackson,0
+
+Stephen,Zane,1,Chaos,9-24-2026
+Walski,Sonny L,0
+Chris A,Marco,1
+Aaron,Bradley Schlesinger,0
+Aaron,Walski,0
+Sonny L,Bradley Schlesinger,1
+Chris A,Stephen,1
+Marco,Zane,0
+
+Collin,Eric K,1,FRA,9-24-2026
+Noah,Nathan,1
+Tony,Luke,0
+Charles,Matt Y,1
+Collin,Luke,1
+Eric K,Tony,1
+Noah,Charles,1
+Nathan,Matt Y,1
+
+Zane,Marco,1,Chaos,9-24-2026
+Bradley Schlesinger,Chris A,1
+Sonny L,Thana,0
+Walski,Stephen,1
+Walski,Bradley Schlesinger,0
+Stephen,Chris A,0
+Sonny L,Marco,0
+Thana,Zane,1
+
+Charles,Nathan,0,FRA,9-24-2026
+Collin,Tony,0
+Noah,Eric K,1
+Nathan,Noah,1
+Collin,Charles,0
+Tony,Eric K,1
+
+Mike,Ethan,1,FRA,9-24-2026
+Travis,An,0
+Peter,Daniel L,0
+An,Daniel L,0
+Travis,Mike,1
+Ethan,Peter,1
+
+Luke,An,1,FRA,9-24-2026
+Mike,Grant,1
+Ethan,Hamzah,1
+Ethan,Grant,0
+Mike,Luke,1
+Hamzah,An,0
+
+Jim,Nick D,1,FRA,9-25-2026
+Thana,Matt Y,1
+Jackson,Nathan,1
+Jackson,Matt Y,1
+Nick D,Nathan,1
+Thana,Jim,1
+
+Thana,Nathan,0,FRA,9-25-2026
+Simon,Nick D,0
+Jackson,Jim,1
+Jackson,Thana,1
+Simon,Jim,0
+Nathan,Nick D,1
+
+Kent,Mark,0,EMN,10-1-2026
+David O,Matt Y,0
+Collin,Nathan,0
+Noah,Adam E,1
+An,Eric K,1
+Kent,Matt Y,0
+An,Mark,0
+Noah,Nathan,1
+David O,Collin,1
+Eric K,Adam E,1
+
+David O,Bradley Schlesinger,1,SOI,10-1-2026
+An,Nathan,0
+Collin,Noah,0
+Adam E,Eric K,1
+David O,Noah,1
+Collin,Bradley Schlesinger,0
+An,Eric K,0
+Nathan,Adam E,1
+
+Eric K,Simon,1,FRA,10-2-2026
+Mark,Nathan,0
+Thana,Kent,0
+Jackson,Noah,1
+Eric K,Kent,1
+Simon,Thana,1
+Mark,Noah,0
+Nathan,Jackson,0
+
+Brian H,Kent,1,ELD,10-8-2026
+Matt Y,Nathan,0
+Noah,An,1
+Karen,Eric K,1
+Brian H,Noah,0
+Kent,An,0
+Matt Y,Eric K,1
+Nathan,Karen,1
+
+David K,Eric K,0,SOS,10-8-2026
+An,Thana,0
+Luke,Brian H,0
+Noah,Nathan,0
+David K,Luke,1
+Eric K,Brian H,1
+An,Noah,1
+Thana,Nathan,1
+
+Thana,David K,1,FDN,10-9-2026
+Nick D,Jackson,1
+Noah,Eric K,1
+An,Collin,0
+An,Jackson,1
+Collin,Nick D,1
+Thana,Noah,0
+David K,Eric K,0
+
+Stephen,Chris A,0,Chaos,10-1-2026
+Daniel L,Sonny L,0
+Daniel C,Bradley Schlesinger,0
+Tony,Luke,1
+Bradley Schlesinger,Chris A,0
+Daniel C,Stephen,1
+Luke,Daniel L,0
+
+Aaron,Alberto,0,Chaos,10-1-2026
+Thana,Luke,0
+Stephen,Chris A,1
+Sonny L,Tony,1
+Aaron,Chris A,0
+Alberto,Stephen,1
+Tony,Thana,1
+Sonny L,Luke,1
+
+Jackson,Nathan,0,MB2,10-2-2026
+Eric K,Simon,1
+Thana,Noah,0
+Thana,Simon,1
+Noah,Jackson,1
+Nathan,Eric K,1
+
+Jesse Luong,Juwan,1,MB2,10-3-2026
+David B,Collin,0
+Noah,Chris A,0
+Nathan,David O,1
+Jesse Luong,Chris A,1
+Juwan,Noah,0
+David B,David O,0
+Collin,Nathan,0
+
+Jackson,An,1,Strix Block,10-3-2026
+Charles,Nick C,1
+Eric K,Winston,0
+Ana,Luke,0
+Jackson,Winston,0
+An,Eric K,0
+Charles,Luke,1
+Nick C,Ana,0
+
+Thana,Patrick P,0,Chaos,10-3-2026
+Matt H,Walski,1
+Patrick H,Parker,1
+Nick D,Zane,0
+Thana,Parker,1
+Patrick H,Patrick P,0
+Matt H,Zane,0
+Walski,Nick D,1
+
+Zane,Andrew N,1,Chaos,10-3-2026
+Parker,Patrick P,1
+Matt H,Patrick H,0
+Walski,Nick D,1
+Walski,Parker,0
+Nick D,Patrick P,1
+Matt H,Andrew N,1
+Patrick H,Zane,0
+
+Todd,Simon,0,MB2,10-3-2026
+Juwan,Collin,1
+David O,Thana,1
+Nathan,Chris A,1
+Todd,Thana,1
+Simon,David O,0
+Juwan,Nathan,0
+Collin,Chris A,1
+
+Eric K,Felix,0,Strix Block,10-3-2026
+Luke,Winston,1
+Ana,Nick C,1
+Jackson,Noah,1
+Ana,Felix,1
+Nick C,Eric K,0
+Luke,Jackson,0
+Winston,Noah,0
+
+Chris A,Andrew N,0,Chaos,10-3-2026
+Patrick P,Simon,1
+Thana,Walski,1
+Parker,Collin,0
+Chris A,Walski,1
+Andrew N,Thana,0
+Patrick P,Collin,0
+Simon,Parker,0
+
+Parker,Chris A,0,Chaos,10-3-2026
+Walski,Collin,1
+Patrick P,Kevin S,0
+Collin,Parker,0
+Kevin S,Walski,1
+Patrick P,Chris A,0
+
+Collin,Tony,0,Chaos,10-8-2026
+Luke,Trung,0
+Marco,Stephen,0
+Adam S,Chris A,1
+Collin,Marco,1
+Tony,Stephen,0
+Luke,Chris A,1
+Trung,Adam S,1
+
+Trung,Sonny L,1,Chaos,10-8-2026
+Chris A,Tony,1
+Collin,Stephen,1
+Adam S,Marco,1
+Trung,Collin,1
+Sonny L,Stephen,1
+Chris A,Adam S,1
+Tony,Marco,1
+
+Clayton,An,1,MB2,10-9-2026
+Thana,Collin,0
+Noah,David K,1
+Jackson,Eric K,0
+Andy,Nick D,0
+Thana,Andy,1
+David K,An,0
+Jackson,Noah,1
+Collin,Nick D,1
+Eric K,Clayton,0
+
+Luke,Sonny L,1,Chaos,10-15-2026
+Mike,Travis,1
+Marco,Stephen,1
+Chris A,Simon,1
+Luke,Marco,1
+Sonny L,Stephen,1
+Mike,Chris A,0
+Travis,Simon,1
+
+David K,Felix,0,Collin Cube,10-15-2026
+Tony,Clayton,1
+Noah,Adam S,1
+Jim,Collin,0
+Kelvin,Nathan,0
+Kelvin,David K,0
+Jim,Adam S,1
+Felix,Noah,0
+Tony,Collin,1
+Clayton,Nathan,1
+
+Mike,Simon,0,Chaos,10-15-2026
+Stephen,Travis,1
+Thana,Marco,1
+Chris A,Luke,0
+Mike,Marco,1
+Simon,Thana,1
+Stephen,Luke,0
+Travis,Chris A,0
+
+Felix,David K,1,Felix Cube,10-15-2026
+Collin,Noah,0
+Jim,Nathan,1
+Clayton,Tony,0
+Kelvin,Adam S,0
+Tony,Jim,1
+Adam S,Noah,0
+Nathan,Felix,1
+Collin,Kelvin,1
+Clayton,David K,1
+
+Adam E,Noah,1,MB2,10-16-2026
+An,Jackson,1
+Clayton,Nick D,1
+Curtis,Nathan,0
+Thana,Eric K,0
+Noah,Nick D,0
+Thana,Jackson,0
+An,Nathan,1
+Adam E,Eric K,0
+Curtis,Clayton,0
+
+Grant,Thana,1,Grant Cube,10-16-2026
+Jackson,Noah,0
+Bastion,Jim,1
+Noah,Simon,0
+Grant,Jackson,0
+Thana,Jim,0
+Jim,Grant,1
+Jackson,Simon,1
+Noah,Thana,1
+
+Kevin S,Daniel L,1,Chaos,10-22-2026
+Sonny L,Luke,1
+Luis,Chris A,1
+Luis,Luke,1
+Sonny L,Kevin S,0
+Chris A,Daniel L,1
+
+Luke,Luis,0,Chaos,10-22-2026
+Kevin S,Walski,1
+Tony,Sonny L,1
+Tony,Walski,1
+Kevin S,Luis,0
+Luke,Sonny L,0
+Kevin S,Sonny L,1
+Luke,Walski,1
+Tony,Luis,0
+
+Thana,Brian H,1,MB2,10-23-2026
+Jim,Jackson,0
+David K,Nick D,0
+An,Eric K,1
+Thana,Nick D,1
+Brian H,David K,1
+Jim,Eric K,0
+Jackson,An,1
+
+Daniel L,Simon,1,Chaos,10-29-2026
+Luke,Chris A,0
+Tony,Mike,1
+Aaron,Marco,0
+Travis,Sonny L,1
+Travis,Simon,0
+Chris A,Sonny L,1
+Aaron,Luke,1
+Mike,Marco,1
+Tony,Daniel L,1
+
+An,Adam E,1,FRA,10-16-2026
+Thana,Clayton,0
+Nick D,Felix,0
+Nick D,Adam E,1
+An,Thana,0
+Clayton,Felix,0
+
+Jackson,Curtis,0,FRA,10-16-2026
+Simon,Eric K,1
+Nathan,Noah,0
+Noah,Curtis,1
+Simon,Jackson,0
+Eric K,Nathan,1
+
+Thana,Clayton,0,DMU,10-16-2026
+Simon,Nathan,0
+An,Jackson,1
+Simon,Jackson,0
+Nathan,Clayton,0
+Thana,An,0
+An,Clayton,0
+
+Matt Y,Aaron,0,RNA,10-22-2026
+Adam S,Tony,1
+Collin,Eric K,0
+Nathan,Stephen,0
+Stephen,Adam S,0
+Tony,Nathan,1
+Eric K,Aaron,1
+Matt Y,Collin,1
+
+Thana,Adam S,0,TLA,10-22-2026
+Stephen,David K,1
+Collin,Nathan,0
+Eric K,Adam E,1
+Adam S,Nathan,0
+Collin,Thana,1
+Stephen,Eric K,0
+David K,Adam E,0
+
+Thana,Simon,0,TLA,10-23-2026
+Ethan,Eric K,0
+An,Brian H,1
+Charles,Jackson,1
+David K,Jim,0
+Jackson,Ethan,1
+Eric K,An,1
+Simon,David K,1
+Brian H,Thana,0
+Charles,Jim,1
+
+Adam S,An,0,TDM,10-29-2026
+Eric K,David K,1
+Kent,Noah,0
+Nathan,Stephen,1
+Adam S,Kent,0
+An,Noah,0
+Eric K,Nathan,1
+Stephen,David K,1
+
+Eric K,Adam S,0,ECL,10-29-2026
+Thana,Noah,1
+Stephen,David K,1
+Nathan,An,1
+Eric K,David K,1
+Adam S,Stephen,1
+Thana,Nathan,0
+Noah,An,1
+
+Thana,Noah,1,DFT,10-30-2026
+Jim,Nathan,1
+Eric K,David K,1
+Eric K,Nathan,1
+Thana,Jim,1
+David K,Noah,0
+
+Nathan,Thana,1,DFT,10-30-2026
+Eric K,Jim,0
+Noah,David K,0
+Nathan,David K,0
+Eric K,Noah,0
+Thana,Jim,0
+
+Thana,Brett,1,DSK,10-31-2026
+Collin,Jesse M,1
+Simon,Sonny J,1
+Luke,David K,1
+Thana,Simon,1
+Brett,Sonny J,1
+Luke,Collin,1
+Collin,Simon,0
+Thana,Luke,1
+
+Luke,David K,0,DSK,10-31-2026
+Zane,Stephen,0
+Noah,An,1
+Eric K,Thana,0
+Matt Y,Eric K,0
+Luke,Jim,0
+Zane,An,1
+Noah,Stephen,1
+Thana,David K,0
+
+Zane,An,1,INR,10-31-2026
+Matt Y,Luke,1
+Stephen,Thana,0
+Noah,David K,1
+Jim,Eric K,0
+An,Luke,0
+Eric K,Noah,1
+Jim,Stephen,1
+Matt Y,Zane,1
+David K,Thana,0
+
+Daniel L,Jim,1,TRK,11-5-2026
+Stephen,An,0
+Matt Y,Adam S,1
+Tony,Eric K,1
+Luke,Aaron,0
+Aaron,Matt Y,1
+Jim,Tony,1
+Eric K,Stephen,1
+Daniel L,An,1
+Adam S,Luke,1
+
+Luke,Tony,1,TRK,11-5-2026
+Stephen,An,0
+Collin,Nathan,1
+Thana,Eric K,1
+Stephen,Eric K,0
+Thana,An,0
+Luke,Collin,1
+Tony,Nathan,0
+
+Andrew K,Luke,1,TRK,11-6-2026
+Thana,Nathan,1
+Jim,Maxime,0
+Andrew K,Jim,1
+Thana,Maxime,1
+Luke,Nathan,0
+Andrew K,Maxime,1
+
+David K,Felix,0,Adam Cube,11-12-2026
+Nathan,Tony,0
+Noah,Adam S,0
+Mark,Eric K,0
+David O,Jim,0
+David K,Nathan,0
+David O,Mark,1
+Adam S,Tony,0
+Noah,Jim,0
+Felix,Eric K,0
+
+Aaron,Simon,1,Chaos,11-12-2026
+Travis,Stephen,0
+Alberto,Sonny L,0
+Luke,Marco,1
+Mike,Chris A,0
+Simon,Alberto,0
+Sonny L,Chris A,1
+Mike,Luke,0
+Travis,Marco,1
+Stephen,Aaron,0
+
+David K,Thana,0,Noah Cube,11-12-2026
+Jim,Nathan,0
+Noah,Adam S,1
+Tony,Eric K,1
+Mark,David O,0
+Adam S,David O,1
+Jim,Mark,1
+Nathan,Thana,1
+Tony,Noah,1
+Eric K,David K,1
+
+Simon,Thana,0,TLA,11-13-2026
+Jackson,David K,1
+Eric K,Nathan,0
+Noah,Charles,0
+Thana,Nathan,0
+Simon,Eric K,1
+Jackson,Charles,0
+David K,Noah,0
+
+David K,Thana,0,MB2,11-13-2026
+Noah,Eric K,0
+Nick D,Jackson,0
+Nathan,Luke,1
+David K,Nick D,0
+Thana,Jackson,1
+Noah,Luke,1
+Eric K,Nathan,0
+
+Marco,Stephen,0,Chaos,11-19-2026
+Adam S,Collin,0
+Travis,Sonny L,0
+Aaron,Chris A,1
+Aaron,Collin,1
+Chris A,Adam S,1
+Marco,Travis,0
+Stephen,Sonny L,0
+
+Tony,Luke,0,FIN,11-19-2026
+Nathan,David K,0
+Jim,Kent,0
+Noah,An,1
+Tony,Jim,0
+Luke,Kent,0
+Nathan,An,0
+David K,Noah,0
+
+Nathan,Adam S,1,KHM,11-19-2026
+Thana,Adam E,1
+Stephen,Noah,1
+Luke,An,0
+Nathan,Stephen,0
+Adam S,Noah,1
+Thana,An,1
+Adam E,Luke,1
+
+David K,An,0,FDN,11-20-2026
+Noah,Nathan,1
+Thana,Jackson,0
+Simon,Eric K,1
+David K,Thana,0
+An,Jackson,1
+Noah,Simon,1
+Nathan,Eric K,1
+
+Simon,Nick D,0,MB2,11-20-2026
+Noah,Eric K,0
+An,Nathan,1
+Jackson,Thana,1
+Luke,David K,1
+Simon,Nathan,0
+Noah,Thana,0
+Eric K,An,0
+David K,Nick D,0
+Luke,Jackson,0
+
+Stephen,Patrick P,0,Chaos,11-21-2026
+Aaron,Kevin S,1
+Luis,Walski,1
+Adam S,Andrew N,1
+Stephen,Walski,0
+Patrick P,Luis,0
+Aaron,Adam S,0
+Kevin S,Andrew N,0
+
+Grant,Nathan,0,MB2,11-21-2026
+Patrick H,Chris A,1
+Nick D,Noah,1
+Collin,Juwan,1
+Nick D,Nathan,0
+Noah,Grant,1
+Collin,Patrick H,0
+Juwan,Chris A,1
+
+Luke,Nick C,1,KLD/AER/DFR,11-21-2026
+Ana,Winston,1
+Travis,Eric K,0
+Thana,Jackson,0
+Luke,Eric K,0
+Nick C,Travis,0
+Ana,Jackson,0
+Winston,Thana,1
+
+Andrew N,Adam S,0,Chaos,11-21-2026
+Kevin S,Chris A,0
+Patrick P,Walski,1
+Stephen,Luis,1
+Stephen,Chris A,1
+Adam S,Patrick P,1
+Walski,Andrew N,1
+Kevin S,Luis,0
+
+Collin,Juwan,0,MB2,11-21-2026
+Nick D,Travis,1
+Nathan,Noah,1
+Patrick H,Grant,0
+Collin,Noah,0
+Juwan,Nathan,0
+Grant,Nick D,0
+Travis,Patrick H,0
+
+Winston,Eric K,1,AER/OTJ/DFT,11-21-2026
+Luke,Jackson,0
+Thana,Ana,1
+Felix,Nick C,0
+Winston,Thana,0
+Eric K,Ana,1
+Luke,Felix,0
+Jackson,Nick C,0
+
+Luis,Adam S,1,Chaos,11-21-2026
+Patrick P,Kevin S,0
+Walski,Stephen,1
+Nick D,Chris A,1
+Walski,Luis,1
+Stephen,Adam S,0
+Nick D,Kevin S,0
+Chris A,Patrick P,1
+
+Thana,Mike,1,ELD,11-24-2026
+Adam S,Nathan,0
+Tony,Clayton,1
+Eric K,Travis,1
+Travis,Adam S,0
+Nathan,Eric K,0
+Tony,Thana,1
+Clayton,Mike,0
+
+Adam E,Thana,0,DMU,11-24-2026
+Adam S,Tony,1
+Mike,Nathan,0
+Clayton,Eric K,1
+Adam S,Clayton,0
+Tony,Eric K,0
+Mike,Adam E,1
+Nathan,Thana,1
+
+Noah,An,0,BLB,11-27-2026
+Grant,Nathan,1
+Thana,Jackson,1
+David K,Curtis,0
+Jim,Eric K,1
+David K,Eric K,0
+Noah,Nathan,0
+Curtis,Grant,0
+Thana,Jim,0
+An,Jackson,0
+
+Noah,An,0,DFT,11-27-2026
+Thana,Simon,1
+Jim,Grant,1
+Nathan,Jackson,1
+Eric K,Curtis,0
+Simon,Eric K,0
+Jackson,Noah,0
+Thana,Nathan,1
+Jim,An,1
+Curtis,Grant,0
+
+Nathan,Travis,1,FIN,12-3-2026
+Tony,Matt Y,0
+An,Mark,1
+Adam S,Luke,1
+Nathan,An,1
+Travis,Mark,1
+Tony,Luke,1
+Matt Y,Adam S,0
+
+Thana,Adam S,0,WAR,12-3-2026
+Tony,An,1
+Collin,Nathan,0
+Noah,Chris A,1
+Thana,Collin,0
+Adam S,Nathan,0
+Tony,Noah,0
+An,Chris A,0
+
+Marco,Aaron,1,Chaos,12-3-2026
+Chris A,Collin,0
+Simon,Alberto,1
+Chris A,Simon,1
+Marco,Collin,0
+Alberto,Aaron,0
+
+Thana,Simon,1,SOS,12-4-2026
+Nathan,Eric K,0
+Jackson,Andre,0
+Simon,Jackson,1
+Thana,Nathan,1
+Eric K,Andre,1
+
+Noah,Jackson,1,SOS,12-4-2026
+David K,Eric K,0
+Thana,Nathan,1
+Noah,Eric K,0
+David K,Nathan,1
+Thana,Jackson,1
+
+PlaceHolderA,PlaceHolderB,1,TEST,1-1-2024
