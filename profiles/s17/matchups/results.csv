@@ -8521,18 +8521,18 @@ Collin,Adam E,1
 
 Chris A,Luke,0,Chaos,12-10-2026
 Simon,Adam S,0
-Sonny,Travis,1
+Sonny L,Travis,1
 Marco,Stephen,0
 Stephen,Adam S,1
 Simon,Marco,1
-Luke,Sonny,0
+Luke,Sonny L,0
 Chris A,Travis,1
 
-Stephen,Sonny,1,Chaos,12-10-2026
+Stephen,Sonny L,1,Chaos,12-10-2026
 Marco,Chris A,0
 Hamzah,Luke,1
 Luke,Chris A,1
-Marco,Sonny,1
+Marco,Sonny L,0
 Stephen,Hamzah,1
 
 Jackson,Thana,1,MID,12-11-2026
