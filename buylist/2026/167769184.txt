@@ -1,0 +1,140 @@
+Aether Revolt
+Aethertide Whale	1 NM @ $0.03	$0.03
+Druid of the Cowl	1 NM @ $0.01	$0.01
+Efficient Construction	1 NM @ $0.33	$0.33
+Fourth Bridge Prowler	3 NM @ $0.01	$0.03
+Gifted Aetherborn	1 NM @ $0.25	$0.25
+Mobile Garrison	1 NM @ $0.01	$0.01
+Negate	1 NM @ $0.04	$0.04
+Ravenous Intruder	1 NM @ $0.01	$0.01
+Renegade Map	1 NM @ $0.01	$0.01
+Scrounging Bandar	1 NM @ $0.01	$0.01
+Trophy Mage	1 NM @ $0.52	$0.52
+Untethered Express	1 NM @ $0.02	$0.02
+Wrangle	1 NM @ $0.01	$0.01
+Baral's Expertise	1 EX @ $0.06	$0.06
+Cogwork Assembler	1 EX @ $0.01	$0.01
+Gremlin Token	1 EX @ $0.02	$0.02
+Scrounging Bandar	2 EX @ $0.01	$0.02
+Wrangle	1 EX @ $0.01	$0.01
+ 
+Commander Masters
+Righteous Confluence	1 NM @ $0.03	$0.03
+ 
+Dominaria Remastered
+Lieutenant Kirtar	1 NM @ $0.03	$0.03
+Test of Endurance	1 NM @ $5.50	$5.50
+ 
+Final Fantasy
+Cornered by Black Mages	1 NM @ $0.02	$0.02
+Delivery Moogle	1 NM @ $0.02	$0.02
+Ice Magic	1 NM @ $0.01	$0.01
+Instant Ramen	2 NM @ $0.01	$0.02
+Magic Damper	1 NM @ $0.02	$0.02
+Queen Brahne	1 NM @ $0.01	$0.01
+Resentful Revelation	1 NM @ $0.01	$0.01
+Sabotender	2 NM @ $0.05	$0.10
+Summon: Primal Garuda	2 NM @ $0.01	$0.02
+Tifa's Limit Break	1 NM @ $0.09	$0.09
+Delivery Moogle	1 EX @ $0.02	$0.02
+ 
+Final Fantasy Variants
+Summon: Shiva (0362 - Borderless)	1 NM @ $0.20	$0.20
+ 
+Hour of Devastation
+Kefnet's Last Word	1 NM @ $0.09	$0.09
+Nimble Obstructionist	1 NM @ $0.09	$0.09
+Swarm Intelligence	1 NM @ $0.09	$0.09
+Unesh, Criosphinx Sovereign	1 EX @ $2.00	$2.00
+ 
+Innistrad: Crimson Vow
+Adamant Will	1 NM @ $0.02	$0.02
+Human Soldier Token	1 EX @ $0.06	$0.06
+ 
+Kaladesh
+Aethersquall Ancient	1 NM @ $0.04	$0.04
+Aradara Express	1 NM @ $0.01	$0.01
+Cathartic Reunion	2 NM @ $0.04	$0.08
+Filigree Familiar	2 NM @ $0.04	$0.08
+Servo Token (4 A)	1 NM @ $0.01	$0.01
+Workshop Assistant	1 NM @ $0.04	$0.04
+Aethersquall Ancient	2 EX @ $0.03	$0.06
+Aviary Mechanic	1 EX @ $0.01	$0.01
+Fortuitous Find	1 EX @ $0.02	$0.02
+Gearseeker Serpent	1 EX @ $0.02	$0.02
+Night Market Lookout	1 EX @ $0.01	$0.01
+Prophetic Prism	1 EX @ $0.02	$0.02
+Snare Thopter	1 EX @ $0.01	$0.01
+Thopter Token (7 A)	1 EX @ $0.02	$0.02
+Thopter Token (9 C)	1 EX @ $0.02	$0.02
+ 
+Modern Horizons 2
+Out of Time	1 NM @ $0.08	$0.08
+ 
+Modern Horizons 2 Variants Foil
+Search the Premises (Showcase)	1 NM @ $0.08	$0.08
+ 
+Mystery Booster/The List
+Dictate of Heliod	2 NM @ $0.15	$0.30
+Scaled Destruction (PW Symbol - Not Tournament Legal)	1 NM @ $0.02	$0.02
+ 
+Outlaws of Thunder Junction
+Conduit Pylons	1 NM @ $0.26	$0.26
+Copy Token	1 NM @ $0.38	$0.38
+Discerning Peddler	2 NM @ $0.01	$0.02
+Doc Aurlock, Grizzled Genius	1 NM @ $0.25	$0.25
+Eroded Canyon	1 NM @ $0.08	$0.08
+Gold Pan	2 NM @ $0.01	$0.02
+Highway Robbery	1 NM @ $0.60	$0.60
+Cactusfolk Sureshot	1 EX @ $0.01	$0.01
+ 
+Outlaws of Thunder Junction The Big Score
+Blood Token	1 NM @ $0.33	$0.33
+ 
+Promotional
+Scourge of Valkas (MagicCon Foil)	1 NM @ $4.40	$4.40
+Spaghetti Junction (MagicCon Non-Foil - Not Tournament Legal)	1 NM @ $0.09	$0.09
+The Ur-Dragon (MagicCon Foil)	1 NM @ $23.00	$23.00
+ 
+Secret Lair: The Zeta Set
+Grizzly Bears (0077)	1 NM @ $0.12	$0.12
+Thought Scour (0031)	1 NM @ $0.12	$0.12
+ 
+The Hobbit
+Bilbo, Thief in the Night	1 NM @ $2.90	$2.90
+ 
+Aether Revolt Foil
+Irontread Crusher	1 EX @ $0.06	$0.06
+ 
+Born of the Gods
+Fated Retribution	1 EX @ $0.04	$0.04
+ 
+Commander 2014
+Mentor of the Meek	1 EX @ $0.24	$0.24
+ 
+Edge of Eternities Foil
+Island (0368 - Galaxy Foil)	1 EX @ $2.63	$2.63
+ 
+Eldritch Moon
+Elder Deep-Fiend	1 EX @ $0.10	$0.10
+Wharf Infiltrator	1 EX @ $0.24	$0.24
+ 
+Gatecrash
+Luminate Primordial	1 EX @ $0.14	$0.14
+ 
+Ixalan
+Kopala, Warden of Waves	1 EX @ $0.12	$0.12
+Overflowing Insight	1 EX @ $0.21	$0.21
+ 
+Journey into Nyx
+Dictate of Heliod	2 EX @ $0.09	$0.18
+ 
+Outlaws of Thunder Junction Breaking News
+Pest Token	1 EX @ $0.04	$0.04
+ 
+Secrets of Strixhaven Mystical Archive Foil
+Preordain	1 EX @ $2.63	$2.63
+ 
+Shadows Over Innistrad
+Epiphany at the Drownyard	1 EX @ $0.05	$0.05
+Forgotten Creation	1 EX @ $0.07	$0.07
