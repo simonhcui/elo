@@ -637,7 +637,7 @@
 1,2,Rakdos,Luke
 1,2,Gruul,An
 0,2,Sultai,David K
-2,0,Nathan,Mono B
+2,0,Mono B,Nathan
 2,0,Boros,Patrick H
 1,1,Selesnya,Jim
 1,1,Sultai,Collin
@@ -763,3 +763,39 @@
 1,1,Izzet,Grant
 0,2,Golgari,Collin
 0,2,Orzhov,Travis
+2,0,Grixis,Simon
+2,0,Orzhov,Jackson
+1,1,Jund,Curtis
+1,1,Dimir,Thana
+0,2,Jund,David K
+0,2,Orzhov,Jim
+2,0,Rakdos,Zane
+1,0,Dimir,Clayton
+1,1,Azorius,Stephen
+1,1,Simic,Grant
+1,1,Jeskai,Collin
+1,1,Boros,Thana
+0,1,Sultai,David K
+0,2,Gruul,An
+2,0,Selesnya,Clayton
+2,0,Izzet,Thana
+1,1,Temur,Simon
+1,1,Abzan,Zane
+1,1,Abzan,Collin
+1,1,Boros,An
+0,2,Simic,Chris A
+0,2,Dimir,Grant
+2,0,Esper,Andrew N
+2,0,Naya,Clayton
+1,1,Boros,An
+1,1,Golgari,Thana
+0,2,Izzet,Kevin S
+0,2,Dimir,Rob
+2,0,Azorius,Jackson
+2,0,4c no red,Nick D
+1,1,Esper,Noah
+1,1,Selesnya,Jim
+1,1,Boros,Luke
+1,1,Izzet,Eric K
+0,2,Dimir,Thana
+0,2,Gruul,Clayton

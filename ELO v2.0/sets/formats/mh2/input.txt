@@ -1,20 +1,22 @@
 1   4c no red       66.67%   Out of 5 drafts
 2   Orzhov          59.52%   Out of 18 drafts
 3   Grixis          59.38%   Out of 29 drafts
-4   Selesnya        57.14%   Out of 18 drafts
+4   Esper           59.26%   Out of 12 drafts
 5   Bant            57.14%   Out of 9 drafts
 6   4c no green     57.14%   Out of 11 drafts
-7   Boros           56.1%   Out of 16 drafts
-8   Esper           56.0%   Out of 11 drafts
-9   5c              54.55%   Out of 9 drafts
+7   Selesnya        56.82%   Out of 19 drafts
+8   Boros           56.1%   Out of 16 drafts
+9   5c              54.17%   Out of 10 drafts
 10  Jeskai          53.33%   Out of 8 drafts
 11  Naya            52.38%   Out of 9 drafts
 12  4c no black     50.0%   Out of 5 drafts
 13  Rakdos          46.51%   Out of 18 drafts
 14  Mardu           46.15%   Out of 13 drafts
-15  Gruul           40.74%   Out of 13 drafts
-16  4c no blue      40.0%   Out of 5 drafts
-17  Abzan           40.0%   Out of 7 drafts
-18  Golgari         35.0%   Out of 9 drafts
-19  Simic           33.33%   Out of 13 drafts
-20  Azorius         28.57%   Out of 7 drafts
+15  Gruul           44.83%   Out of 14 drafts
+16  Abzan           41.18%   Out of 8 drafts
+17  Sultai          40.0%   Out of 5 drafts
+18  4c no blue      40.0%   Out of 5 drafts
+19  Izzet           36.36%   Out of 5 drafts
+20  Golgari         35.0%   Out of 9 drafts
+21  Simic           34.48%   Out of 14 drafts
+22  Azorius         28.57%   Out of 7 drafts

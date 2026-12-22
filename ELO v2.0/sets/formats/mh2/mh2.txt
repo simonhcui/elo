@@ -254,3 +254,11 @@
 0,2,Rakdos,Andy
 0,2,Simic,Ethan
 0,2,Simic,Thana
+2,0,Esper,Nathan
+2,0,Gruul,Clayton
+1,1,Selesnya,Simon
+1,1,Simic,Matt Y
+1,1,Abzan,Chris A
+1,1,5c,Thana
+0,2,Izzet,Thana
+0,2,Sultai,Felix

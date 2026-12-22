@@ -90,6 +90,12 @@
         "Total Matches": 4
     },
     {
+        "Player": "Stephen",
+        "Record": "0-1",
+        "Win %": "0.00%",
+        "Total Matches": 1
+    },
+    {
         "Player": "Thana",
         "Record": "1-1",
         "Win %": "50.00%",
@@ -97,8 +103,8 @@
     },
     {
         "Player": "Tony",
-        "Record": "1-0",
-        "Win %": "100.00%",
-        "Total Matches": 1
+        "Record": "1-1",
+        "Win %": "50.00%",
+        "Total Matches": 2
     }
 ]

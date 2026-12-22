@@ -43,9 +43,9 @@
     },
     {
         "Player": "Kevin S",
-        "Record": "7-0",
-        "Win %": "100.00%",
-        "Total Matches": 7
+        "Record": "7-1",
+        "Win %": "87.50%",
+        "Total Matches": 8
     },
     {
         "Player": "Luke",
@@ -78,6 +78,12 @@
         "Total Matches": 5
     },
     {
+        "Player": "Sonny L",
+        "Record": "1-0",
+        "Win %": "100.00%",
+        "Total Matches": 1
+    },
+    {
         "Player": "Stephen",
         "Record": "0-2",
         "Win %": "0.00%",
@@ -85,9 +91,9 @@
     },
     {
         "Player": "Thana",
-        "Record": "1-1",
-        "Win %": "50.00%",
-        "Total Matches": 2
+        "Record": "2-1",
+        "Win %": "66.67%",
+        "Total Matches": 3
     },
     {
         "Player": "Tony",

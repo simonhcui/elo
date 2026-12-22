@@ -12,22 +12,22 @@
   {
     "rank": "2",
     "name": "Clayton",
-    "win_percentage": "70.00%",
-    "wins_losses": "14-6",
-    "total_drafts": "10",
-    "glicko": "1636 ± 112",
-    "gxe": "62.49%",
-    "last_date": "10-15-2026"
+    "win_percentage": "68.18%",
+    "wins_losses": "15-7",
+    "total_drafts": "11",
+    "glicko": "1616 ± 105",
+    "gxe": "60.75%",
+    "last_date": "12-17-2026"
   },
   {
     "rank": "3",
     "name": "Tony",
-    "win_percentage": "70.00%",
-    "wins_losses": "7-3",
-    "total_drafts": "5",
-    "glicko": "1577 ± 133",
-    "gxe": "57.12%",
-    "last_date": "10-15-2026"
+    "win_percentage": "66.67%",
+    "wins_losses": "8-4",
+    "total_drafts": "6",
+    "glicko": "1557 ± 120",
+    "gxe": "55.25%",
+    "last_date": "12-17-2026"
   },
   {
     "rank": "4",
@@ -41,36 +41,26 @@
   },
   {
     "rank": "5",
-    "name": "Adam S",
-    "win_percentage": "58.33%",
-    "wins_losses": "7-5",
-    "total_drafts": "6",
-    "glicko": "1568 ± 124",
-    "gxe": "56.29%",
-    "last_date": "10-15-2026"
+    "name": "Noah",
+    "win_percentage": "54.55%",
+    "wins_losses": "12-10",
+    "total_drafts": "11",
+    "glicko": "1607 ± 99",
+    "gxe": "59.90%",
+    "last_date": "12-17-2026"
   },
   {
     "rank": "6",
-    "name": "Noah",
+    "name": "Adam S",
     "win_percentage": "50.00%",
-    "wins_losses": "10-10",
-    "total_drafts": "10",
-    "glicko": "1545 ± 105",
-    "gxe": "54.18%",
-    "last_date": "10-15-2026"
+    "wins_losses": "7-7",
+    "total_drafts": "7",
+    "glicko": "1481 ± 115",
+    "gxe": "48.22%",
+    "last_date": "12-17-2026"
   },
   {
     "rank": "7",
-    "name": "Grant",
-    "win_percentage": "50.00%",
-    "wins_losses": "4-4",
-    "total_drafts": "4",
-    "glicko": "1420 ± 144",
-    "gxe": "42.70%",
-    "last_date": "8-20-2026"
-  },
-  {
-    "rank": "8",
     "name": "David K",
     "win_percentage": "50.00%",
     "wins_losses": "4-4",
@@ -80,14 +70,24 @@
     "last_date": "10-15-2026"
   },
   {
+    "rank": "8",
+    "name": "Collin",
+    "win_percentage": "45.83%",
+    "wins_losses": "11-13",
+    "total_drafts": "12",
+    "glicko": "1438 ± 91",
+    "gxe": "44.12%",
+    "last_date": "12-17-2026"
+  },
+  {
     "rank": "9",
     "name": "Eric K",
-    "win_percentage": "42.86%",
-    "wins_losses": "9-12",
-    "total_drafts": "11",
-    "glicko": "1403 ± 96",
-    "gxe": "40.95%",
-    "last_date": "8-20-2026"
+    "win_percentage": "43.48%",
+    "wins_losses": "10-13",
+    "total_drafts": "12",
+    "glicko": "1400 ± 93",
+    "gxe": "40.62%",
+    "last_date": "12-17-2026"
   },
   {
     "rank": "10",
@@ -101,13 +101,13 @@
   },
   {
     "rank": "11",
-    "name": "Collin",
-    "win_percentage": "40.91%",
-    "wins_losses": "9-13",
-    "total_drafts": "11",
-    "glicko": "1382 ± 95",
-    "gxe": "39.02%",
-    "last_date": "10-15-2026"
+    "name": "Grant",
+    "win_percentage": "40.00%",
+    "wins_losses": "4-6",
+    "total_drafts": "5",
+    "glicko": "1367 ± 130",
+    "gxe": "37.90%",
+    "last_date": "12-17-2026"
   },
   {
     "rank": "12",

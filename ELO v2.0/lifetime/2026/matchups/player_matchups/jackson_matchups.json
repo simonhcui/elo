@@ -6,6 +6,12 @@
         "Total Matches": 7
     },
     {
+        "Player": "Clayton",
+        "Record": "1-0",
+        "Win %": "100.00%",
+        "Total Matches": 1
+    },
+    {
         "Player": "Collin",
         "Record": "1-0",
         "Win %": "100.00%",
@@ -19,9 +25,9 @@
     },
     {
         "Player": "Eric K",
-        "Record": "1-1",
-        "Win %": "50.00%",
-        "Total Matches": 2
+        "Record": "2-1",
+        "Win %": "66.67%",
+        "Total Matches": 3
     },
     {
         "Player": "Grant",
@@ -61,15 +67,21 @@
     },
     {
         "Player": "Noah",
-        "Record": "5-4",
-        "Win %": "55.56%",
-        "Total Matches": 9
+        "Record": "6-4",
+        "Win %": "60.00%",
+        "Total Matches": 10
     },
     {
         "Player": "Simon",
         "Record": "3-2",
         "Win %": "60.00%",
         "Total Matches": 5
+    },
+    {
+        "Player": "Sonny L",
+        "Record": "2-0",
+        "Win %": "100.00%",
+        "Total Matches": 2
     },
     {
         "Player": "Thana",

@@ -1,5 +1,5 @@
 3,0,4c no red,Juwan
-2,1,4c no red,Matt
+2,1,4c no red,Matt Y
 2,1,Jund,Sonny
 2,1,Selesnya,Chris
 1,2,Grixis,Simon
@@ -8,7 +8,7 @@
 0,3,5c,Nick D
 3,0,Mardu,Simon
 2,1,Jeskai,Ana
-2,1,Jund,Matt
+2,1,Jund,Matt Y
 2,1,4c no white,Michael
 1,2,4c no white,Alice
 3,0,Abzan,Nick D
@@ -20,7 +20,7 @@
 1,2,Sultai,Todd
 0,3,4c no white,Travis
 3,0,Abzan,Angga
-2,1,Sultai,Matt
+2,1,Sultai,Matt Y
 2,1,5c,Simon
 2,1,Naya,Alice
 1,2,Mardu,Sonny
@@ -28,14 +28,14 @@
 1,2,Gruul,Patrick R
 0,3,Grixis,Andrew D
 3,0,Esper,Nick D
-2,1,4c no white,Matt
+2,1,4c no white,Matt Y
 2,1,Selesnya,Angga
 1,1,Grixis,Chris A
 1,2,Mardu,Juwan
 1,2,5c,Simon
 0,3,Bant,Zant
 3,0,Esper,Angga
-2,1,Sultai,Matt
+2,1,Sultai,Matt Y
 2,1,Grixis,Nick
 2,1,Abzan,Juwan
 1,2,Bant,Michael
@@ -48,7 +48,7 @@
 0,2,Abzan,Nick C
 0,2,Jeskai,Juwan
 1,1,Sultai,Chris A
-1,2,Naya,Matt
+1,2,Naya,Matt Y
 3,0,Esper,Zane
 2,1,Boros,Juwan
 2,1,Grixis,Sonny
@@ -56,7 +56,7 @@
 1,1,5c,Simon
 0,2,Naya,Angga
 0,2,Sultai,Todd
-1,2,Jund,Matt
+1,2,Jund,Matt Y
 2,1,4c no red,Simon
 1,2,Golgari,Chris A
 3,0,Selesnya,Nick D
@@ -88,7 +88,7 @@
 2,1,Abzan,Patrick H
 2,0,5c,Nick
 1,2,Temur,Mike
-2,0,4c no white,Matt
+2,0,4c no white,Matt Y
 2,0,Jund,Karen
 2,1,Boros,Simon
 2,1,4c no red,Evan S
@@ -102,7 +102,7 @@
 2,1,Sultai,Nick D
 1,2,Esper,Zane
 1,2,5c,Sonny
-0,2,Temur,Matt
+0,2,Temur,Matt Y
 0,2,Abzan,Juwan
 3,0,4c no black,Chris A
 2,1,Sultai,Simon
@@ -111,7 +111,7 @@
 1,2,Selesnya,Todd
 0,3,4c no black,David
 3,0,5c,Sonny
-2,1,4c no red,Matt
+2,1,4c no red,Matt Y
 2,1,4c no green,Adam
 2,1,Selesnya,Evan S
 1,2,Boros,Juwan
@@ -120,7 +120,7 @@
 0,3,Mardu,Brian
 3,0,Grixis,Evan S
 2,1,Abzan,Nick D
-2,1,Boros,Matt
+2,1,Boros,Matt Y
 1,1,Mardu,Ana
 1,1,Abzan,Nick C
 1,2,Jund,Vanndy
@@ -128,7 +128,7 @@
 0,2,Bant,Mike
 3,0,4c no red,Mike
 2,1,Grixis,Nick C
-2,1,Orzhov,Matt
+2,1,Orzhov,Matt Y
 2,1,Jund,Juwan
 1,2,Bant,Ana
 1,2,4c no white,Todd
@@ -139,7 +139,7 @@
 2,1,Naya,Juwan
 1,1,Selesnya,Simon
 1,2,Grixis,Adam
-0,2,Mardu,Matt
+0,2,Mardu,Matt Y
 1,2,4c no white,Walski
 0,1,Bant,Chris A
 3,0,Jund,Patrick R
@@ -154,17 +154,17 @@
 2,1,Boros,Juwan
 1,2,Sultai,Todd
 1,2,Abzan,Sonny
-0,2,Sultai,Matt
+0,2,Sultai,Matt Y
 0,2,Jund,Zane
 2,0,Grixis,Juwan
 2,0,Selesnya,Chris A
 2,1,Boros,Simon
-2,1,Sultai,Matt
+2,1,Sultai,Matt Y
 1,2,Mardu,Adam
 1,2,4c no white,Tony
 0,2,Esper,Zane
 0,2,4c no red,Sonny
-3,0,Boros,Matt
+3,0,Boros,Matt Y
 2,1,Selesnya,Luca
 2,1,Mardu,Sonny
 2,1,4c no white,Evan S
@@ -186,7 +186,7 @@
 2,1,Mardu,Sonny
 1,1,4c no white,Simon
 1,1,Abzan,John K
-1,1,Jeskai,Matt
+1,1,Jeskai,Matt Y
 1,1,Abzan,Chris A
 0,2,Esper,Zane
 0,2,Azorius,Adam
@@ -201,7 +201,7 @@
 3,0,Boros,Alberto
 2,1,Izzet,Jacob
 2,1,4c no white,Adam
-1,1,Abzan,Matt
+1,1,Abzan,Matt Y
 1,1,4c no green,Evan S
 1,2,Esper,Zane
 0,2,5c,John K
@@ -243,20 +243,20 @@
 1,1,Boros,Chris A
 1,1,Sultai,Jacob
 1,1,5c,John K
-1,1,Selesnya,Matt
+1,1,Selesnya,Matt Y
 0,2,5c,Aaron
 0,2,Grixis,Marco
 2,0,Mardu,Sonny
 2,0,Naya,Clayton
 2,0,Jund,Walski
 1,1,Grixis,Andrew N
-1,1,4c no red,Matt
+1,1,4c no red,Matt Y
 1,1,5c,Noah
 1,1,5c,Simon
 0,2,Azorius,John K
 0,2,Jeskai,Jacob
 0,2,Jund,Alan
-2,0,Grixis,Matt
+2,0,Grixis,Matt Y
 2,0,Abzan,Adam
 1,1,Gruul,John W
 1,1,Grixis,Travis
@@ -265,7 +265,7 @@
 0,2,Jeskai,John K
 0,2,Sultai,Nate
 2,0,Bant,Eric
-1,0,4c no red,Matt
+1,0,4c no red,Matt Y
 1,0,Jeskai,John K
 1,1,5c,Simon
 1,1,Rakdos,Chris A
@@ -274,13 +274,13 @@
 0,2,Boros,Luke
 2,0,Selesnya,Angga
 2,0,Sultai,Chris A
-1,0,Jund,Matt
+1,0,Jund,Matt Y
 1,1,Mardu,Simon
 1,1,Jund,Jacob
 0,2,Sultai,Andrew D
 0,2,Grixis,Andrew N
 0,2,Abzan,Travis
-2,0,Abzan,Matt
+2,0,Abzan,Matt Y
 2,0,4c no red,Alan
 1,1,4c no white,John C
 1,1,Sultai,Jason P
@@ -438,7 +438,7 @@
 2,0,4c no blue,Collin
 2,0,Grixis,David O
 1,1,Boros,Eric K
-1,1,Golgari,Matt H
+1,1,Golgari,Matt Y H
 1,1,Simic,Adam
 1,1,Orzhov,Noah
 1,1,Rakdos,Clayton
@@ -519,10 +519,10 @@
 2,1,Bant,Simon
 1,2,Golgari,Evan S
 1,2,Grixis,Vanndy
-1,2,Golgari,Matt
+1,2,Golgari,Matt Y
 0,3,Gruul,Ana
 3,0,Mono R,Juwan
-2,1,Sultai,Matt
+2,1,Sultai,Matt Y
 2,1,Naya,David
 1,1,Mardu,Chris A
 1,1,Dimir,Michael D
@@ -541,7 +541,7 @@
 0,3,Izzet,Jacob
 3,0,Temur,Nick D
 2,1,Azorius,Ana
-2,1,Selesnya,Matt
+2,1,Selesnya,Matt Y
 1,1,Esper,Chris A
 1,1,Jund,David
 1,2,Golgari,Michael D
@@ -550,7 +550,7 @@
 2,0,Azorius,Nick D
 2,0,Izzet,Chris A
 2,1,Boros,Michael D
-1,1,Rakdos,Matt
+1,1,Rakdos,Matt Y
 1,1,Sultai,Ana
 1,2,Orzhov,Nick C
 0,2,Golgari,Adam
@@ -572,7 +572,7 @@
 1,1,4c no black,Simon
 1,2,Boros,Khang
 0,2,Rakdos,Juwan
-0,2,Sultai,Matt
+0,2,Sultai,Matt Y
 3,0,Rakdos,Todd
 2,1,Selesnya,Chris A
 2,1,4c no red,Simon
@@ -585,11 +585,11 @@
 2,1,Bant,Jacob
 2,1,Azorius,Todd
 1,1,4c no black,Simon
-1,1,Abzan,Matt
+1,1,Abzan,Matt Y
 1,2,Sultai,Sonny
 0,2,Naya,Travis
 0,2,Boros,Chris A
-2,0,Abzan,Matt
+2,0,Abzan,Matt Y
 2,0,Rakdos,Charles
 1,1,Izzet,Chris A
 1,1,Bant,Travis
@@ -598,7 +598,7 @@
 0,2,Abzan,Brian H
 0,2,4c no black,Jacob
 3,0,Naya,Luca
-2,1,Izzet,Matt
+2,1,Izzet,Matt Y
 2,1,Esper,Nick D
 1,2,Selesnya,Zane
 1,2,Dimir,Simon
@@ -651,7 +651,7 @@
 2,0,Azorius,Tony
 2,0,Dimir,Juwan
 1,1,Orzhov,Alan
-1,1,Temur,Matt
+1,1,Temur,Matt Y
 1,1,Boros,Alberto
 1,1,Temur,Nick D
 0,2,Orzhov,Pat
@@ -668,7 +668,7 @@
 2,0,Orzhov,Collin
 1,1,Azorius,Simon
 1,1,Rakdos,Tony
-1,1,Naya,Matt Y
+1,1,Naya,Matt Y Y
 1,1,Naya,Grace
 0,2,Golgari,Travis
 0,2,Grixis,Jacob
@@ -700,7 +700,7 @@
 2,0,Mardu,Bradley Smith
 1,1,Simic,Andrew D
 1,1,Dimir,Charles
-1,1,Selesnya,Matt Y
+1,1,Selesnya,Matt Y Y
 1,1,Golgari,Michael D
 0,2,Dimir,Jacob
 0,2,Mardu,John K
@@ -710,11 +710,11 @@
 1,1,Selesnya,Juwan
 1,1,Naya,Brian H
 1,1,Mardu,Jacob
-1,1,Izzet,Matt Y
+1,1,Izzet,Matt Y Y
 1,1,Orzhov,Evan S
 0,2,Golgari,Michael D
 0,2,Gruul,Luca
-2,0,Golgari,Matt Y
+2,0,Golgari,Matt Y Y
 2,0,Dimir,Andrew D
 2,1,Orzhov,Stephen
 1,1,Gruul,Chris A
@@ -724,7 +724,7 @@
 0,2,Bant,John K
 2,0,Izzet,Clayton
 2,0,Rakdos,Travis
-1,1,Gruul,Matt Y
+1,1,Gruul,Matt Y Y
 1,1,Selesnya,Juwan
 1,1,Dimir,Noah
 1,1,Golgari,Karen
@@ -733,7 +733,7 @@
 2,0,Izzet,Noah
 2,0,Dimir,Nathan
 1,1,Orzhov,An
-1,1,Gruul,Matt Y
+1,1,Gruul,Matt Y Y
 1,1,Golgari,Karen
 1,1,Selesnya,Brian H
 0,2,Azorius,Kent
@@ -863,7 +863,7 @@
 0,2,Orzhov,Travis
 2,0,Dimir,Chris A
 1,0,Mardu,Luca
-1,0,4c no blue,Matt
+1,0,4c no blue,Matt Y
 1,1,4c no green,Stephen
 1,1,Izzet,Kian
 1,1,Sultai,Andrew
@@ -871,7 +871,7 @@
 0,2,Golgari,Jacob
 2,0,Izzet,Clayton
 2,0,Rakdos,Tony
-1,1,Abzan,Matt
+1,1,Abzan,Matt Y
 1,1,Boros,John K
 1,1,Golgari,Adam
 1,1,Esper,Alan
@@ -897,7 +897,7 @@
 2,0,Rakdos,Chris A
 1,1,Azorius,Simon
 1,1,Selesnya,Todd
-1,1,Bant,Matt
+1,1,Bant,Matt Y
 1,1,Boros,Nick D
 0,2,Jeskai,Sonny
 0,2,Gruul,Walski
@@ -908,7 +908,7 @@
 1,2,Golgari,Juwan
 1,2,Selesnya,Khang
 0,2,Boros,Todd
-0,2,Dimir,Matt
+0,2,Dimir,Matt Y
 3,0,Boros,Sonny
 2,1,Rakdos,Chris A
 2,1,Dimir,Juwan
@@ -916,9 +916,9 @@
 1,2,Jund,Adam
 1,2,Abzan,Nick D
 0,2,Temur,Zane
-0,2,Simic,Matt
+0,2,Simic,Matt Y
 2,0,Selesnya,Simon
-2,0,Rakdos,Matt
+2,0,Rakdos,Matt Y
 2,1,Sultai,Zane
 2,1,Temur,Nick C
 1,2,Grixis,Nick D
@@ -926,7 +926,7 @@
 0,2,Dimir,Chris A
 0,2,Gruul,Juwan
 3,0,Dimir,Juwan
-3,0,4c no red,Matt
+3,0,4c no red,Matt Y
 2,1,4c no black,Sonny
 2,1,Rakdos,Brian H
 2,1,Izzet,Nick D
@@ -937,7 +937,7 @@
 0,2,Bant,Simon
 3,0,Mono B,Adam
 2,1,Golgari,Chris A
-2,1,Boros,Matt
+2,1,Boros,Matt Y
 2,1,Izzet,Nick D
 1,2,Boros,Juwan
 1,2,4c no red,Sonny
@@ -946,14 +946,14 @@
 3,0,Dimir,Evan S
 2,1,Grixis,Nick D
 2,1,Naya,Adam
-1,2,Boros,Matt
+1,2,Boros,Matt Y
 1,2,Boros,Chris A
 1,2,Dimir,John K
 1,2,Golgari,Nick C
 0,3,Dimir,Ana
 3,0,Izzet,Chris A
 2,1,Boros,Nick C
-2,1,Temur,Matt
+2,1,Temur,Matt Y
 1,1,Orzhov,Patrick H
 1,2,Dimir,Zane
 0,2,Gruul,Nick D
@@ -965,11 +965,11 @@
 1,1,Bant,Tony
 1,2,Orzhov,Zane
 0,2,5c,Sonny
-0,2,Bant,Matt
+0,2,Bant,Matt Y
 1,0,Selesnya,Clayton
 1,0,Simic,Nick D
 1,0,4c no blue,Alan
-1,0,Dimir,Matt
+1,0,Dimir,Matt Y
 1,0,Azorius,Chris A
 0,1,Mardu,Christiaan
 0,1,Dimir,Juwan
@@ -978,7 +978,7 @@
 0,1,Gruul,Jacob
 2,0,Rakdos,Ivan
 2,0,Simic,Andrew D
-1,1,Temur,Matt
+1,1,Temur,Matt Y
 1,1,Mardu,Charles
 1,1,Jund,Alan
 1,1,Orzhov,Stephen
@@ -986,7 +986,7 @@
 0,2,Boros,John C
 2,0,4c no red,Clayton
 2,0,Jeskai,Daniel Lopez
-1,1,Sultai,Matt Y
+1,1,Sultai,Matt Y Y
 1,1,Temur,Nick D
 1,1,Gruul,Travis
 1,1,Dimir,Stephen
@@ -995,7 +995,7 @@
 2,0,Golgari,Jesse Luong
 2,0,Rakdos,Juwan
 1,1,Esper,Andrew N
-1,1,Bant,Matt Y
+1,1,Bant,Matt Y Y
 1,1,Dimir,Clayton
 1,1,Bant,Noah
 0,2,Golgari,Christiaan
@@ -1004,7 +1004,7 @@
 2,0,4c no black,Collin
 1,1,Azorius,Nick D
 1,1,Orzhov,Adam
-1,1,Abzan,Matt H
+1,1,Abzan,Matt Y H
 1,1,Izzet,Chris A
 0,2,Bant,Stephen
 0,2,Golgari,Christiaan
@@ -1016,7 +1016,7 @@
 1,1,Selesnya,Kevin S
 1,1,Izzet,Luis
 1,1,Rakdos,David K
-0,2,Naya,Matt Y
+0,2,Naya,Matt Y Y
 0,2,Dimir,Walski
 2,0,Golgari,Stephen
 2,0,Esper,Ana
@@ -1042,23 +1042,23 @@
 1,1,Jund,Thana
 1,1,Rakdos,Eric K
 0,2,Boros,Noah
-0,2,Boros,Matt Y
+0,2,Boros,Matt Y Y
 0,2,Selesnya,David K
 2,0,Sultai,Nick D
 2,0,5c,Clayton
 1,1,Boros,Nathan
-1,1,Simic,Matt Y
+1,1,Simic,Matt Y Y
 0,2,Selesnya,David K
 0,2,Orzhov,Thana
 2,0,Rakdos,Nathan
 2,0,Sultai,Clayton
 1,1,Golgari,Simon
-1,1,Bant,Matt Y
+1,1,Bant,Matt Y Y
 0,2,Boros,Thana
 0,2,Sultai,David K
 2,0,Gruul,Thana
 1,1,Selesnya,Winston
-1,0,Sultai,Matt Y
+1,0,Sultai,Matt Y Y
 1,1,Bant,Clayton
 1,1,Orzhov,Stephen
 1,1,Dimir,Juwan
@@ -1069,10 +1069,10 @@
 1,1,Dimir,Winston
 1,1,Simic,David K
 1,1,Orzhov,Thana
-0,1,Selesnya,Matt Y
+0,1,Selesnya,Matt Y Y
 0,1,Esper,Stephen
 0,2,Bant,Todd
-2,0,Orzhov,Matt Y
+2,0,Orzhov,Matt Y Y
 1,1,Selesnya,David K
 1,1,Dimir,Nick D
 1,1,Simic,Thana
@@ -1084,7 +1084,7 @@
 1,1,Rakdos,Simon
 1,1,Gruul,Daniel C
 1,1,Azorius,Jackson
-0,2,Sultai,Matt Y
+0,2,Sultai,Matt Y Y
 0,2,Rakdos,Nathan
 2,0,Izzet,Nick D
 2,0,Azorius,Jackson
@@ -1102,7 +1102,7 @@
 1,1,4c no red,Noah
 1,1,4c no black,Jackson
 1,1,Izzet,Kent
-1,1,Golgari,Matt Y
+1,1,Golgari,Matt Y Y
 1,1,Azorius,Nick D
 0,2,Jund,David K
 0,2,5c,Sonny
@@ -1113,7 +1113,7 @@
 1,2,Mardu,Zane
 1,2,Gruul,Simon
 0,3,Bant,Evan
-2,0,5c,Matt
+2,0,5c,Matt Y
 2,0,Selesnya,Chris A
 1,1,Jeskai,Nick D
 1,1,Esper,Ana
@@ -1139,11 +1139,11 @@
 2,1,Azorius,Zane
 2,1,Jund,Simon
 1,1,Grixis,Nick D
-1,1,4c no red,Matt
+1,1,4c no red,Matt Y
 1,2,Naya,Chris A
 0,2,4c no blue,Tony
 0,2,Simic,Adam
-2,0,Rakdos,Matt
+2,0,Rakdos,Matt Y
 2,0,Bant,Zane
 2,1,4c no white,Adam
 2,1,5c,Sonny
@@ -1163,19 +1163,19 @@
 2,1,4c no green,Simon
 2,1,Rakdos,Juwan
 1,1,Boros,Chris A
-1,1,Orzhov,Matt
+1,1,Orzhov,Matt Y
 1,2,Gruul,Adam
 1,2,Jund,Evan S
 0,3,Esper,Jacob
 3,0,Esper,Adam
 2,1,Grixis,Juwan
-2,1,Grixis,Matt
+2,1,Grixis,Matt Y
 1,1,5c,Chris A
 1,1,Selesnya,Ana
 1,2,Grixis,Nick D
 0,2,Abzan,Evan S
 0,2,Bant,Nick C
-3,0,Naya,Matt
+3,0,Naya,Matt Y
 2,1,Grixis,Simon
 1,1,Boros,Brian H
 1,1,Selesnya,Patrick R
@@ -1186,12 +1186,12 @@
 3,0,Esper,Adam
 2,1,Orzhov,Todd
 1,1,4c no green,Juwan
-1,1,4c no red,Matt
+1,1,4c no red,Matt Y
 1,1,4c no white,Evan S
 1,1,Naya,John K
 0,2,Golgari,Michael D
 0,2,Rakdos,Jacob
-3,0,Rakdos,Matt
+3,0,Rakdos,Matt Y
 2,1,Boros,David
 2,1,4c no black,Nick R
 1,1,Esper,Evan S
@@ -1200,7 +1200,7 @@
 0,2,4c no green,Juwan
 0,2,Selesnya,John K
 3,0,Selesnya,Juwan
-2,1,4c no green,Matt
+2,1,4c no green,Matt Y
 2,1,Rakdos,Adam
 2,1,Grixis,Simon
 1,2,Golgari,Chris A
@@ -1208,7 +1208,7 @@
 0,2,Selesnya,Zane
 0,2,Abzan,Evan S
 3,0,Gruul,Chris A
-2,1,Rakdos,Matt
+2,1,Rakdos,Matt Y
 2,1,Bant,Zane
 1,1,Grixis,Nick D
 1,1,Boros,David
@@ -1220,10 +1220,10 @@
 2,1,Boros,Ana
 2,1,Orzhov,Zane
 1,2,Gruul,David
-1,2,4c no green,Matt
+1,2,4c no green,Matt Y
 0,2,Selesnya,Nick C
 0,2,Golgari,Chris A
-2,0,4c no red,Matt
+2,0,4c no red,Matt Y
 2,0,Orzhov,Clayton
 2,1,Rakdos,Tony
 1,1,Jeskai,Chris A
@@ -1240,7 +1240,7 @@
 3,0,Izzet,Clayton
 2,1,Orzhov,Todd
 2,1,4c no blue,Adam
-1,1,Mardu,Matt
+1,1,Mardu,Matt Y
 1,1,Sultai,AJ
 1,1,Sultai,Zane
 0,2,Azorius,Sonny
@@ -1251,11 +1251,11 @@
 1,1,Gruul,David
 1,1,Golgari,John K
 1,2,Boros,Todd
-1,2,Mardu,Matt
+1,2,Mardu,Matt Y
 0,3,Dimir,Reilly
 1,0,Grixis,Nick D
 1,0,4c no green,John K
-1,0,4c no red,Matt
+1,0,4c no red,Matt Y
 1,0,Gruul,Todd
 0,1,Orzhov,Marco
 0,1,Esper,Chris A
@@ -1279,20 +1279,20 @@
 2,0,Bant,Alan
 2,0,Orzhov,Alberto
 2,1,Golgari,Juwan
-1,1,Jund,Matt
+1,1,Jund,Matt Y
 1,2,4c no white,Nick D
 1,1,Jeskai,Tony
 0,2,Selesnya,Pat
 0,2,Grixis,Ian C
 2,0,Grixis,Ana
-2,0,Mardu,Matt
+2,0,Mardu,Matt Y
 1,1,Grixis,Nick D
 1,1,Bant,Juwan
 1,1,Selesnya,Brian H
 1,1,Golgari,Travis
 0,2,Azorius,RJ
 0,2,Jeskai,Winston
-2,0,Orzhov,Matt
+2,0,Orzhov,Matt Y
 2,0,Grixis,Nick D
 1,1,Selesnya,Alberto
 1,1,Azorius,Winston
@@ -1306,11 +1306,11 @@
 1,0,Mardu,Alan
 1,0,Grixis,Nick D
 0,1,Sultai,Jacob
-0,1,4c no blue,Matt
+0,1,4c no blue,Matt Y
 0,1,Izzet,Juwan
 0,1,Gruul,Chrisiaan
 0,1,Simic,Stephen
-2,0,Jund,Matt
+2,0,Jund,Matt Y
 2,0,Grixis,Ana
 1,1,Orzhov,Juwan
 1,1,Rakdos,Noah
@@ -1318,7 +1318,7 @@
 1,1,4c no green,Nick D
 0,2,4c no black,Nick C
 0,2,Naya,Alan
-2,0,Mardu,Matt
+2,0,Mardu,Matt Y
 2,0,4c no black,Nick D
 1,1,Naya,Winston
 1,1,Orzhov,Luca
@@ -1331,14 +1331,14 @@
 1,1,Temur,Simon
 1,1,Naya,Juwan
 1,1,Mardu,Ana
-1,1,Mardu,Matt
+1,1,Mardu,Matt Y
 0,2,Simic,Jacob
 0,2,Izzet,Patrick H
 2,0,Jeskai,Noah
 2,0,Selesnya,Clayton
 1,1,Gruul,Travis
 1,1,Bant,Ana
-1,1,Grixis,Matt Y
+1,1,Grixis,Matt Y Y
 1,1,Grixis,Juwan
 0,2,Gruul,Eric C
 0,2,Orzhov,Stephen
@@ -1350,7 +1350,7 @@
 1,1,Mardu,Nick D
 1,1,Naya,Kevin S
 0,2,Rakdos,David K
-0,2,Grixis,Matt Y
+0,2,Grixis,Matt Y Y
 0,2,4c no blue,Zane
 2,0,4c no blue,Noah
 2,0,Grixis,Nick D
@@ -1358,7 +1358,7 @@
 1,1,Boros,Nathan
 1,1,Gruul,Simon
 1,1,Mardu,David K
-1,1,4c no red,Matt Y
+1,1,4c no red,Matt Y Y
 0,2,Rakdos,Andy
 0,2,Simic,Ethan
 0,2,Simic,Thana
@@ -1376,7 +1376,7 @@
 3,0,Bant,Sonny
 2,1,Rakdos,Alberto
 1,1,Temur,Zane
-1,1,Simic,Matt
+1,1,Simic,Matt Y
 1,2,Temur,Tony
 1,2,Boros,Alan
 1,2,4c no white,Stephen
@@ -1404,14 +1404,14 @@
 0,3,4c no white,Jacob
 2,0,Bant,Juwan
 2,0,Boros,Todd
-1,1,4c no white,Matt
+1,1,4c no white,Matt Y
 1,1,Dimir,Nick D
 1,1,5c,John K
 1,1,Simic,Stephen
 0,2,Jund,Jacob
 0,2,Jeskai,Chris A
 2,0,4c no black,Juwan
-2,0,Jund,Matt
+2,0,Jund,Matt Y
 2,1,Orzhov,Todd
 1,1,Orzhov,Chris A
 1,1,Bant,Travis
@@ -1419,7 +1419,7 @@
 0,2,Rakdos,John K
 0,2,Jeskai,Jacob
 2,0,Simic,Tony
-2,0,Mardu,Matt
+2,0,Mardu,Matt Y
 2,1,Esper,Nick D
 1,1,Boros,Chris A
 0,1,Simic,John K
@@ -1430,14 +1430,14 @@
 2,0,Abzan,Sonny
 1,1,Gruul,Chris A
 1,1,Dimir,Stephen
-1,1,4c no blue,Matt
+1,1,4c no blue,Matt Y
 1,1,Temur,Tony
 1,1,Boros,Luca
 1,1,Rakdos,Simon
 0,2,Simic,John K
 0,2,Selesnya,Jacob
 2,0,4c no black,Nick D
-2,0,Temur,Matt
+2,0,Temur,Matt Y
 2,1,Orzhov,Jacob
 1,1,Jund,Alan
 1,1,Selesnya,Luca
@@ -1448,14 +1448,14 @@
 1,0,Dimir,Simon
 1,0,Jund,Nick D
 1,0,Izzet,Clayton
-1,0,4c no white,Matt
+1,0,4c no white,Matt Y
 0,1,Azorius,Chris A
 0,1,Esper,Jacob
 0,1,Jund,Juwan
 0,1,4c no black,Alan
 0,1,Boros,Stephen
 2,0,Jeskai,Chris A
-2,0,Temur,Matt
+2,0,Temur,Matt Y
 1,1,Simic,Jacob
 1,1,Esper,Simon
 1,1,Grixis,Luca
@@ -1466,7 +1466,7 @@
 0,2,Orzhov,Harrison
 2,0,Temur,Walski
 2,0,Temur,Alan
-1,1,Rakdos,Matt
+1,1,Rakdos,Matt Y
 1,1,Temur,Andrew N
 1,1,Sultai,Sonny
 1,1,Selesnya,Luca
@@ -1476,7 +1476,7 @@
 0,2,Orzhov,John K
 2,0,Jund,Alan
 2,0,Jund,Nick D
-1,1,4c no green,Matt
+1,1,4c no green,Matt Y
 1,1,Grixis,Noah
 1,1,Simic,Nick C
 1,1,Rakdos,Juwan
@@ -1484,7 +1484,7 @@
 0,2,Azorius,Ana
 2,0,Dimir,Ivan
 2,0,Gruul,Chris A
-1,1,Golgari,Matt
+1,1,Golgari,Matt Y
 1,1,Dimir,Stephen
 1,1,Boros,Simon
 1,1,Abzan,Adam
@@ -1499,7 +1499,7 @@
 0,2,Rakdos,Travis
 0,2,Jeskai,Jesse
 2,0,Jund,Nick D
-2,0,Temur,Matt
+2,0,Temur,Matt Y
 2,1,Gruul,Ana
 1,1,Jeskai,Winston
 1,1,Sultai,Patrick H
@@ -1508,7 +1508,7 @@
 0,2,Rakdos,Kian
 2,0,Temur,Nick D
 2,0,Temur,Alan
-1,1,Temur,Matt
+1,1,Temur,Matt Y
 1,1,Orzhov,Patrick H
 1,1,Jeskai,Ana
 1,1,Boros,Juwan
@@ -1521,10 +1521,10 @@
 1,1,Rakdos,John W
 1,1,Selesnya,Michael D
 0,2,Selesnya,Grant
-0,2,Temur,Matt Y
+0,2,Temur,Matt Y Y
 2,0,Sultai,Simon
 2,0,Dimir,Noah
-1,1,4c no black,Matt Y
+1,1,4c no black,Matt Y Y
 1,1,Abzan,Adam
 1,1,Gruul,Stephen
 1,1,Boros,Max M
@@ -1554,7 +1554,7 @@
 1,2,Dimir,Zane
 0,2,Rakdos,Sonny
 0,2,Naya,Evan K
-2,0,Rakdos,Matt
+2,0,Rakdos,Matt Y
 2,0,Abzan,Tony
 2,1,Azorius,Brian H
 2,1,Selesnya,Chris A
@@ -1569,8 +1569,8 @@
 0,1,5c,Simon
 0,1,Izzet,Michael D
 0,1,Sultai,John K
-0,1,Rakdos,Matt
-1,0,Mardu,Matt
+0,1,Rakdos,Matt Y
+1,0,Mardu,Matt Y
 2,0,Selesnya,Juwan
 2,1,Gruul,Nick R
 1,1,Azorius,Chris A
@@ -1585,10 +1585,10 @@
 1,1,Dimir,Simon
 1,1,Rakdos,Kian
 1,1,Rakdos,Andrew D
-0,2,Temur,Matt
+0,2,Temur,Matt Y
 0,2,Simic,Jacob
 0,2,Selesnya,Stephen
-2,0,Naya,Matt
+2,0,Naya,Matt Y
 2,0,Esper,Adam
 1,1,Sultai,Alan
 1,1,Orzhov,Tony
@@ -1602,14 +1602,14 @@
 1,1,4c no red,Adam
 1,1,Selesnya,Eric
 1,1,Dimir,Noah
-0,2,4c no green,Matt
+0,2,4c no green,Matt Y
 0,2,Rakdos,Jesse
 2,0,Rakdos,Simon
 2,0,Azorius,Eric
 1,1,Bant,Tony
 1,1,Boros,Luca
 1,1,Azorius,Bradley
-1,1,4c no red,Matt
+1,1,4c no red,Matt Y
 0,2,Orzhov,Alan
 0,2,Rakdos,Nico
 2,0,Rakdos,Angga
@@ -1617,16 +1617,16 @@
 1,1,Boros,John C
 1,1,Simic,Juwan
 1,1,5c,Alan
-1,1,Selesnya,Matt
+1,1,Selesnya,Matt Y
 0,2,Izzet,Nick D
 0,2,Azorius,Travis
-2,0,Rakdos,Matt Y
+2,0,Rakdos,Matt Y Y
 2,0,Rakdos,Eric K
 1,1,Abzan,Noah
 1,1,Sultai,Adam
 1,1,Azorius,Collin
 1,1,Dimir,Thana
-0,2,Azorius,Matt H
+0,2,Azorius,Matt Y H
 0,2,Izzet,Clayton
 2,0,Dimir,Clayton
 1,0,Dimir,Tony
@@ -1844,14 +1844,14 @@
 0,2,Gruul,David K
 0,2,Esper,Mark
 2,0,Simic,Clayton
-2,0,Esper,Matt Y
+2,0,Esper,Matt Y Y
 2,1,Orzhov,Simon
 2,1,Mardu,Juwan
 1,2,Simic,Angga
 1,2,Gruul,Evan S
 0,2,Azorius,Karen
 0,2,Abzan,Chris K
-2,0,Bant,Matt Y
+2,0,Bant,Matt Y Y
 2,0,Orzhov,Juwan
 2,1,Gruul,Eric
 1,1,Esper,Simon
@@ -1877,7 +1877,7 @@
 0,3,Gruul,Judre
 1,0,Azorius,Simon
 1,0,Gruul,Juwan
-1,0,Orzhov,Matt Y
+1,0,Orzhov,Matt Y Y
 1,0,Rakdos,John K
 0,1,4c no green,Clayton
 0,1,Rakdos,Michael D
@@ -1885,11 +1885,11 @@
 0,1,Bant,Tony
 2,0,Simic,Chris A
 2,0,Rakdos,Jacob
-1,0,Mardu,Matt Y
+1,0,Mardu,Matt Y Y
 0,1,Esper,Juwan
 0,2,Azorius,Grant
 0,2,Temur,Simon
-1,0,Esper,Matt Y
+1,0,Esper,Matt Y Y
 1,0,Simic,Chris A
 1,0,Orzhov,Jacob
 1,0,Rakdos,Todd
@@ -1907,7 +1907,7 @@
 0,2,Esper,Ben
 2,0,Azorius,Clayton
 2,0,Gruul,Karen
-1,1,Mardu,Matt Y
+1,1,Mardu,Matt Y Y
 1,1,4c no black,Noah
 1,1,Simic,Tony
 1,1,Azorius,Nathan
@@ -1919,18 +1919,18 @@
 1,1,Temur,Collin
 1,1,Rakdos,Noah
 1,1,Mardu,David K
-0,2,Esper,Matt Y
+0,2,Esper,Matt Y Y
 0,2,Orzhov,Nathan
 2,0,Rakdos,Adam S
 2,0,Gruul,Eric K
 1,1,Rakdos,Tony
 1,1,Azorius,Aaron
-1,1,4c no black,Matt Y
+1,1,4c no black,Matt Y Y
 1,1,Orzhov,Stephen
 0,2,Esper,Nathan
 0,2,Esper,Collin
 3,0,Rakdos,Evan S
-2,1,Boros,Matt Y
+2,1,Boros,Matt Y Y
 2,1,Gruul,Chris A
 2,1,Bant,Zane
 1,2,Grixis,Nick D
@@ -1941,12 +1941,12 @@
 2,1,Dimir,Chris A
 1,1,Orzhov,Simon
 1,1,Naya,Zane
-1,0,Selesnya,Matt Y
+1,0,Selesnya,Matt Y Y
 1,2,Grixis,Sonny
 0,1,Azorius,Long
 0,2,Orzhov,John K
 2,0,Abzan,Tony
-2,0,Boros,Matt Y
+2,0,Boros,Matt Y Y
 2,1,Gruul,Luca
 2,1,Azorius,Vincent
 2,1,Temur,Sonny
@@ -1962,7 +1962,7 @@
 1,1,Rakdos,Luis
 1,1,Golgari,Todd
 0,2,Azorius,John K
-0,2,Abzan,Matt Y
+0,2,Abzan,Matt Y Y
 0,2,Grixis,Sonny
 2,0,4c no black,Todd
 2,0,Azorius,Clayton
@@ -1970,7 +1970,7 @@
 1,1,Boros,Andrew D
 0,2,Rakdos,John K
 0,2,Golgari,Luis
-2,0,Azorius,Matt Y
+2,0,Azorius,Matt Y Y
 2,0,Golgari,Sonny
 1,1,Temur,Sonny
 1,1,4c no blue,Zane
@@ -1986,7 +1986,7 @@
 1,1,Naya,Patrick H
 0,1,Naya,Jacob
 0,1,Rakdos,Evan S
-2,0,Azorius,Matt Y
+2,0,Azorius,Matt Y Y
 2,0,Mono B,Aaron
 1,1,4c no white,Brian H
 1,1,Azorius,Luca
@@ -1994,7 +1994,7 @@
 0,1,Golgari,Nick R
 0,1,Golgari,Marco
 0,2,Rakdos,John K
-2,0,Orzhov,Matt Y
+2,0,Orzhov,Matt Y Y
 2,0,Dimir,Luis
 1,1,Dimir,Eric K
 0,1,Izzet,Walski
@@ -2002,7 +2002,7 @@
 1,1,Rakdos,Jacob
 1,1,Selesnya,Kevin S
 0,2,Naya,Zane
-2,0,Golgari,Matt H
+2,0,Golgari,Matt Y H
 2,0,Azorius,Eric K
 1,1,Azorius,Noah
 1,1,Rakdos,Clayton
@@ -2018,3 +2018,912 @@
 1,1,Selesnya,Clayton
 0,2,Orzhov,Brian H
 0,2,4c no green,Travis
+2,0,Boros,Tony
+2,0,Orzhov,Todd
+2,0,Selesnya,Collin
+2,0,Rakdos,Adam
+1,1,5c,Adam
+1,1,Simic,Eric K
+0,2,4c no white,Stephen
+0,2,Gruul,Matt Y Y
+0,2,4c no black,Zane
+0,2,Boros,Jesse
+2,0,Dimir,Matt Y Y
+2,0,Grixis,Collin
+2,0,Jund,Zane
+1,1,Naya,Kevin S
+1,1,Naya,Todd
+1,1,Abzan,Harrison
+1,1,Orzhov,Eric K
+0,2,4c no black,Tony
+0,2,Mardu,Adam
+0,2,Dimir,Stephen
+2,0,Boros,Chris A
+1,0,Azorius,Ivan
+1,0,Gruul,Zane
+1,1,Dimir,Adam
+1,1,Izzet,Alan
+0,1,Mardu,Matt Y Y
+0,1,Golgari,Stephen
+0,2,Abzan,Harrison
+3,0,Orzhov,Simon
+2,1,Dimir,Harrison
+2,1,Jund,Juwan
+1,1,Simic,Nick D
+1,1,Bant,Patrick H
+1,2,Naya,Travis
+0,2,Boros,Eli
+0,2,Izzet,Kian
+2,0,Dimir,Bradley Smith
+2,0,Orzhov,Noah
+1,1,Selesnya,Juwan
+1,1,Orzhov,Nick D
+1,1,Simic,Winston
+1,1,Dimir,Todd
+0,2,Izzet,Travis
+0,2,Rakdos,Jesse
+2,0,Azorius,Noah
+2,0,Boros,Alan
+1,1,Golgari,Ivan
+1,1,Azorius,Juwan
+1,1,Izzet,Harrison
+1,1,Esper,Adam
+0,2,4c no white,Chris A
+0,2,Rakdos,Luca
+2,0,Temur,Noah
+2,0,Azorius,Luca
+1,1,Esper,Marco
+1,1,5c,Simon
+1,1,Orzhov,Chris A
+1,1,Golgari,Walski
+1,1,Abzan,Collin
+1,1,Rakdos,Matt Y Y
+0,2,Gruul,Harrison
+0,2,Boros,Kevin S
+2,0,Gruul,Zane
+2,0,Simic,Matt Y Y
+1,1,Bant,Simon
+1,1,Sultai,Luis
+1,1,Orzhov,John K
+1,1,Selesnya,Chris A
+0,2,Jeskai,Todd
+0,2,Golgari,Luca
+2,0,Selesnya,Matt Y Y
+1,0,Esper,Luis
+1,1,Gruul,Chris A
+1,1,Dimir,John K
+1,1,Rakdos,Zane
+1,1,Temur,Noah
+0,1,Izzet,Luca
+0,2,5c,Simon
+2,0,Izzet,Eric K
+2,0,Naya,Harrison
+1,1,Rakdos,Zane
+1,1,Dimir,Andrew D
+1,1,Gruul,Adam
+1,1,Esper,Max P
+0,2,Naya,Matt Y Y
+0,2,Azorius,Marco
+2,0,Rakdos,Adam
+2,0,Dimir,Noah
+1,1,Selesnya,Matt Y Y
+1,1,Dimir,Zane
+1,1,Golgari,Andrew D
+1,1,Selesnya,Max P
+0,2,Esper,Harrison
+0,2,Gruul,Marco
+2,0,Gruul,Collin
+1,0,Orzhov,Adam
+1,0,Grixis,Alan
+1,1,Boros,Eric K
+1,1,Golgari,Tony
+1,1,Naya,John K
+0,2,Azorius,Luke
+0,2,Golgari,Simon
+2,0,Orzhov,Matt Y Y
+2,0,Gruul,Alan
+1,1,Orzhov,Collin
+1,1,Mardu,Simon
+1,1,Dimir,Eric K
+1,1,Simic,Chris A
+0,2,Azorius,Luke
+0,2,Gruul,John K
+2,0,Azorius,Eric K
+2,0,5c,John K
+1,1,Rakdos,Alan
+1,1,Jund,Chris H
+1,1,Grixis,Nick D
+1,1,Rakdos,Andrew D
+0,2,Orzhov,Tony
+0,2,Simic,Chris A
+2,0,Azorius,Nick D
+2,0,Azorius,Eric K
+1,1,Gruul,Chris A
+1,1,Azorius,Chris H
+1,1,Golgari,Noah
+1,1,5c,Tony
+1,1,Esper,Alan
+1,1,Selesnya,Andrew D
+0,2,Jund,John K
+0,2,Golgari,Simon
+2,0,Azorius,Andrew N
+2,0,Sultai,Matt Y Y
+1,1,Jeskai,Angga
+1,1,Izzet,Chris A
+1,1,Boros,Andrew D
+1,1,Selesnya,Nick D
+0,2,Orzhov,Travis
+0,2,Golgari,Jacob
+2,0,Gruul,Sonny
+2,0,Naya,Matt Y Y
+1,1,Orzhov,Tony
+1,1,Golgari,Stephen
+1,1,Mardu,Harrison
+1,1,Dimir,Chris A
+0,2,Gruul,Marco
+0,2,Izzet,Eric K
+2,0,Izzet,Chris A
+2,0,Dimir,Luis
+1,1,Boros,Tony
+1,1,Mardu,John K
+1,1,4c no black,Juwan
+1,1,Bant,Stephen
+0,2,Jund,Matt Y Y
+0,2,Temur,Walski
+2,0,Izzet,Jacob
+1,0,Rakdos,John K
+1,0,Naya,Matt Y Y
+1,1,Dimir,Chris A
+1,1,Abzan,Walski
+1,1,Golgari,Stephen
+0,2,Gruul,Juwan
+0,2,Dimir,Kevin S
+2,0,Abzan,Matt Y Y
+2,0,Abzan,Stephen
+1,1,Izzet,Chris A
+1,1,Sultai,Aaron
+1,1,Gruul,John K
+1,1,Dimir,Luke
+0,2,Mono G,Marco
+0,2,4c no green,Jacob
+2,0,Rakdos,Andrew
+2,0,4c no blue,Matt Y Y
+1,1,Boros,Chris A
+1,1,Mono U,Collin
+1,1,Azorius,Stephen
+0,1,Mardu,Tony
+0,2,Dimir,Luke
+0,1,Gruul,Jacob
+1,0,Boros,Eric K
+1,0,Jund,Jacob
+2,0,Selesnya,Travis
+2,0,Golgari,Luke
+1,1,Orzhov,Pat Sun
+1,1,Naya,Hanul
+1,1,Golgari,Noah
+0,2,Esper,Patrick H
+0,2,Jeskai,Oscar
+0,2,Azorius,Kai
+2,0,Esper,Luke
+2,0,Selesnya,Eric K
+1,1,Jund,Noah
+1,1,Azorius,Simon
+1,1,Sultai,Travis
+1,1,Dimir,Patrick H
+0,2,Boros,Oscar
+0,2,Selesnya,Hanul
+2,0,Temur,Noah
+2,0,Abzan,Alan
+1,1,Golgari,Collin
+1,1,Esper,Patrick H
+1,1,Temur,Travis
+1,1,Boros,Nick C
+0,2,Gruul,Matt Y Y Y
+0,2,Gruul,Chris C
+2,0,Izzet,Simon
+2,0,Mardu,Alan
+1,1,Rakdos,Matt Y Y
+1,1,Bant,Patrick H
+1,1,Orzhov,Collin
+1,1,Selesnya,Noah
+0,2,Golgari,Travis
+0,2,Simic,Nick C
+2,0,Rakdos,Matt Y Y
+2,0,Selesnya,Tony
+2,0,Abzan,Eric K
+1,1,Izzet,Noah
+1,1,Izzet,Alan
+1,1,Simic,Stephen
+1,1,Orzhov,Nick D
+0,2,Orzhov,Thana
+0,2,Orzhov,Marco
+0,2,Azorius,Chris A
+2,0,Abzan,Patrick H
+2,0,Boros,Eric K
+1,1,Orzhov,Nick D
+1,1,Izzet,Alan
+1,1,Golgari,Thana
+1,1,Orzhov,Randy
+0,2,Azorius,Travis
+0,2,Sultai,Todd
+2,0,Azorius,Patrick H
+2,0,Naya,Todd
+1,1,Grixis,Alan
+1,1,Selesnya,Eric K
+1,1,Rakdos,Nick D
+1,1,Boros,Thana
+0,2,Selesnya,Jesse
+0,2,Temur,Randy
+2,0,Naya,Eric K
+2,0,Simic,Tony
+2,0,Orzhov,Andrew D
+1,1,Izzet,Jacob
+1,1,Bant,Walski
+1,1,Orzhov,Matt Y Y
+1,1,Simic,John K
+0,2,Golgari,Mike
+0,2,Azorius,Thana
+0,2,5c,Zane
+2,0,Gruul,Tony
+2,0,Boros,Eric K
+1,1,Selesnya,Thana
+1,1,Izzet,Juwan
+1,1,Jund,Noah
+1,1,Orzhov,Andrew D
+0,2,Dimir,Walski
+0,2,Golgari,Zane
+2,0,Jeskai,Noah
+2,0,Rakdos,Eric K
+1,1,Naya,Alan
+1,1,Golgari,Adam
+1,1,Simic,Luke
+1,1,Dimir,Stephen
+1,1,Orzhov,Andrew D
+0,1,Mardu,Juwan
+0,1,Boros,Chris A
+0,2,Azorius,Thana
+2,0,Naya,Collin
+2,0,Rakdos,Eric K
+1,1,Simic,Stephen
+1,1,Rakdos,Thana
+1,1,Golgari,Noah
+1,1,Dimir,Adam
+1,1,Simic,Jesse
+1,1,Mono W,Luke
+0,2,Azorius,Nick D
+0,2,Gruul,Juwan
+2,0,Golgari,Thana
+2,0,Gruul,Juwan
+1,1,Dimir,Jesse
+1,1,Azorius,Noah
+1,1,4c no white,Stephen
+1,1,Mardu,Nick D
+0,2,Mono W,Eric K
+0,2,Temur,Collin
+2,0,5c,Noah
+2,0,Izzet,Collin
+1,1,Azorius,Thana
+1,1,Temur,Andrew D
+1,1,Abzan,John C
+1,1,Golgari,Charles
+0,2,Simic,Wesley
+0,2,Selesnya,Ivan
+2,0,Dimir,Eric K
+2,0,Abzan,Matt Y Y Y
+1,1,Abzan,Thana
+1,1,Mono W,Noah
+1,1,Rakdos,Alan
+1,1,Naya,Todd
+0,2,Izzet,Kian
+0,2,Golgari,Luke
+2,0,Gruul,Collin
+2,0,Orzhov,Patrick H
+1,1,Golgari,Andrew N
+1,1,Rakdos,Thana
+1,1,Sultai,Todd
+1,1,Azorius,Kian
+0,2,Jeskai,Jesse Lee
+0,2,Bant,Travis
+2,0,Selesnya,Nick D
+2,0,Orzhov,Kian
+1,1,Selesnya,Thana
+1,1,Jund,Todd
+1,1,Boros,Eric K
+1,1,Esper,Andrew N
+0,2,Azorius,Jesse Lee
+0,2,Naya,Travis
+2,0,Jund,Collin
+2,0,Gruul,Adan
+1,1,Bant,Juwan
+1,1,Izzet,Noah
+1,1,Dimir,Thana
+1,1,Orzhov,Eric K C
+0,2,Simic,Patrick H
+0,2,Bant,Luke
+2,0,Esper,Tony
+2,0,Orzhov,Collin
+1,1,Jund,Patrick H
+1,1,4c no blue,Eric K
+1,1,Gruul,Clayton
+1,1,Sultai,Stephen
+0,2,4c no black,Luke
+0,2,Boros,Marco
+2,0,Azorius,Collin
+2,0,Boros,Eric K
+1,1,Sultai,Clayton
+1,1,Izzet,Thana
+1,1,Simic,Nick C
+1,1,Golgari,Luke
+0,2,Selesnya,Nick C
+0,2,Rakdos,Adam
+2,0,Rakdos,Thana
+2,0,Azorius,Nick D
+1,1,Grixis,Collin
+1,1,Dimir,Simon
+1,1,Rakdos,Nick C
+1,1,Selesnya,Eric K
+0,2,Sultai,Adam
+0,2,4c no black,Luke
+2,0,Mardu,Collin
+2,0,Boros,Eric K
+1,1,Golgari,Thana
+1,1,Boros,Chris A
+1,1,Azorius,Eric K C
+1,1,Azorius,Nick D
+0,2,Gruul,Kevin S P
+0,2,Orzhov,Brian H
+2,0,Azorius,Collin
+2,0,Azorius,Kevin S P
+1,1,Golgari,Thana
+1,1,Orzhov,Brian H
+1,1,Rakdos,Chris A
+1,1,5c,Nick D
+0,2,Rakdos,Eric K
+0,2,4c no red,Eric K C
+2,0,Esper,Collin
+2,0,Orzhov,Thana
+1,1,Azorius,Nick C
+1,1,Esper,Nick D
+1,1,Golgari,Eric K
+1,1,Gruul,Travis
+0,2,Gruul,Luke
+0,2,Bant,Chris A
+2,0,Dimir,Noah
+2,0,Gruul,Eric K
+1,1,Esper,Clayton
+1,1,Jund,Nick C
+1,1,Jund,Nick D
+1,1,Boros,Thana
+0,2,Orzhov,Collin
+0,2,Selesnya,Jack
+2,0,4c no blue,Eric K
+2,0,4c no white,Walski
+1,1,Abzan,Frank
+1,1,Sultai,Nick D
+1,1,Bant,Chris A
+1,1,Naya,Collin
+0,2,Rakdos,Stephen
+0,2,Bant,Thana
+2,0,Sultai,Stephen
+2,0,Mardu,Nick D
+1,1,Boros,Collin
+1,1,Azorius,Eric K
+1,1,Dimir,Thana
+1,1,Gruul,Walski
+0,2,Azorius,Chris A
+0,2,Sultai,Travis
+2,0,5c,Collin
+2,0,Boros,Eric K
+2,0,Dimir,Adam
+1,1,Naya,Luke
+1,1,Selesnya,Thana
+1,1,Esper,Clayton
+1,1,Sultai,Chris A
+0,2,Jund,Tony
+0,2,Rakdos,Hamzah
+0,2,Golgari,Noah
+3,0,Selesnya,Thana
+2,1,Esper,Eric K
+2,1,Mardu,Noah
+1,2,Dimir,Simon
+1,2,Rakdos,Clayton
+0,3,Azorius,Alex M
+2,0,Orzhov,Eric K
+2,0,Orzhov,Noah
+1,1,Orzhov,Thana
+1,1,Rakdos,Collin
+1,1,Selesnya,Alan
+1,1,Dimir,Clayton
+1,1,Gruul,Hamzah
+1,1,Boros,Luke
+0,2,Izzet,Jacob
+0,2,Gruul,Nick D
+2,0,Jund,Clayton
+1,0,Naya,Nick D
+1,0,Simic,Chris A
+1,1,Simic,Christiaan
+1,1,Gruul,Winston
+1,1,Boros,Zane
+0,2,Golgari,Hamzah
+0,2,Orzhov,Thana
+2,0,Jeskai,Winston
+2,0,Simic,Nick D
+1,1,4c no blue,Simon
+1,1,Orzhov,Christiaan
+1,1,Gruul,Wesley
+1,1,Dimir,Clayton
+0,2,Jund,Zane
+0,2,Rakdos,Thana
+1,2,Abzan,Simon
+2,1,Boros,Clayton
+2,1,Simic,Thana
+1,2,Boros,Eric K,
+1,2,Esper,Noah
+2,1,Golgari,Brian H
+2,0,Golgari,Clayton
+2,0,Simic,David O
+1,1,Jeskai,Grant
+1,1,Bant,Luke
+1,1,Selesnya,Simon
+1,1,Mono G,Eric K
+0,2,Dimir,Thana
+0,2,Boros,Chris A
+2,0,Dimir,Stephen
+2,0,Rakdos,Nick D
+1,1,Rakdos,Matt Y H
+1,1,Jeskai,Collin
+1,1,Boros,Eric K,
+1,1,Bant,Thana
+0,2,Boros,Chris A
+0,2,Simic,Adam
+2,1,Izzet,Nathan
+1,2,Golgari,Clayton
+1,2,Rakdos,Eric K
+1,2,Temur,Adam
+3,0,Naya,Noah
+1,2,Selesnya,Collin
+2,0,Gruul,Eric K
+2,0,Jund,Collin
+1,1,Orzhov,Noah
+1,1,Boros,David O
+1,1,Orzhov,Nathan
+1,1,Simic,Chris A
+0,2,Dimir,Thana
+0,2,Jeskai,Patrick H
+2,0,Naya,Nathan
+2,0,Azorius,Noah
+1,1,Abzan,Collin
+1,1,Jund,Patrick H
+1,1,Esper,David O
+1,1,Gruul,Eric K
+0,2,Golgari,Thana
+0,2,Dimir,Chris A
+2,0,Naya,Noah
+2,0,Rakdos,Clayton
+1,1,Orzhov,Luke
+1,1,Golgari,Chris A
+1,1,Izzet,Nathan
+1,1,Abzan,Collin
+0,2,Izzet,Daniel
+0,2,5c,Travis
+2,0,Dimir,Noah
+1,1,Boros,Thana
+1,1,Simic,Clayton
+1,1,Orzhov,Nick D
+1,1,Rakdos,David K
+0,2,Simic,Simon
+2,0,Selesnya,Clayton
+2,0,Boros,Winston
+1,1,Gruul,Eric K
+1,1,Grixis,Patrick H
+0,2,Orzhov,Chris A
+0,2,Orzhov,Christiaan
+2,0,Izzet,Clayton
+1,1,Boros,Eric K
+1,1,Dimir,Winston
+0,1,Dimir,Chris A
+0,1,Selesnya,Christiaan
+2,0,Sultai,Clayton
+2,0,Selesnya,Noah
+1,1,Esper,Nathan
+1,1,Esper,Luke
+1,1,Golgari,John C
+1,1,Golgari,Tony
+0,2,Mono R,Zoe
+0,2,4c no blue,Eric K
+2,0,Selesnya,Nathan
+2,0,Boros,Eric K
+1,1,Jund,Reece
+1,1,Izzet,Thana
+1,1,Rakdos,Nick D
+1,1,Simic,Luke
+0,2,Dimir,Noah
+0,2,Sultai,David K
+2,0,Bant,Nick D
+2,0,Esper,Collin
+1,1,Selesnya,Chris A
+1,1,Simic,Noah
+1,1,Naya,Nathan
+1,1,Mono B,Eric K
+0,2,Mardu,Buncha
+0,2,Jeskai,Luke
+2,0,Gruul,Collin
+2,0,Rakdos,Nathan
+1,1,Selesnya,Nick D
+1,1,Selesnya,Luke
+0,2,Azorius,Eric K
+0,2,Simic,Buncha
+2,0,Orzhov,Nathan
+1,1,Golgari,Noah
+1,1,Temur,Thana
+1,1,Boros,Simon
+1,1,Izzet,Eric K
+0,2,Dimir,Clayton
+2,0,4c no white,Clayton
+2,0,Selesnya,Nathan
+1,1,Dimir,Thana
+1,1,Azorius,Noah
+0,2,Mardu,Simon
+0,2,Boros,Eric K
+2,0,Orzhov,Nathan
+2,0,Rakdos,Noah
+1,1,Gruul,Clayton
+1,1,Jeskai,Tony
+1,1,Orzhov,Luke
+1,1,Gruul,Nick D
+0,2,Esper,Thana
+0,2,Dimir,Simon
+2,0,Abzan,Nathan
+2,0,Azorius,Noah
+1,1,Izzet,Clayton
+1,1,Golgari,Nick D
+1,1,Azorius,Ethan
+1,1,Jund,Luke
+0,2,Selesnya,Thana
+0,2,Grixis,Tony
+2,0,Grixis,Clayton
+2,0,4c no black,Noah
+1,1,Izzet,Nathan
+1,1,Selesnya,Thana
+0,2,Azorius,Nick D
+0,2,Abzan,David K
+2,0,Gruul,Nathan
+2,0,Dimir,David O
+1,1,Azorius,Zane
+1,1,Dimir,Stephen
+1,1,Esper,Collin
+1,1,Dimir,Noah
+0,2,Abzan,Jacob
+0,2,Rakdos,Clayton
+2,0,Selesnya,Nathan
+2,0,Rakdos,Thana
+1,1,4c no green,Simon
+1,1,Boros,Noah
+1,1,Golgari,Eric K
+1,1,Boros,Andy
+0,2,Gruul,David K
+0,2,Naya,Nick D
+2,0,Temur,Todd
+2,0,Selesnya,Simon
+1,0,Rakdos,Nathan
+1,0,Azorius,Luke
+1,1,Jund,Eric K
+1,1,Boros,Collin
+1,1,Bant,Thana
+0,2,Esper,Jack
+0,2,Golgari,David K
+0,2,Izzet,Juwan
+2,0,Boros,Nathan
+2,0,Orzhov,Eric K
+1,1,4c no red,Simon
+1,1,Simic,Collin
+1,1,Jeskai,Todd
+1,1,Dimir,Thana
+1,1,Sultai,Kian
+1,1,Rakdos,David K
+0,2,Izzet,Luke
+0,2,Abzan,Juwan
+2,0,Golgari,Clayton
+2,0,Selesnya,Simon
+1,1,Boros,Andy
+1,1,Orzhov,Nathan
+1,1,Izzet,Jackson
+1,1,Temur,Thana
+0,2,Azorius,Noah
+0,2,Temur,David K
+2,0,4c no white,Clayton
+2,0,Mono R,Kian
+1,1,Simic,Zane
+1,1,Esper,Zoe
+1,1,Golgari,Kent
+1,1,Orzhov,Daniel L
+0,2,Golgari,Christiaan
+0,2,Azorius,Andrew N
+2,0,Orzhov,Clayton
+2,0,Sultai,Andrew N
+1,1,Dimir,Christiaan
+1,1,Boros,Hamzah
+1,1,Simic,Zane
+1,1,Izzet,Chris A
+0,2,Boros,Kent
+0,2,Naya,Zoe
+2,0,Dimir,Thana
+2,0,Orzhov,Nathan
+1,1,Jund,Nick D
+1,1,Izzet,Adam E
+1,1,Orzhov,Andy
+1,1,Izzet,Noah
+1,1,4c no green,Jackson
+1,2,Rakdos,Luke
+1,2,Gruul,An
+0,2,Sultai,David K
+2,0,Mono B,Nathan
+2,0,Boros,Patrick H
+1,1,Selesnya,Jim
+1,1,Sultai,Collin
+1,1,Selesnya,Bradley Schlesinger
+1,1,Grixis,David O
+0,2,Sultai,Zane
+0,2,Boros,Juwan
+2,0,Selesnya,Jim
+2,0,Boros,Nick D
+1,1,Simic,Zane
+1,1,Temur,Bradley Schlesinger
+1,1,Dimir,Collin
+1,1,Sultai,David O
+0,2,Mardu,Juwan
+0,2,Orzhov,Nathan
+2,0,Rakdos,Thana
+2,0,Rakdos,Adam S
+1,1,Gruul,Chris A
+1,1,Golgari,Nick D
+1,1,4c no green,Simon
+1,1,Mono W,Rob
+1,1,Orzhov,Bradley Schlesinger
+1,1,Dimir,Luke
+0,2,Temur,Walski
+0,2,Mono U,David K
+2,0,Selesnya,Nathan
+2,0,Sultai,Noah
+1,1,Dimir,Curtis
+1,1,Boros,Nick D
+1,1,Naya,Thana
+1,1,Temur,An
+0,2,Boros,Simon
+0,2,Esper,David K
+2,0,Boros,Nathan
+2,0,Bant,Nick D
+1,1,Grixis,Noah
+1,1,Mono G,Jackson
+1,1,Rakdos,David K
+1,1,Golgari,Curtis
+0,2,5c,Sonny
+0,2,Orzhov,Thana
+2,0,Orzhov,Nathan
+2,0,Simic,Noah
+1,1,Jeskai,Thana
+1,1,Izzet,Eric K
+0,2,Boros,Jackson
+0,2,Selesnya,Simon
+2,0,Boros,Jesse Luong
+2,0,Rakdos,Nathan
+1,1,Simic,Chris A
+1,1,Boros,Noah
+1,1,Mardu,Collin
+1,1,Sultai,David O
+0,2,Golgari,Juwan
+0,2,Orzhov,David B
+2,0,Orzhov,Nathan
+2,0,Rakdos,David O
+1,1,Grixis,Simon
+1,1,Simic,Todd
+1,1,Boros,Juwan
+1,1,Rakdos,Collin
+0,2,Selesnya,Chris A
+0,2,Sultai,Thana
+2,0,Rakdos,Clayton
+2,0,Mardu,Collin
+1,1,Boros,Nick D
+1,1,Mono G,Eric K
+1,1,Azorius,An
+1,1,Izzet,Thana
+1,1,Boros,Jackson
+1,1,Azorius,Noah
+0,2,Orzhov,David K
+0,2,Gruul,Andy
+2,0,Selesnya,Eric K
+2,0,Sultai,Clayton
+2,0,Dimir,An
+1,1,Boros,Adam E
+1,1,Jeskai,Nick D
+1,1,4c no black,Jackson
+1,1,Rakdos,Nathan
+0,2,Gruul,Thana
+0,2,Sultai,Noah
+0,2,Dimir,Curtis
+2,0,Orzhov,Jackson
+2,0,Izzet,Thana
+1,1,Boros,An
+1,1,Gruul,Nick D
+1,1,Dimir,Brian H
+1,1,Orzhov,Eric K
+0,2,Grixis,David K
+0,2,Golgari,Jim
+2,0,Selesnya,Nathan
+2,0,Azorius,Thana
+1,1,Boros,Eric K
+1,1,4c no blue,Noah
+1,1,Dimir,Jackson
+1,1,Dimir,Nick D
+0,2,Orzhov,Luke
+0,2,5c,David K
+2,0,Temur,Jackson
+2,0,Rakdos,Nick D
+2,0,Orzhov,An
+1,1,Simic,Thana
+1,1,4c no blue,Eric K
+1,1,Orzhov,Nathan
+1,1,Golgari,Luke
+0,2,Dimir,Noah
+0,2,4c no red,David K
+0,2,Sultai,Simon
+2,0,Selesnya,Nathan
+2,0,Simic,Patrick H
+1,1,Jund,Collin
+1,1,Rakdos,Nick D
+1,1,Dimir,Noah
+1,1,Jund,Juwan
+0,2,Orzhov,Grant
+0,2,Rakdos,Chris A
+2,0,Grixis,Nick D
+2,0,Orzhov,Nathan
+1,1,Gruul,Noah
+1,1,Gruul,Juwan
+1,1,4c no black,Patrick H
+1,1,Izzet,Grant
+0,2,Golgari,Collin
+0,2,Orzhov,Travis
+2,0,Grixis,Simon
+2,0,Orzhov,Jackson
+1,1,Jund,Curtis
+1,1,Dimir,Thana
+0,2,Jund,David K
+0,2,Orzhov,Jim
+2,0,Rakdos,Zane
+1,0,Dimir,Clayton
+1,1,Azorius,Stephen
+1,1,Simic,Grant
+1,1,Jeskai,Collin
+1,1,Boros,Thana
+0,1,Sultai,David K
+0,2,Gruul,An
+2,0,Selesnya,Clayton
+2,0,Izzet,Thana
+1,1,Temur,Simon
+1,1,Abzan,Zane
+1,1,Abzan,Collin
+1,1,Boros,An
+0,2,Simic,Chris A
+0,2,Dimir,Grant
+2,0,Esper,Andrew N
+2,0,Naya,Clayton
+1,1,Boros,An
+1,1,Golgari,Thana
+0,2,Izzet,Kevin S
+0,2,Dimir,Rob
+2,0,Azorius,Jackson
+2,0,4c no red,Nick D
+1,1,Esper,Noah
+1,1,Selesnya,Jim
+1,1,Boros,Luke
+1,1,Izzet,Eric K
+0,2,Dimir,Thana
+0,2,Gruul,Clayton
+2,0,Naya,Alan
+2,0,Gruul,Nick C
+1,1,Sultai,Grant
+1,1,Sultai,Ana
+1,1,Orzhov,Oscar
+0,1,Izzet,Luke
+0,1,Selesnya,Eric K
+0,2,Dimir,Noah
+2,0,Rakdos,Clayton
+2,0,Abzan,Tony
+1,1,Azorius,Collin
+1,1,Jund,David O
+1,1,Mardu,Alan
+1,1,Esper,Eric K
+0,2,Izzet,Noah
+0,2,Jeskai,Jacob
+2,0,Esper,Noah
+2,0,Jeskai,Clayton
+1,1,Mardu,Collin
+1,1,Rakdos,Adam
+1,1,Izzet,Stephen
+1,1,Azorius,Eric K
+0,2,Golgari,David K
+0,2,Jund,Jacob
+2,0,Grixis,Clayton
+2,0,Dimir,Brian H
+1,1,Simic,David O
+1,1,Sultai,Tony
+1,1,Izzet,Felix
+1,1,Temur,Noah
+1,1,Jeskai,Collin
+1,1,Abzan,Adam
+0,2,4c no blue,Luke
+0,2,Rakdos,Eric K
+2,0,Rakdos,Clayton
+2,0,Golgari,Eric K
+1,1,Izzet,Noah
+1,1,Sultai,Luke
+1,1,Azorius,Felix
+1,1,Naya,Tony
+0,2,Golgari,David O
+0,2,Orzhov,Collin
+2,0,Boros,Adam
+2,0,Mardu,Eric K
+1,1,4c no white,Noah
+1,1,4c no black,Alan
+1,1,Esper,Luke
+1,1,Sultai,David O
+0,2,Bant,Collin
+0,2,Jeskai,Clayton
+2,0,Selesnya,Hamzah
+2,0,Grixis,Noah
+1,1,Sultai,Collin
+1,1,Izzet,Tony
+1,1,Orzhov,Adam
+1,1,Mardu,Clayton
+0,2,Boros,Eric K
+0,2,Gruul,Felix
+2,0,Grixis,Adam
+2,0,Golgari,Clayton
+1,1,Mardu,Juwan
+1,1,Boros,Simon
+1,1,Simic,Eric K
+1,1,Azorius,Felix
+0,2,Golgari,Collin
+0,2,Sultai,Noah
+2,0,Boros,Nathan
+2,0,Sultai,David O
+1,1,Boros,Eric K
+1,1,Jeskai,Clayton
+1,1,Jund,Noah
+1,1,Sultai,Collin
+0,2,Esper,Jacob
+0,2,Esper,Grant
+2,0,Rakdos,David O
+2,0,Temur,Collin
+1,1,Mardu,Wesley
+1,1,Mardu,Clayton
+1,1,Sultai,Eric K
+1,1,Orzhov,Grant
+0,2,Jund,David K
+0,2,Simic,Felix
+2,0,Gruul,Nathan
+2,0,Azorius,Grant
+1,1,Izzet,David K
+1,1,Naya,Collin
+1,1,Abzan,John K
+1,1,Simic,Thana
+0,2,Rakdos,Luke
+0,2,Temur,Eric K
+2,0,Esper,Tony
+2,0,4c no black,Noah
+1,1,Boros,Nathan
+1,1,Simic,Clayton
+1,1,Jund,Collin
+1,1,Dimir,David K
+1,1,Azorius,Jim
+1,1,Izzet,Felix
+0,2,Rakdos,Kelvin
+0,2,Orzhov,Adam S
+2,0,Bant,Collin
+2,0,Izzet,Noah
+1,1,Rakdos,Eric K
+1,1,Golgari,An
+1,1,Jeskai,Clayton
+1,1,Bant,Tony
+0,2,Rakdos,Grant
+0,2,Rakdos,Adam S

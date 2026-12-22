@@ -13,15 +13,15 @@
     },
     {
         "Player": "Chris A",
-        "Record": "3-1",
-        "Win %": "75.00%",
-        "Total Matches": 4
+        "Record": "3-2",
+        "Win %": "60.00%",
+        "Total Matches": 5
     },
     {
         "Player": "Clayton",
-        "Record": "5-16",
-        "Win %": "23.81%",
-        "Total Matches": 21
+        "Record": "5-17",
+        "Win %": "22.73%",
+        "Total Matches": 22
     },
     {
         "Player": "Collin",
@@ -31,9 +31,9 @@
     },
     {
         "Player": "David K",
-        "Record": "18-4",
-        "Win %": "81.82%",
-        "Total Matches": 22
+        "Record": "19-4",
+        "Win %": "82.61%",
+        "Total Matches": 23
     },
     {
         "Player": "David O",
@@ -43,9 +43,9 @@
     },
     {
         "Player": "Eric K",
-        "Record": "8-9",
-        "Win %": "47.06%",
-        "Total Matches": 17
+        "Record": "8-11",
+        "Win %": "42.11%",
+        "Total Matches": 19
     },
     {
         "Player": "Grant",
@@ -61,9 +61,9 @@
     },
     {
         "Player": "Jim",
-        "Record": "3-4",
-        "Win %": "42.86%",
-        "Total Matches": 7
+        "Record": "3-5",
+        "Win %": "37.50%",
+        "Total Matches": 8
     },
     {
         "Player": "Kevin S",
@@ -73,9 +73,9 @@
     },
     {
         "Player": "Luis",
-        "Record": "1-1",
-        "Win %": "50.00%",
-        "Total Matches": 2
+        "Record": "1-2",
+        "Win %": "33.33%",
+        "Total Matches": 3
     },
     {
         "Player": "Luke",
@@ -91,9 +91,9 @@
     },
     {
         "Player": "Matt Y",
-        "Record": "2-2",
-        "Win %": "50.00%",
-        "Total Matches": 4
+        "Record": "2-4",
+        "Win %": "33.33%",
+        "Total Matches": 6
     },
     {
         "Player": "Nathan",
@@ -118,6 +118,12 @@
         "Record": "7-4",
         "Win %": "63.64%",
         "Total Matches": 11
+    },
+    {
+        "Player": "Sonny L",
+        "Record": "1-1",
+        "Win %": "50.00%",
+        "Total Matches": 2
     },
     {
         "Player": "Stephen",

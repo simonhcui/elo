@@ -276,3 +276,19 @@
 1,1,Jeskai,Matt Y
 0,2,Selesnya,Mark
 0,2,Jeskai,Luke
+2,0,Azorius,Nathan
+2,0,Orzhov,Kent
+1,1,Dimir,Matt Y
+1,1,Rakdos,Collin
+1,1,Orzhov,Eric K
+1,1,Boros,David K
+0,2,4c no black,An
+0,2,Gruul,Mark
+2,0,Grixis,Nathan
+2,0,Sultai,Matt Y
+1,1,Mardu,Clayton
+1,1,Izzet,Felix
+1,1,Sultai,Luke
+1,1,Dimir,Thana
+0,2,Azorius,Simon
+0,2,Boros,David K

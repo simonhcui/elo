@@ -8591,4 +8591,76 @@ Kevin S,Thana,0
 Clayton,Rob,1
 An,Andrew N,0
 
+Marco,Chris A,0,Chaos,12-17-2026
+Sonny L,Alberto,0
+Luis,Kevin S,0
+Luis,Alberto,1
+Kevin S,Chris A,0
+Sonny L,Marco,1
+
+Grant,Tony,0,Felix Cube,12-17-2026
+Stephen,Eric K,0
+Adam S,Clayton,0
+An,Felix,0
+Collin,David K,1
+Adam S,David K,1
+Grant,Stephen,0
+Felix,Eric K,0
+An,Collin,1
+
+Chris A,Thana,0,Chaos,12-17-2026
+Marco,Stephen,0
+Sonny L,Luis,0
+Kevin S,Alberto,1
+Chris A,Sonny L,1
+Thana,Luis,0
+Marco,Alberto,0
+Stephen,Kevin S,0
+
+Grant,Clayton,0,Collin Cube,12-17-2026
+Eric K,An,1
+Noah,Tony,1
+Collin,Adam S,1
+Grant,Tony,0
+Noah,Clayton,1
+Eric K,Collin,0
+An,Adam S,1
+
+Matt Y,Jackson,0,DSK,12-18-2026
+David K,Luke,0
+Thana,Eric K,0
+Clayton,Jim,1
+Matt Y,Thana,1
+Jackson,Eric K,1
+David K,Jim,0
+Luke,Clayton,0
+
+Luke,Noah,0,MB2,12-18-2026
+Eric K,Thana,1
+Jackson,Clayton,1
+Jim,Nick D,0
+Jim,Thana,1
+Eric K,Nick D,0
+Luke,Clayton,1
+Noah,Jackson,0
+
+Felix,Simon,0,MH2,12-19-2026
+Clayton,Thana,1
+David K,Nathan,0
+Chris A,Matt Y,0
+Felix,David K,0
+Simon,Nathan,0
+Clayton,Matt Y,1
+Thana,Chris A,0
+
+Simon,Nathan,0,FIN,12-19-2026
+Thana,David K,1
+Felix,Luke,1
+Matt Y,Clayton,1
+Simon,Luke,0
+Felix,Nathan,0
+Thana,Matt Y,0
+David K,Clayton,0
+
+
 PlaceHolderA,PlaceHolderB,1,TEST,1-1-2024

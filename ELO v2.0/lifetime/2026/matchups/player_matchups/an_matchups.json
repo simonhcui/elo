@@ -1,5 +1,11 @@
 [
     {
+        "Player": "Adam S",
+        "Record": "1-0",
+        "Win %": "100.00%",
+        "Total Matches": 1
+    },
+    {
         "Player": "Chris A",
         "Record": "0-1",
         "Win %": "0.00%",
@@ -13,9 +19,9 @@
     },
     {
         "Player": "Collin",
-        "Record": "0-2",
-        "Win %": "0.00%",
-        "Total Matches": 2
+        "Record": "1-2",
+        "Win %": "33.33%",
+        "Total Matches": 3
     },
     {
         "Player": "Daniel L",
@@ -31,9 +37,15 @@
     },
     {
         "Player": "Eric K",
-        "Record": "3-4",
-        "Win %": "42.86%",
-        "Total Matches": 7
+        "Record": "3-5",
+        "Win %": "37.50%",
+        "Total Matches": 8
+    },
+    {
+        "Player": "Felix",
+        "Record": "0-1",
+        "Win %": "0.00%",
+        "Total Matches": 1
     },
     {
         "Player": "Grant",
