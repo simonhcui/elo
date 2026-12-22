@@ -1,0 +1,12 @@
+1   Azorius         58.33%   Out of 6 drafts
+2   Boros           58.33%   Out of 6 drafts
+3   Mardu           57.14%   Out of 7 drafts
+4   Sultai          50.0%   Out of 10 drafts
+5   Esper           50.0%   Out of 6 drafts
+6   Izzet           47.06%   Out of 9 drafts
+7   Jeskai          41.67%   Out of 6 drafts
+8   Golgari         41.67%   Out of 6 drafts
+9   Rakdos          40.0%   Out of 10 drafts
+10  Simic           40.0%   Out of 5 drafts
+11  Orzhov          30.0%   Out of 5 drafts
+12  Jund            30.0%   Out of 5 drafts
