@@ -131,7 +131,7 @@ def color_dictionary(cd, archetype, wins, rounds):
         add_red(cd, wins, rounds)
 
 
-f1 = open("mb1.txt", "r")
+f1 = open("mb2.txt", "r")
 
 # (wins, rounds, attempts)
 dict = {}

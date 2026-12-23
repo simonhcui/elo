@@ -188,7 +188,7 @@
 1,1,Grixis,Noah
 1,1,Dimir,Tony
 1,1,Bant,Matt Y
-0,2,Mono Black,Luke
+0,2,Mono B,Luke
 0,2,Azorius,Jacob
 2,0,Dimir,Clayton
 2,0,Grixis,Noah

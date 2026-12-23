@@ -1,0 +1,25 @@
+{
+    "5c": [
+        {
+            "player": "Simon",
+            "wins": 20,
+            "losses": 20,
+            "games_played": 40,
+            "winrate": "50.00%"
+        },
+        {
+            "player": "John K",
+            "wins": 7,
+            "losses": 18,
+            "games_played": 25,
+            "winrate": "28.00%"
+        },
+        {
+            "player": "Noah",
+            "wins": 12,
+            "losses": 8,
+            "games_played": 20,
+            "winrate": "60.00%"
+        }
+    ]
+}

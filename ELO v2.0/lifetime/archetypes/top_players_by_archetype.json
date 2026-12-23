@@ -1,0 +1,715 @@
+{
+    "4c no red": [
+        {
+            "player": "Matt",
+            "wins": 15,
+            "losses": 6,
+            "games_played": 21,
+            "winrate": "71.43%"
+        },
+        {
+            "player": "Simon",
+            "wins": 7,
+            "losses": 4,
+            "games_played": 11,
+            "winrate": "63.64%"
+        },
+        {
+            "player": "Sonny",
+            "wins": 3,
+            "losses": 5,
+            "games_played": 8,
+            "winrate": "37.5%"
+        }
+    ],
+    "Jund": [
+        {
+            "player": "Jacob",
+            "wins": 5,
+            "losses": 16,
+            "games_played": 21,
+            "winrate": "23.81%"
+        },
+        {
+            "player": "Matt",
+            "wins": 9,
+            "losses": 4,
+            "games_played": 13,
+            "winrate": "69.23%"
+        },
+        {
+            "player": "Patrick H",
+            "wins": 3,
+            "losses": 10,
+            "games_played": 13,
+            "winrate": "23.08%"
+        }
+    ],
+    "Selesnya": [
+        {
+            "player": "Chris A",
+            "wins": 28,
+            "losses": 9,
+            "games_played": 37,
+            "winrate": "75.68%"
+        },
+        {
+            "player": "Nathan",
+            "wins": 16,
+            "losses": 2,
+            "games_played": 18,
+            "winrate": "88.89%"
+        },
+        {
+            "player": "Simon",
+            "wins": 10,
+            "losses": 7,
+            "games_played": 17,
+            "winrate": "58.82%"
+        }
+    ],
+    "Grixis": [
+        {
+            "player": "Nick D",
+            "wins": 28,
+            "losses": 14,
+            "games_played": 42,
+            "winrate": "66.67%"
+        },
+        {
+            "player": "Clayton",
+            "wins": 14,
+            "losses": 3,
+            "games_played": 17,
+            "winrate": "82.35%"
+        },
+        {
+            "player": "Simon",
+            "wins": 8,
+            "losses": 8,
+            "games_played": 16,
+            "winrate": "50.0%"
+        }
+    ],
+    "5c": [
+        {
+            "player": "Simon",
+            "wins": 20,
+            "losses": 20,
+            "games_played": 40,
+            "winrate": "50.0%"
+        },
+        {
+            "player": "John K",
+            "wins": 7,
+            "losses": 18,
+            "games_played": 25,
+            "winrate": "28.0%"
+        },
+        {
+            "player": "Noah",
+            "wins": 12,
+            "losses": 8,
+            "games_played": 20,
+            "winrate": "60.0%"
+        }
+    ],
+    "Mardu": [
+        {
+            "player": "Simon",
+            "wins": 8,
+            "losses": 9,
+            "games_played": 17,
+            "winrate": "47.06%"
+        },
+        {
+            "player": "Matt",
+            "wins": 10,
+            "losses": 6,
+            "games_played": 16,
+            "winrate": "62.5%"
+        },
+        {
+            "player": "Juwan",
+            "wins": 4,
+            "losses": 9,
+            "games_played": 13,
+            "winrate": "30.77%"
+        }
+    ],
+    "Jeskai": [
+        {
+            "player": "Jacob",
+            "wins": 2,
+            "losses": 13,
+            "games_played": 15,
+            "winrate": "13.33%"
+        },
+        {
+            "player": "Noah",
+            "wins": 9,
+            "losses": 3,
+            "games_played": 12,
+            "winrate": "75.0%"
+        },
+        {
+            "player": "Chris A",
+            "wins": 5,
+            "losses": 7,
+            "games_played": 12,
+            "winrate": "41.67%"
+        }
+    ],
+    "4c no white": [
+        {
+            "player": "Evan S",
+            "wins": 8,
+            "losses": 5,
+            "games_played": 13,
+            "winrate": "61.54%"
+        },
+        {
+            "player": "Noah",
+            "wins": 7,
+            "losses": 3,
+            "games_played": 10,
+            "winrate": "70.0%"
+        },
+        {
+            "player": "Tony",
+            "wins": 6,
+            "losses": 4,
+            "games_played": 10,
+            "winrate": "60.0%"
+        }
+    ],
+    "Abzan": [
+        {
+            "player": "Collin",
+            "wins": 10,
+            "losses": 8,
+            "games_played": 18,
+            "winrate": "55.56%"
+        },
+        {
+            "player": "Adam",
+            "wins": 9,
+            "losses": 6,
+            "games_played": 15,
+            "winrate": "60.0%"
+        },
+        {
+            "player": "Juwan",
+            "wins": 6,
+            "losses": 9,
+            "games_played": 15,
+            "winrate": "40.0%"
+        }
+    ],
+    "Esper": [
+        {
+            "player": "Adam",
+            "wins": 15,
+            "losses": 3,
+            "games_played": 18,
+            "winrate": "83.33%"
+        },
+        {
+            "player": "Collin",
+            "wins": 11,
+            "losses": 7,
+            "games_played": 18,
+            "winrate": "61.11%"
+        },
+        {
+            "player": "Noah",
+            "wins": 10,
+            "losses": 6,
+            "games_played": 16,
+            "winrate": "62.5%"
+        }
+    ],
+    "4c no blue": [
+        {
+            "player": "Eric K",
+            "wins": 4,
+            "losses": 4,
+            "games_played": 8,
+            "winrate": "50.0%"
+        },
+        {
+            "player": "Noah",
+            "wins": 3,
+            "losses": 3,
+            "games_played": 6,
+            "winrate": "50.0%"
+        },
+        {
+            "player": "Luke",
+            "wins": 1,
+            "losses": 5,
+            "games_played": 6,
+            "winrate": "16.67%"
+        }
+    ],
+    "Sultai": [
+        {
+            "player": "Simon",
+            "wins": 9,
+            "losses": 16,
+            "games_played": 25,
+            "winrate": "36.0%"
+        },
+        {
+            "player": "Clayton",
+            "wins": 16,
+            "losses": 3,
+            "games_played": 19,
+            "winrate": "84.21%"
+        },
+        {
+            "player": "Todd",
+            "wins": 4,
+            "losses": 13,
+            "games_played": 17,
+            "winrate": "23.53%"
+        }
+    ],
+    "Naya": [
+        {
+            "player": "Clayton",
+            "wins": 8,
+            "losses": 6,
+            "games_played": 14,
+            "winrate": "57.14%"
+        },
+        {
+            "player": "Travis",
+            "wins": 1,
+            "losses": 13,
+            "games_played": 14,
+            "winrate": "7.14%"
+        },
+        {
+            "player": "Juwan",
+            "wins": 6,
+            "losses": 7,
+            "games_played": 13,
+            "winrate": "46.15%"
+        }
+    ],
+    "Boros": [
+        {
+            "player": "Eric K",
+            "wins": 42,
+            "losses": 23,
+            "games_played": 65,
+            "winrate": "64.62%"
+        },
+        {
+            "player": "Chris A",
+            "wins": 21,
+            "losses": 20,
+            "games_played": 41,
+            "winrate": "51.22%"
+        },
+        {
+            "player": "Simon",
+            "wins": 17,
+            "losses": 15,
+            "games_played": 32,
+            "winrate": "53.12%"
+        }
+    ],
+    "Gruul": [
+        {
+            "player": "Chris A",
+            "wins": 19,
+            "losses": 8,
+            "games_played": 27,
+            "winrate": "70.37%"
+        },
+        {
+            "player": "Juwan",
+            "wins": 7,
+            "losses": 11,
+            "games_played": 18,
+            "winrate": "38.89%"
+        },
+        {
+            "player": "Eric K",
+            "wins": 10,
+            "losses": 4,
+            "games_played": 14,
+            "winrate": "71.43%"
+        }
+    ],
+    "Bant": [
+        {
+            "player": "Travis",
+            "wins": 7,
+            "losses": 7,
+            "games_played": 14,
+            "winrate": "50.0%"
+        },
+        {
+            "player": "Eric K",
+            "wins": 7,
+            "losses": 6,
+            "games_played": 13,
+            "winrate": "53.85%"
+        },
+        {
+            "player": "Ana",
+            "wins": 5,
+            "losses": 6,
+            "games_played": 11,
+            "winrate": "45.45%"
+        }
+    ],
+    "Rakdos": [
+        {
+            "player": "Clayton",
+            "wins": 22,
+            "losses": 20,
+            "games_played": 42,
+            "winrate": "52.38%"
+        },
+        {
+            "player": "Juwan",
+            "wins": 20,
+            "losses": 12,
+            "games_played": 32,
+            "winrate": "62.5%"
+        },
+        {
+            "player": "Thana",
+            "wins": 18,
+            "losses": 14,
+            "games_played": 32,
+            "winrate": "56.25%"
+        }
+    ],
+    "Golgari": [
+        {
+            "player": "Thana",
+            "wins": 17,
+            "losses": 9,
+            "games_played": 26,
+            "winrate": "65.38%"
+        },
+        {
+            "player": "Chris A",
+            "wins": 12,
+            "losses": 13,
+            "games_played": 25,
+            "winrate": "48.0%"
+        },
+        {
+            "player": "Clayton",
+            "wins": 13,
+            "losses": 5,
+            "games_played": 18,
+            "winrate": "72.22%"
+        }
+    ],
+    "Temur": [
+        {
+            "player": "Noah",
+            "wins": 19,
+            "losses": 12,
+            "games_played": 31,
+            "winrate": "61.29%"
+        },
+        {
+            "player": "Simon",
+            "wins": 9,
+            "losses": 11,
+            "games_played": 20,
+            "winrate": "45.0%"
+        },
+        {
+            "player": "Matt",
+            "wins": 11,
+            "losses": 8,
+            "games_played": 19,
+            "winrate": "57.89%"
+        }
+    ],
+    "Izzet": [
+        {
+            "player": "Clayton",
+            "wins": 24,
+            "losses": 9,
+            "games_played": 33,
+            "winrate": "72.73%"
+        },
+        {
+            "player": "Noah",
+            "wins": 14,
+            "losses": 10,
+            "games_played": 24,
+            "winrate": "58.33%"
+        },
+        {
+            "player": "Thana",
+            "wins": 8,
+            "losses": 15,
+            "games_played": 23,
+            "winrate": "34.78%"
+        }
+    ],
+    "4c no black": [
+        {
+            "player": "Noah",
+            "wins": 6,
+            "losses": 3,
+            "games_played": 9,
+            "winrate": "66.67%"
+        },
+        {
+            "player": "John K",
+            "wins": 3,
+            "losses": 4,
+            "games_played": 7,
+            "winrate": "42.86%"
+        },
+        {
+            "player": "Evan S",
+            "wins": 5,
+            "losses": 1,
+            "games_played": 6,
+            "winrate": "83.33%"
+        }
+    ],
+    "4c no green": [
+        {
+            "player": "Simon",
+            "wins": 6,
+            "losses": 6,
+            "games_played": 12,
+            "winrate": "50.0%"
+        },
+        {
+            "player": "Matt",
+            "wins": 4,
+            "losses": 6,
+            "games_played": 10,
+            "winrate": "40.0%"
+        },
+        {
+            "player": "Nick D",
+            "wins": 7,
+            "losses": 1,
+            "games_played": 8,
+            "winrate": "87.5%"
+        }
+    ],
+    "Orzhov": [
+        {
+            "player": "Thana",
+            "wins": 16,
+            "losses": 18,
+            "games_played": 34,
+            "winrate": "47.06%"
+        },
+        {
+            "player": "Nathan",
+            "wins": 15,
+            "losses": 7,
+            "games_played": 22,
+            "winrate": "68.18%"
+        },
+        {
+            "player": "Todd",
+            "wins": 11,
+            "losses": 7,
+            "games_played": 18,
+            "winrate": "61.11%"
+        }
+    ],
+    "Azorius": [
+        {
+            "player": "Noah",
+            "wins": 18,
+            "losses": 14,
+            "games_played": 32,
+            "winrate": "56.25%"
+        },
+        {
+            "player": "Nick D",
+            "wins": 14,
+            "losses": 14,
+            "games_played": 28,
+            "winrate": "50.0%"
+        },
+        {
+            "player": "Eric K",
+            "wins": 16,
+            "losses": 10,
+            "games_played": 26,
+            "winrate": "61.54%"
+        }
+    ],
+    "Simic": [
+        {
+            "player": "Chris A",
+            "wins": 10,
+            "losses": 11,
+            "games_played": 21,
+            "winrate": "47.62%"
+        },
+        {
+            "player": "Zane",
+            "wins": 7,
+            "losses": 7,
+            "games_played": 14,
+            "winrate": "50.0%"
+        },
+        {
+            "player": "Stephen",
+            "wins": 5,
+            "losses": 9,
+            "games_played": 14,
+            "winrate": "35.71%"
+        }
+    ],
+    "Dimir": [
+        {
+            "player": "Noah",
+            "wins": 19,
+            "losses": 13,
+            "games_played": 32,
+            "winrate": "59.38%"
+        },
+        {
+            "player": "Thana",
+            "wins": 12,
+            "losses": 18,
+            "games_played": 30,
+            "winrate": "40.0%"
+        },
+        {
+            "player": "Chris A",
+            "wins": 15,
+            "losses": 14,
+            "games_played": 29,
+            "winrate": "51.72%"
+        }
+    ],
+    "Mono B": [
+        {
+            "player": "Adam",
+            "wins": 3,
+            "losses": 0,
+            "games_played": 3,
+            "winrate": "100.0%"
+        },
+        {
+            "player": "Juwan",
+            "wins": 2,
+            "losses": 1,
+            "games_played": 3,
+            "winrate": "66.67%"
+        },
+        {
+            "player": "Zane",
+            "wins": 1,
+            "losses": 2,
+            "games_played": 3,
+            "winrate": "33.33%"
+        }
+    ],
+    "Mono U": [
+        {
+            "player": "Eric K",
+            "wins": 4,
+            "losses": 1,
+            "games_played": 5,
+            "winrate": "80.0%"
+        },
+        {
+            "player": "Collin",
+            "wins": 1,
+            "losses": 1,
+            "games_played": 2,
+            "winrate": "50.0%"
+        },
+        {
+            "player": "Nathan",
+            "wins": 1,
+            "losses": 1,
+            "games_played": 2,
+            "winrate": "50.0%"
+        }
+    ],
+    "Mono R": [
+        {
+            "player": "Bastion",
+            "wins": 3,
+            "losses": 0,
+            "games_played": 3,
+            "winrate": "100.0%"
+        },
+        {
+            "player": "Juwan",
+            "wins": 3,
+            "losses": 0,
+            "games_played": 3,
+            "winrate": "100.0%"
+        },
+        {
+            "player": "RJ",
+            "wins": 1,
+            "losses": 2,
+            "games_played": 3,
+            "winrate": "33.33%"
+        }
+    ],
+    "Mono G": [
+        {
+            "player": "Eric K",
+            "wins": 2,
+            "losses": 2,
+            "games_played": 4,
+            "winrate": "50.0%"
+        },
+        {
+            "player": "Jackson",
+            "wins": 1,
+            "losses": 1,
+            "games_played": 2,
+            "winrate": "50.0%"
+        },
+        {
+            "player": "Simon",
+            "wins": 1,
+            "losses": 1,
+            "games_played": 2,
+            "winrate": "50.0%"
+        }
+    ],
+    "Mono W": [
+        {
+            "player": "Felix",
+            "wins": 1,
+            "losses": 1,
+            "games_played": 2,
+            "winrate": "50.0%"
+        },
+        {
+            "player": "Luke",
+            "wins": 1,
+            "losses": 1,
+            "games_played": 2,
+            "winrate": "50.0%"
+        },
+        {
+            "player": "Noah",
+            "wins": 1,
+            "losses": 1,
+            "games_played": 2,
+            "winrate": "50.0%"
+        }
+    ]
+}

@@ -1,0 +1,117 @@
+{
+    "4c no red": [
+        {
+            "player": "Matt",
+            "wins": 15,
+            "losses": 6,
+            "games_played": 21,
+            "winrate": "71.43%"
+        },
+        {
+            "player": "Simon",
+            "wins": 7,
+            "losses": 4,
+            "games_played": 11,
+            "winrate": "63.64%"
+        },
+        {
+            "player": "Sonny",
+            "wins": 3,
+            "losses": 5,
+            "games_played": 8,
+            "winrate": "37.50%"
+        }
+    ],
+    "4c no white": [
+        {
+            "player": "Evan S",
+            "wins": 8,
+            "losses": 5,
+            "games_played": 13,
+            "winrate": "61.54%"
+        },
+        {
+            "player": "Noah",
+            "wins": 7,
+            "losses": 3,
+            "games_played": 10,
+            "winrate": "70.00%"
+        },
+        {
+            "player": "Tony",
+            "wins": 6,
+            "losses": 4,
+            "games_played": 10,
+            "winrate": "60.00%"
+        }
+    ],
+    "4c no blue": [
+        {
+            "player": "Eric K",
+            "wins": 4,
+            "losses": 4,
+            "games_played": 8,
+            "winrate": "50.00%"
+        },
+        {
+            "player": "Noah",
+            "wins": 3,
+            "losses": 3,
+            "games_played": 6,
+            "winrate": "50.00%"
+        },
+        {
+            "player": "Luke",
+            "wins": 1,
+            "losses": 5,
+            "games_played": 6,
+            "winrate": "16.67%"
+        }
+    ],
+    "4c no black": [
+        {
+            "player": "Noah",
+            "wins": 6,
+            "losses": 3,
+            "games_played": 9,
+            "winrate": "66.67%"
+        },
+        {
+            "player": "John K",
+            "wins": 3,
+            "losses": 4,
+            "games_played": 7,
+            "winrate": "42.86%"
+        },
+        {
+            "player": "Evan S",
+            "wins": 5,
+            "losses": 1,
+            "games_played": 6,
+            "winrate": "83.33%"
+        }
+    ],
+    "4c no green": [
+        {
+            "player": "Simon",
+            "wins": 6,
+            "losses": 6,
+            "games_played": 12,
+            "winrate": "50.00%"
+        },
+        {
+            "player": "Matt",
+            "wins": 4,
+            "losses": 6,
+            "games_played": 10,
+            "winrate": "40.00%"
+        },
+        {
+            "player": "Nick D",
+            "wins": 7,
+            "losses": 1,
+            "games_played": 8,
+            "winrate": "87.50%"
+        }
+    ]
+}

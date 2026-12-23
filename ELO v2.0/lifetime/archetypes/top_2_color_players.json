@@ -1,0 +1,232 @@
+{
+    "Selesnya": [
+        {
+            "player": "Chris A",
+            "wins": 28,
+            "losses": 9,
+            "games_played": 37,
+            "winrate": "75.68%"
+        },
+        {
+            "player": "Nathan",
+            "wins": 16,
+            "losses": 2,
+            "games_played": 18,
+            "winrate": "88.89%"
+        },
+        {
+            "player": "Simon",
+            "wins": 10,
+            "losses": 7,
+            "games_played": 17,
+            "winrate": "58.82%"
+        }
+    ],
+    "Boros": [
+        {
+            "player": "Eric K",
+            "wins": 42,
+            "losses": 23,
+            "games_played": 65,
+            "winrate": "64.62%"
+        },
+        {
+            "player": "Chris A",
+            "wins": 21,
+            "losses": 20,
+            "games_played": 41,
+            "winrate": "51.22%"
+        },
+        {
+            "player": "Simon",
+            "wins": 17,
+            "losses": 15,
+            "games_played": 32,
+            "winrate": "53.12%"
+        }
+    ],
+    "Gruul": [
+        {
+            "player": "Chris A",
+            "wins": 19,
+            "losses": 8,
+            "games_played": 27,
+            "winrate": "70.37%"
+        },
+        {
+            "player": "Juwan",
+            "wins": 7,
+            "losses": 11,
+            "games_played": 18,
+            "winrate": "38.89%"
+        },
+        {
+            "player": "Eric K",
+            "wins": 10,
+            "losses": 4,
+            "games_played": 14,
+            "winrate": "71.43%"
+        }
+    ],
+    "Rakdos": [
+        {
+            "player": "Clayton",
+            "wins": 22,
+            "losses": 20,
+            "games_played": 42,
+            "winrate": "52.38%"
+        },
+        {
+            "player": "Juwan",
+            "wins": 20,
+            "losses": 12,
+            "games_played": 32,
+            "winrate": "62.50%"
+        },
+        {
+            "player": "Thana",
+            "wins": 18,
+            "losses": 14,
+            "games_played": 32,
+            "winrate": "56.25%"
+        }
+    ],
+    "Golgari": [
+        {
+            "player": "Thana",
+            "wins": 17,
+            "losses": 9,
+            "games_played": 26,
+            "winrate": "65.38%"
+        },
+        {
+            "player": "Chris A",
+            "wins": 12,
+            "losses": 13,
+            "games_played": 25,
+            "winrate": "48.00%"
+        },
+        {
+            "player": "Clayton",
+            "wins": 13,
+            "losses": 5,
+            "games_played": 18,
+            "winrate": "72.22%"
+        }
+    ],
+    "Izzet": [
+        {
+            "player": "Clayton",
+            "wins": 24,
+            "losses": 9,
+            "games_played": 33,
+            "winrate": "72.73%"
+        },
+        {
+            "player": "Noah",
+            "wins": 14,
+            "losses": 10,
+            "games_played": 24,
+            "winrate": "58.33%"
+        },
+        {
+            "player": "Thana",
+            "wins": 8,
+            "losses": 15,
+            "games_played": 23,
+            "winrate": "34.78%"
+        }
+    ],
+    "Orzhov": [
+        {
+            "player": "Thana",
+            "wins": 16,
+            "losses": 18,
+            "games_played": 34,
+            "winrate": "47.06%"
+        },
+        {
+            "player": "Nathan",
+            "wins": 15,
+            "losses": 7,
+            "games_played": 22,
+            "winrate": "68.18%"
+        },
+        {
+            "player": "Todd",
+            "wins": 11,
+            "losses": 7,
+            "games_played": 18,
+            "winrate": "61.11%"
+        }
+    ],
+    "Azorius": [
+        {
+            "player": "Noah",
+            "wins": 18,
+            "losses": 14,
+            "games_played": 32,
+            "winrate": "56.25%"
+        },
+        {
+            "player": "Nick D",
+            "wins": 14,
+            "losses": 14,
+            "games_played": 28,
+            "winrate": "50.00%"
+        },
+        {
+            "player": "Eric K",
+            "wins": 16,
+            "losses": 10,
+            "games_played": 26,
+            "winrate": "61.54%"
+        }
+    ],
+    "Simic": [
+        {
+            "player": "Chris A",
+            "wins": 10,
+            "losses": 11,
+            "games_played": 21,
+            "winrate": "47.62%"
+        },
+        {
+            "player": "Zane",
+            "wins": 7,
+            "losses": 7,
+            "games_played": 14,
+            "winrate": "50.00%"
+        },
+        {
+            "player": "Stephen",
+            "wins": 5,
+            "losses": 9,
+            "games_played": 14,
+            "winrate": "35.71%"
+        }
+    ],
+    "Dimir": [
+        {
+            "player": "Noah",
+            "wins": 19,
+            "losses": 13,
+            "games_played": 32,
+            "winrate": "59.38%"
+        },
+        {
+            "player": "Thana",
+            "wins": 12,
+            "losses": 18,
+            "games_played": 30,
+            "winrate": "40.00%"
+        },
+        {
+            "player": "Chris A",
+            "wins": 15,
+            "losses": 14,
+            "games_played": 29,
+            "winrate": "51.72%"
+        }
+    ]
+}

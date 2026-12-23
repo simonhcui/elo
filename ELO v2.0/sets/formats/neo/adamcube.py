@@ -133,7 +133,7 @@ def color_dictionary(cd, archetype, wins, rounds):
     if(archetype == "Mono Blue"):
         add_blue(cd, wins, rounds)
 
-f1 = open("adamcube.txt", "r")
+f1 = open("neo.txt", "r")
 
 # (wins, rounds, attempts)
 dict = {}

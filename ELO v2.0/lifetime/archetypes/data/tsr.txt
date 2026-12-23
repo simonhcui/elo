@@ -20,7 +20,7 @@
 2,1,Azorius,Vincent
 2,1,Temur,Sonny
 1,1,Simic,Chris A
-1,2,Mono Black,Zane
+1,2,Mono B,Zane
 1,2,Gruul,Jacob
 0,3,Orzhov,Travis
 2,0,Temur,Nick D
@@ -56,7 +56,7 @@
 0,1,Naya,Jacob
 0,1,Rakdos,Evan S
 2,0,Azorius,Matt Y
-2,0,Mono Black,Aaron
+2,0,Mono B,Aaron
 1,1,4c no white,Brian H
 1,1,Azorius,Luca
 1,1,Izzet,Nick D

@@ -49,7 +49,7 @@
 2,0,Rakdos,David O
 2,0,4c no white,Noah
 1,1,Bant,Eric K
-1,1,Mono White,Felix
+1,1,Mono W,Felix
 1,1,Temur,Thana
 1,1,Dimir,Clayton
 0,2,Grixis,Collin

@@ -21,7 +21,7 @@
 1,2,Azorius,Angga
 0,2,4c no red,Khang
 3,0,4c no black,Evan S
-2,1,Mono Black,Juwan
+2,1,Mono B,Juwan
 2,1,4c no blue,Simon
 2,1,Sultai,Luca
 1,2,Izzet,Brian M
@@ -168,7 +168,7 @@
 0,2,Azorius,Noah
 3,0,Bant,Noah
 2,1,Orzhov,David O
-2,1,Mono Blue,Eric K
+2,1,Mono U,Eric K
 2,1,Grixis,Clayton
 1,2,Jeskai,Bastion
 1,2,Izzet,Juwan
