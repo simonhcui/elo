@@ -18,6 +18,12 @@
         "Total Matches": 4
     },
     {
+        "Player": "An",
+        "Record": "0-1",
+        "Win %": "0.00%",
+        "Total Matches": 1
+    },
+    {
         "Player": "Ana",
         "Record": "0-1",
         "Win %": "0.00%",
@@ -55,15 +61,21 @@
     },
     {
         "Player": "Clayton",
-        "Record": "10-11",
-        "Win %": "47.62%",
-        "Total Matches": 21
+        "Record": "10-12",
+        "Win %": "45.45%",
+        "Total Matches": 22
     },
     {
         "Player": "Collin",
-        "Record": "11-12",
-        "Win %": "47.83%",
-        "Total Matches": 23
+        "Record": "11-13",
+        "Win %": "45.83%",
+        "Total Matches": 24
+    },
+    {
+        "Player": "David K",
+        "Record": "1-0",
+        "Win %": "100.00%",
+        "Total Matches": 1
     },
     {
         "Player": "David O",

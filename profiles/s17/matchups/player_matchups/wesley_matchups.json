@@ -60,6 +60,12 @@
         "Total Matches": 4
     },
     {
+        "Player": "Jackson",
+        "Record": "0-1",
+        "Win %": "0.00%",
+        "Total Matches": 1
+    },
+    {
         "Player": "Jacob",
         "Record": "1-0",
         "Win %": "100.00%",
@@ -133,9 +139,9 @@
     },
     {
         "Player": "Thana",
-        "Record": "0-3",
+        "Record": "0-4",
         "Win %": "0.00%",
-        "Total Matches": 3
+        "Total Matches": 4
     },
     {
         "Player": "Travis",

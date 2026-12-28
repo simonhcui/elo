@@ -1,0 +1,16 @@
+[
+    {
+        "Format": "ELD",
+        "Win %": "45.45%",
+        "Record": "5-6",
+        "Drafts": "5",
+        "Glicko": "1523 ± 136"
+    },
+    {
+        "Format": "RNA",
+        "Win %": "66.67%",
+        "Record": "8-4",
+        "Drafts": "5",
+        "Glicko": "1631 ± 129"
+    }
+]

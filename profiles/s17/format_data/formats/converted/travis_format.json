@@ -1,0 +1,67 @@
+{
+  "formatData": [
+    {
+      "Format": "2X2",
+      "Win %": "22.22%",
+      "Record": "4-14",
+      "Drafts": "7",
+      "Glicko": "1334 ± 107"
+    },
+    {
+      "Format": "Chaos",
+      "Win %": "39.22%",
+      "Record": "20-31",
+      "Drafts": "26",
+      "Glicko": "1454 ± 67"
+    },
+    {
+      "Format": "DMR",
+      "Win %": "37.50%",
+      "Record": "6-10",
+      "Drafts": "7",
+      "Glicko": "1401 ± 107"
+    },
+    {
+      "Format": "DSK",
+      "Win %": "33.33%",
+      "Record": "2-4",
+      "Drafts": "3",
+      "Glicko": "1347 ± 163"
+    },
+    {
+      "Format": "FIN",
+      "Win %": "28.57%",
+      "Record": "4-10",
+      "Drafts": "7",
+      "Glicko": "1334 ± 120"
+    },
+    {
+      "Format": "MB1",
+      "Win %": "11.11%",
+      "Record": "1-8",
+      "Drafts": "4",
+      "Glicko": "1111 ± 153"
+    },
+    {
+      "Format": "MB2",
+      "Win %": "20.69%",
+      "Record": "6-23",
+      "Drafts": "14",
+      "Glicko": "1219 ± 90"
+    },
+    {
+      "Format": "MH2",
+      "Win %": "42.86%",
+      "Record": "3-4",
+      "Drafts": "4",
+      "Glicko": "1503 ± 149"
+    },
+    {
+      "Format": "MH3",
+      "Win %": "25.00%",
+      "Record": "2-6",
+      "Drafts": "4",
+      "Glicko": "1333 ± 160"
+    }
+  ]
+}

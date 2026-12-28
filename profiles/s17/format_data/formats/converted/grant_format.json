@@ -1,0 +1,39 @@
+{
+  "formatData": [
+    {
+      "Format": "Adam Cube",
+      "Win %": "50.00%",
+      "Record": "3-3",
+      "Drafts": "3",
+      "Glicko": "1624 ± 146"
+    },
+    {
+      "Format": "Chaos",
+      "Win %": "15.38%",
+      "Record": "2-11",
+      "Drafts": "7",
+      "Glicko": "1234 ± 130"
+    },
+    {
+      "Format": "Collin Cube",
+      "Win %": "40.00%",
+      "Record": "4-6",
+      "Drafts": "5",
+      "Glicko": "1367 ± 130"
+    },
+    {
+      "Format": "MB2",
+      "Win %": "30.00%",
+      "Record": "3-7",
+      "Drafts": "5",
+      "Glicko": "1470 ± 117"
+    },
+    {
+      "Format": "Noah Cube",
+      "Win %": "50.00%",
+      "Record": "4-4",
+      "Drafts": "4",
+      "Glicko": "1508 ± 136"
+    }
+  ]
+}

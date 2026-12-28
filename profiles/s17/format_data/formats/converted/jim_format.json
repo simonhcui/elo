@@ -1,0 +1,32 @@
+{
+  "formatData": [
+    {
+      "Format": "DSK",
+      "Win %": "71.43%",
+      "Record": "5-2",
+      "Drafts": "4",
+      "Glicko": "1618 ± 150"
+    },
+    {
+      "Format": "FIN",
+      "Win %": "69.23%",
+      "Record": "9-4",
+      "Drafts": "6",
+      "Glicko": "1804 ± 119"
+    },
+    {
+      "Format": "MB2",
+      "Win %": "40.00%",
+      "Record": "4-6",
+      "Drafts": "5",
+      "Glicko": "1549 ± 117"
+    },
+    {
+      "Format": "Noah Cube",
+      "Win %": "33.33%",
+      "Record": "2-4",
+      "Drafts": "3",
+      "Glicko": "1375 ± 162"
+    }
+  ]
+}

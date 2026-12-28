@@ -1,0 +1,30 @@
+[
+    {
+        "Format": "Adam Cube",
+        "Win %": "62.96%",
+        "Record": "17-10",
+        "Drafts": "13",
+        "Glicko": "1699 ± 85"
+    },
+    {
+        "Format": "Collin Cube",
+        "Win %": "50.00%",
+        "Record": "7-7",
+        "Drafts": "7",
+        "Glicko": "1481 ± 115"
+    },
+    {
+        "Format": "DSK",
+        "Win %": "50.00%",
+        "Record": "4-4",
+        "Drafts": "4",
+        "Glicko": "1500 ± 144"
+    },
+    {
+        "Format": "Noah Cube",
+        "Win %": "50.00%",
+        "Record": "9-9",
+        "Drafts": "9",
+        "Glicko": "1446 ± 98"
+    }
+]

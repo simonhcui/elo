@@ -18,6 +18,12 @@
         "Total Matches": 3
     },
     {
+        "Player": "Alberto",
+        "Record": "1-0",
+        "Win %": "100.00%",
+        "Total Matches": 1
+    },
+    {
         "Player": "Andrew D",
         "Record": "1-1",
         "Win %": "50.00%",
@@ -91,9 +97,9 @@
     },
     {
         "Player": "Kevin S",
-        "Record": "14-3",
-        "Win %": "82.35%",
-        "Total Matches": 17
+        "Record": "14-4",
+        "Win %": "77.78%",
+        "Total Matches": 18
     },
     {
         "Player": "Luca",
@@ -151,9 +157,9 @@
     },
     {
         "Player": "Sonny L",
-        "Record": "7-3",
-        "Win %": "70.00%",
-        "Total Matches": 10
+        "Record": "8-3",
+        "Win %": "72.73%",
+        "Total Matches": 11
     },
     {
         "Player": "Stephen",
@@ -163,9 +169,9 @@
     },
     {
         "Player": "Thana",
-        "Record": "2-2",
-        "Win %": "50.00%",
-        "Total Matches": 4
+        "Record": "3-2",
+        "Win %": "60.00%",
+        "Total Matches": 5
     },
     {
         "Player": "Todd",

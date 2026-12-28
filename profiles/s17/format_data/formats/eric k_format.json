@@ -1,0 +1,86 @@
+[
+    {
+        "Format": "Adam Cube",
+        "Win %": "60.00%",
+        "Record": "15-10",
+        "Drafts": "12",
+        "Glicko": "1660 ± 88"
+    },
+    {
+        "Format": "Chaos",
+        "Win %": "53.06%",
+        "Record": "26-23",
+        "Drafts": "24",
+        "Glicko": "1651 ± 67"
+    },
+    {
+        "Format": "Collin Cube",
+        "Win %": "43.48%",
+        "Record": "10-13",
+        "Drafts": "12",
+        "Glicko": "1400 ± 93"
+    },
+    {
+        "Format": "DSK",
+        "Win %": "66.67%",
+        "Record": "8-4",
+        "Drafts": "6",
+        "Glicko": "1726 ± 122"
+    },
+    {
+        "Format": "FIN",
+        "Win %": "64.15%",
+        "Record": "34-19",
+        "Drafts": "25",
+        "Glicko": "1651 ± 72"
+    },
+    {
+        "Format": "John Cube",
+        "Win %": "50.00%",
+        "Record": "5-5",
+        "Drafts": "5",
+        "Glicko": "1519 ± 137"
+    },
+    {
+        "Format": "MB2",
+        "Win %": "63.16%",
+        "Record": "72-42",
+        "Drafts": "56",
+        "Glicko": "1650 ± 64"
+    },
+    {
+        "Format": "MH1",
+        "Win %": "33.33%",
+        "Record": "2-4",
+        "Drafts": "3",
+        "Glicko": "1439 ± 173"
+    },
+    {
+        "Format": "MH2",
+        "Win %": "50.00%",
+        "Record": "3-3",
+        "Drafts": "3",
+        "Glicko": "1548 ± 166"
+    },
+    {
+        "Format": "NEO",
+        "Win %": "66.67%",
+        "Record": "12-6",
+        "Drafts": "9",
+        "Glicko": "1750 ± 107"
+    },
+    {
+        "Format": "Noah Cube",
+        "Win %": "52.94%",
+        "Record": "18-16",
+        "Drafts": "16",
+        "Glicko": "1464 ± 80"
+    },
+    {
+        "Format": "TSR",
+        "Win %": "66.67%",
+        "Record": "4-2",
+        "Drafts": "3",
+        "Glicko": "1727 ± 176"
+    }
+]

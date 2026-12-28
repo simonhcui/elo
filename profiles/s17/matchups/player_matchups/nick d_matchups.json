@@ -78,6 +78,12 @@
         "Total Matches": 6
     },
     {
+        "Player": "Daniel L",
+        "Record": "0-1",
+        "Win %": "0.00%",
+        "Total Matches": 1
+    },
+    {
         "Player": "David K",
         "Record": "10-2",
         "Win %": "83.33%",
@@ -91,9 +97,9 @@
     },
     {
         "Player": "Eric K",
-        "Record": "6-8",
-        "Win %": "42.86%",
-        "Total Matches": 14
+        "Record": "7-8",
+        "Win %": "46.67%",
+        "Total Matches": 15
     },
     {
         "Player": "Evan K",
@@ -151,9 +157,9 @@
     },
     {
         "Player": "Jim",
-        "Record": "1-0",
+        "Record": "2-0",
         "Win %": "100.00%",
-        "Total Matches": 1
+        "Total Matches": 2
     },
     {
         "Player": "John K",

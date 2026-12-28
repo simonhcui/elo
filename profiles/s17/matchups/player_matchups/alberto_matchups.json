@@ -91,15 +91,21 @@
     },
     {
         "Player": "Kevin S",
-        "Record": "2-0",
-        "Win %": "100.00%",
-        "Total Matches": 2
+        "Record": "2-1",
+        "Win %": "66.67%",
+        "Total Matches": 3
     },
     {
         "Player": "Luca",
         "Record": "3-1",
         "Win %": "75.00%",
         "Total Matches": 4
+    },
+    {
+        "Player": "Luis",
+        "Record": "0-1",
+        "Win %": "0.00%",
+        "Total Matches": 1
     },
     {
         "Player": "Luke",
@@ -109,9 +115,9 @@
     },
     {
         "Player": "Marco",
-        "Record": "1-1",
-        "Win %": "50.00%",
-        "Total Matches": 2
+        "Record": "2-1",
+        "Win %": "66.67%",
+        "Total Matches": 3
     },
     {
         "Player": "Matt Y",
@@ -145,9 +151,9 @@
     },
     {
         "Player": "Sonny L",
-        "Record": "4-3",
-        "Win %": "57.14%",
-        "Total Matches": 7
+        "Record": "5-3",
+        "Win %": "62.50%",
+        "Total Matches": 8
     },
     {
         "Player": "Stephen",
