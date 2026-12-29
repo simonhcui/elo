@@ -1,0 +1,117 @@
+{
+    "Mono B": [
+        {
+            "player": "Adam",
+            "wins": 3,
+            "losses": 0,
+            "games_played": 3,
+            "winrate": "100.00%"
+        },
+        {
+            "player": "Juwan",
+            "wins": 2,
+            "losses": 1,
+            "games_played": 3,
+            "winrate": "66.67%"
+        },
+        {
+            "player": "Zane",
+            "wins": 1,
+            "losses": 2,
+            "games_played": 3,
+            "winrate": "33.33%"
+        }
+    ],
+    "Mono U": [
+        {
+            "player": "Eric K",
+            "wins": 4,
+            "losses": 1,
+            "games_played": 5,
+            "winrate": "80.00%"
+        },
+        {
+            "player": "Collin",
+            "wins": 1,
+            "losses": 1,
+            "games_played": 2,
+            "winrate": "50.00%"
+        },
+        {
+            "player": "Nathan",
+            "wins": 1,
+            "losses": 1,
+            "games_played": 2,
+            "winrate": "50.00%"
+        }
+    ],
+    "Mono R": [
+        {
+            "player": "Bastion",
+            "wins": 3,
+            "losses": 0,
+            "games_played": 3,
+            "winrate": "100.00%"
+        },
+        {
+            "player": "Juwan",
+            "wins": 3,
+            "losses": 0,
+            "games_played": 3,
+            "winrate": "100.00%"
+        },
+        {
+            "player": "RJ",
+            "wins": 1,
+            "losses": 2,
+            "games_played": 3,
+            "winrate": "33.33%"
+        }
+    ],
+    "Mono G": [
+        {
+            "player": "Eric K",
+            "wins": 2,
+            "losses": 2,
+            "games_played": 4,
+            "winrate": "50.00%"
+        },
+        {
+            "player": "Jackson",
+            "wins": 1,
+            "losses": 1,
+            "games_played": 2,
+            "winrate": "50.00%"
+        },
+        {
+            "player": "Simon",
+            "wins": 1,
+            "losses": 1,
+            "games_played": 2,
+            "winrate": "50.00%"
+        }
+    ],
+    "Mono W": [
+        {
+            "player": "Felix",
+            "wins": 1,
+            "losses": 1,
+            "games_played": 2,
+            "winrate": "50.00%"
+        },
+        {
+            "player": "Luke",
+            "wins": 1,
+            "losses": 1,
+            "games_played": 2,
+            "winrate": "50.00%"
+        },
+        {
+            "player": "Noah",
+            "wins": 1,
+            "losses": 1,
+            "games_played": 2,
+            "winrate": "50.00%"
+        }
+    ]
+}

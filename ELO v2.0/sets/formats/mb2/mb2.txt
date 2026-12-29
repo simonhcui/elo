@@ -198,7 +198,7 @@
 1,1,Esper,Patrick H
 1,1,Temur,Travis
 1,1,Boros,Nick C
-0,2,Gruul,Matt Y Y
+0,2,Gruul,Matt Y
 0,2,Gruul,Chris C
 2,0,Izzet,Simon
 2,0,Mardu,Alan

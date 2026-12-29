@@ -8,18 +8,18 @@
             "winrate": "23.81%"
         },
         {
-            "player": "Matt",
+            "player": "Matt Y",
             "wins": 9,
-            "losses": 4,
-            "games_played": 13,
-            "winrate": "69.23%"
+            "losses": 6,
+            "games_played": 15,
+            "winrate": "60.00%"
         },
         {
-            "player": "Patrick H",
-            "wins": 3,
-            "losses": 10,
+            "player": "Nick D",
+            "wins": 8,
+            "losses": 5,
             "games_played": 13,
-            "winrate": "23.08%"
+            "winrate": "61.54%"
         }
     ],
     "Grixis": [
@@ -47,6 +47,13 @@
     ],
     "Mardu": [
         {
+            "player": "Matt Y",
+            "wins": 13,
+            "losses": 9,
+            "games_played": 22,
+            "winrate": "59.09%"
+        },
+        {
             "player": "Simon",
             "wins": 8,
             "losses": 9,
@@ -54,18 +61,11 @@
             "winrate": "47.06%"
         },
         {
-            "player": "Matt",
-            "wins": 10,
-            "losses": 6,
-            "games_played": 16,
-            "winrate": "62.50%"
-        },
-        {
-            "player": "Juwan",
-            "wins": 4,
-            "losses": 9,
+            "player": "Sonny",
+            "wins": 8,
+            "losses": 5,
             "games_played": 13,
-            "winrate": "30.77%"
+            "winrate": "61.54%"
         }
     ],
     "Jeskai": [
@@ -139,6 +139,13 @@
     ],
     "Sultai": [
         {
+            "player": "Matt Y",
+            "wins": 18,
+            "losses": 14,
+            "games_played": 32,
+            "winrate": "56.25%"
+        },
+        {
             "player": "Simon",
             "wins": 9,
             "losses": 16,
@@ -151,16 +158,16 @@
             "losses": 3,
             "games_played": 19,
             "winrate": "84.21%"
-        },
-        {
-            "player": "Todd",
-            "wins": 4,
-            "losses": 13,
-            "games_played": 17,
-            "winrate": "23.53%"
         }
     ],
     "Naya": [
+        {
+            "player": "Matt Y",
+            "wins": 12,
+            "losses": 9,
+            "games_played": 21,
+            "winrate": "57.14%"
+        },
         {
             "player": "Clayton",
             "wins": 8,
@@ -174,13 +181,6 @@
             "losses": 13,
             "games_played": 14,
             "winrate": "7.14%"
-        },
-        {
-            "player": "Juwan",
-            "wins": 6,
-            "losses": 7,
-            "games_played": 13,
-            "winrate": "46.15%"
         }
     ],
     "Bant": [
@@ -199,11 +199,11 @@
             "winrate": "53.85%"
         },
         {
-            "player": "Ana",
-            "wins": 5,
+            "player": "Matt Y",
+            "wins": 6,
             "losses": 6,
-            "games_played": 11,
-            "winrate": "45.45%"
+            "games_played": 12,
+            "winrate": "50.00%"
         }
     ],
     "Temur": [
@@ -215,18 +215,18 @@
             "winrate": "61.29%"
         },
         {
+            "player": "Matt Y",
+            "wins": 12,
+            "losses": 11,
+            "games_played": 23,
+            "winrate": "52.17%"
+        },
+        {
             "player": "Simon",
             "wins": 9,
             "losses": 11,
             "games_played": 20,
             "winrate": "45.00%"
-        },
-        {
-            "player": "Matt",
-            "wins": 11,
-            "losses": 8,
-            "games_played": 19,
-            "winrate": "57.89%"
         }
     ]
 }

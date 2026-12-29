@@ -14,6 +14,10 @@ INPUT_FOLDER = "./data"
 TOP_N = 3
 
 OUTPUT_FILES = {
+    1: {
+        "csv": "top_1_color_players.csv",
+        "json": "top_1_color_players.json"
+    },
     2: {
         "csv": "top_2_color_players.csv",
         "json": "top_2_color_players.json"
@@ -70,6 +74,14 @@ def get_color_count(archetype):
     if re.match(r"^5c\b", name):
         return 5
 
+    one_color = {
+        "mono w",
+        "mono u",
+        "mono b",
+        "mono r",
+        "mono g"
+    }
+
     # Common 2-color archetypes
     two_color = {
         "azorius",
@@ -103,6 +115,9 @@ def get_color_count(archetype):
 
     if name in three_color:
         return 3
+
+    if name in one_color:
+        return 1
 
     return None
 
@@ -170,6 +185,7 @@ def read_files():
 def generate_results():
 
     results_by_color = {
+        1: {},
         2: {},
         3: {},
         4: {},

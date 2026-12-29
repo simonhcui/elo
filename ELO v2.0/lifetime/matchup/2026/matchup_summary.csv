@@ -1,0 +1,916 @@
+player_1,player_2,player_1_wins,player_2_wins,total_matches
+Nathan,Noah,21,25,46
+Eric K,Noah,19,22,41
+Nathan,Thana,23,13,36
+Clayton,Nathan,22,11,33
+Eric K,Nathan,19,13,32
+Clayton,Noah,16,15,31
+Clayton,Thana,23,7,30
+David K,Thana,4,26,30
+Collin,Eric K,16,10,26
+Noah,Thana,13,13,26
+Clayton,Eric K,16,8,24
+David K,Eric K,2,20,22
+Collin,Nathan,5,16,21
+David K,Nathan,6,15,21
+Eric K,Thana,11,9,20
+Simon,Thana,7,11,18
+Collin,Thana,11,6,17
+Nathan,Simon,14,2,16
+Chris A,Luke,9,6,15
+David K,Luke,4,11,15
+Patrick P,Walski,4,11,15
+An,Noah,4,10,14
+Chris A,Stephen,10,4,14
+Clayton,Collin,12,2,14
+Clayton,David K,12,2,14
+Collin,Tony,4,10,14
+Noah,Simon,9,5,14
+Chris A,Kevin S,5,8,13
+David K,Nick D,2,11,13
+David K,Noah,1,12,13
+Jackson,Thana,9,4,13
+Luke,Tony,5,8,13
+Collin,Luke,7,5,12
+Collin,Noah,6,6,12
+Eric K,Simon,5,7,12
+Luke,Thana,6,6,12
+Marco,Stephen,3,9,12
+Jackson,Noah,6,5,11
+Jim,Nathan,5,6,11
+Adam S,Collin,3,7,10
+Adam S,Stephen,7,3,10
+An,Eric K,4,6,10
+An,Nathan,3,7,10
+Chris A,Marco,7,3,10
+Chris A,Tony,5,5,10
+Clayton,Simon,7,3,10
+Eric K,Matt Y,6,4,10
+Kevin S,Luis,1,9,10
+Matt Y,Nathan,4,6,10
+Aaron,Chris A,4,5,9
+Adam S,Eric K,5,4,9
+Adam S,Nathan,0,9,9
+Adam S,Noah,2,7,9
+Clayton,Grant,5,4,9
+Collin,Stephen,6,3,9
+David K,Matt Y,2,7,9
+David K,Simon,1,8,9
+Eric K,Tony,4,5,9
+Kevin S,Marco,8,1,9
+Nick D,Noah,5,4,9
+Noah,Tony,7,2,9
+Stephen,Walski,3,6,9
+Thana,Walski,3,6,9
+Adam S,Clayton,4,4,8
+An,Jackson,4,4,8
+Chris A,Collin,3,5,8
+Chris A,Thana,4,4,8
+Clayton,Luke,6,2,8
+Clayton,Matt Y,4,4,8
+Clayton,Nick D,7,1,8
+Collin,David O,3,5,8
+David K,Felix,2,6,8
+David K,Stephen,3,5,8
+Eric K,Luke,6,2,8
+Jim,Thana,5,3,8
+Kevin S,Walski,4,4,8
+Nathan,Tony,3,5,8
+Aaron,Marco,3,4,7
+Adam S,Thana,4,3,7
+Clayton,Zoe,7,0,7
+Collin,Simon,3,4,7
+Collin,Walski,3,4,7
+Eric K,Nick D,3,4,7
+Jackson,Nathan,4,3,7
+Luke,Stephen,4,3,7
+Matt Y,Thana,5,2,7
+Nathan,Nick D,3,4,7
+Nick D,Thana,4,3,7
+Stephen,Thana,2,5,7
+Thana,Tony,1,6,7
+Alex M,PlaceHolderA,3,3,6
+An,Thana,3,3,6
+Andrew K,Clayton,4,2,6
+Chris A,Eric K,0,6,6
+Chris A,Nathan,2,4,6
+Chris A,Patrick H,4,2,6
+Chris A,Simon,4,2,6
+Chris A,Walski,3,3,6
+Collin,Juwan,3,3,6
+David O,Eric K,3,3,6
+David O,Noah,4,2,6
+David O,PlaceHolderA,3,3,6
+Eric K,PlaceHolderA,2,4,6
+Felix,Nathan,1,5,6
+Felix,Noah,0,6,6
+Grant,Nathan,1,5,6
+Jacob,Noah,2,4,6
+Kevin S,Rob,2,4,6
+Kevin S,Simon,2,4,6
+Kevin S,Thana,2,4,6
+Kevin S,Will,3,3,6
+Luis,Patrick P,5,1,6
+Luis,Walski,3,3,6
+Luis,Will,5,1,6
+Luke,Mike,3,3,6
+Luke,Nathan,1,5,6
+Luke,Noah,0,6,6
+Luke,Simon,5,1,6
+Marco,Travis,1,5,6
+Meng,PlaceHolderA,6,0,6
+Nick D,Simon,5,1,6
+Noah,PlaceHolderA,2,4,6
+PlaceHolderA,Simon,0,6,6
+PlaceHolderA,Thana,5,1,6
+Walski,Will,2,4,6
+Adam E,Eric K,1,4,5
+Adam S,Chris A,2,3,5
+Alberto,Stephen,4,1,5
+Chris A,Daniel L,4,1,5
+Chris A,Mike,5,0,5
+Chris A,Noah,2,3,5
+Chris A,Sonny L,4,1,5
+Clayton,Felix,4,1,5
+Clayton,Stephen,5,0,5
+Clayton,Tony,2,3,5
+Collin,David K,5,0,5
+Collin,Felix,2,3,5
+Collin,Marco,5,0,5
+Collin,Nick D,3,2,5
+David K,Grant,2,3,5
+David K,Kevin S,1,4,5
+David O,Thana,4,1,5
+Eric K,Felix,3,2,5
+Eric K,Grant,3,2,5
+Eric K,Jim,3,2,5
+Eric K,Stephen,5,0,5
+Eric K,Travis,4,1,5
+Felix,Luke,3,2,5
+Jackson,Jim,5,0,5
+Jackson,Luke,5,0,5
+Jackson,Simon,3,2,5
+Luke,Marco,4,1,5
+Luke,Sonny L,1,4,5
+Matt Y,Noah,2,3,5
+Nick D,Walski,3,2,5
+Noah,Stephen,4,1,5
+Simon,Walski,2,3,5
+Sonny L,Stephen,3,2,5
+Tony,Walski,2,3,5
+Aaron,Walski,0,4,4
+Adam E,David K,3,1,4
+Adam E,Noah,1,3,4
+Adam E,Thana,0,4,4
+Adam S,Luke,4,0,4
+An,Clayton,0,4,4
+An,Collin,2,2,4
+An,Luke,2,2,4
+Brian H,Eric K,0,4,4
+Brian H,Thana,2,2,4
+Chris A,Nick D,1,3,4
+Clayton,Jacob,3,1,4
+Clayton,Jim,3,1,4
+Clayton,Zane,4,0,4
+Curtis,Nathan,0,4,4
+David O,Jim,2,2,4
+David O,Simon,4,0,4
+Eric K,Ethan,4,0,4
+Eric K,Winston,1,3,4
+Grant,Noah,0,4,4
+Grant,Thana,3,1,4
+Hamzah,Thana,0,4,4
+Jackson,Nick D,1,3,4
+Jim,Tony,3,1,4
+John C,Thana,3,1,4
+Juwan,Noah,2,2,4
+Kent,Matt Y,1,3,4
+Kent,Nathan,1,3,4
+Kent,Thana,2,2,4
+Luis,Nick D,2,2,4
+Luke,Walski,3,1,4
+Marco,Walski,2,2,4
+Matt H,Will,2,2,4
+Nathan,Stephen,2,2,4
+Noah,Travis,3,1,4
+Rob,Walski,3,1,4
+Stephen,Tony,1,3,4
+Thana,Wesley,4,0,4
+Thana,Winston,1,3,4
+Aaron,Luke,2,1,3
+Aaron,Stephen,3,0,3
+Aaron,Tony,1,2,3
+Adam E,Nathan,0,3,3
+Adam S,Felix,2,1,3
+Adam S,Jacob,1,2,3
+Adam S,Simon,1,2,3
+Adam S,Tony,2,1,3
+Alberto,Chris A,1,2,3
+Alberto,Marco,1,2,3
+Alberto,Walski,2,1,3
+An,Zane,0,3,3
+Ana,Nick C,3,0,3
+Andrew K,Eric K,1,2,3
+Andrew K,Jim,2,1,3
+Andrew K,Nathan,2,1,3
+Andy,David K,3,0,3
+Andy,Nathan,0,3,3
+Bradley Schlesinger,Nick D,0,3,3
+Charles,Noah,1,2,3
+Chris A,Clayton,0,3,3
+Chris A,David K,3,0,3
+Chris A,Luis,0,3,3
+Christiaan,Clayton,0,3,3
+Clayton,David O,0,3,3
+Clayton,Hamzah,2,1,3
+Clayton,PlaceHolderA,1,2,3
+Clayton,Travis,3,0,3
+Collin,Grace,1,2,3
+Collin,Hamzah,2,1,3
+Collin,Jim,1,2,3
+Collin,Matt Y,1,2,3
+Collin,Mike,3,0,3
+Collin,Patrick P,3,0,3
+Collin,Wesley,2,1,3
+Curtis,David K,3,0,3
+Daniel L,Eric K,1,2,3
+Daniel L,Matt L,3,0,3
+Daniel L,Stephen,2,1,3
+David K,Jim,0,3,3
+David K,Kent,1,2,3
+David K,Wesley,2,1,3
+David O,Grant,3,0,3
+David O,Stephen,3,0,3
+Eric K,Grace,1,2,3
+Eric K,Jackson,1,2,3
+Eric K,John C,1,2,3
+Eric K,Kent,2,1,3
+Eric K,Walski,2,1,3
+Eric K,Wesley,2,1,3
+Felix,Grant,1,2,3
+Felix,Tony,1,2,3
+Frank,Luis,1,2,3
+Grace,Nathan,1,2,3
+Grace,Thana,3,0,3
+Grant,Tony,1,2,3
+Hamzah,Luke,2,1,3
+Hamzah,Marco,2,1,3
+Jacob,Kevin S,0,3,3
+Jacob,Tony,1,2,3
+Jim,Maxime,2,1,3
+Jim,Simon,2,1,3
+John C,Luke,3,0,3
+John C,Walski,2,1,3
+Juwan,Nathan,0,3,3
+Kent,Noah,1,2,3
+Kevin S,Luke,2,1,3
+Kevin S,Patrick P,2,1,3
+Kevin S,Wesley,2,1,3
+Luis,Luke,3,0,3
+Luis,Thana,2,1,3
+Luke,Matt L,3,0,3
+Marco,Simon,1,2,3
+Marco,Sonny L,1,2,3
+Marco,Thana,2,1,3
+Marco,Tony,0,3,3
+Matt Y,Nick D,1,2,3
+Matt Y,Simon,1,2,3
+Matt Y,Tony,3,0,3
+Nathan,PlaceHolderA,0,3,3
+Nick D,Patrick P,3,0,3
+Noah,Zoe,2,1,3
+Patrick P,Rob,0,3,3
+Simon,Travis,2,1,3
+Sonny L,Tony,2,1,3
+Sonny L,Travis,2,1,3
+Stephen,Travis,3,0,3
+Stephen,Zane,2,1,3
+Thana,Todd,1,2,3
+Thana,Zane,1,2,3
+Aaron,Adam S,0,2,2
+Aaron,Alberto,1,1,2
+Aaron,Clayton,1,1,2
+Aaron,Collin,1,1,2
+Aaron,Daniel L,1,1,2
+Aaron,Luis,0,2,2
+Aaron,Matt Y,2,0,2
+Adam S,An,0,2,2
+Adam S,Andrew N,2,0,2
+Adam S,David K,2,0,2
+Adam S,David O,2,0,2
+Adam S,Jim,0,2,2
+Adam S,Luis,0,2,2
+Adam S,Matt Y,1,1,2
+Adam S,Walski,1,1,2
+Alan,Eric K,1,1,2
+Alberto,Kevin S,1,1,2
+Alberto,Simon,1,1,2
+Alberto,Sonny L,1,1,2
+Alberto,Tony,1,1,2
+An,Daniel L,0,2,2
+An,David K,2,0,2
+An,Felix,1,1,2
+An,Grant,1,1,2
+An,Hamzah,2,0,2
+An,Jim,0,2,2
+An,Mark,1,1,2
+An,Stephen,2,0,2
+An,Tony,0,2,2
+Andrew D,Clayton,0,2,2
+Andrew K,Collin,2,0,2
+Andrew K,David K,2,0,2
+Andrew K,Thana,1,1,2
+Andrew N,Kent,1,1,2
+Andrew N,Kevin S,2,0,2
+Andrew N,Patrick P,2,0,2
+Andrew N,Walski,0,2,2
+Andrew N,Zane,1,1,2
+Andy,Nick D,0,2,2
+Andy,Thana,0,2,2
+Bastion,Clayton,0,2,2
+Bradley Schlesinger,Chris A,1,1,2
+Bradley Schlesinger,Collin,2,0,2
+Bradley Schlesinger,David O,1,1,2
+Bradley Schlesinger,Simon,1,1,2
+Bradley Schlesinger,Sonny L,0,2,2
+Bradley Schlesinger,Walski,2,0,2
+Brian H,Clayton,1,1,2
+Brian H,David K,2,0,2
+Brian H,Grace,1,1,2
+Brian H,Nathan,1,1,2
+Brian H,Noah,1,1,2
+Brian H,Simon,0,2,2
+Bryce,Chris A,0,2,2
+Charles,Collin,2,0,2
+Charles,Jackson,2,0,2
+Charles,Jim,2,0,2
+Charles,Kian,1,1,2
+Charles,Matt Y,1,1,2
+Charles,Nathan,1,1,2
+Chris A,Hamzah,2,0,2
+Chris A,Matt L,2,0,2
+Chris A,Matt Y,1,1,2
+Chris A,Patrick P,2,0,2
+Chris A,Travis,2,0,2
+Chris A,Will,1,1,2
+Christiaan,Hamzah,2,0,2
+Christiaan,Nick D,0,2,2
+Christiaan,Winston,0,2,2
+Christiaan,Zane,1,1,2
+Clayton,Juwan,1,1,2
+Clayton,Mike,1,1,2
+Collin,Ethan,2,0,2
+Collin,Grant,2,0,2
+Collin,Jacob,2,0,2
+Collin,John C,2,0,2
+Collin,Luis,1,1,2
+Collin,Matt L,2,0,2
+Collin,Parker,1,1,2
+Collin,Zane,1,1,2
+Curtis,Grant,0,2,2
+Curtis,Noah,1,1,2
+Curtis,Thana,1,1,2
+Daniel C,Thana,0,2,2
+Daniel L,David K,1,1,2
+Daniel L,Jacob,2,0,2
+Daniel L,Marco,1,1,2
+Daniel L,Simon,1,1,2
+Daniel L,Sonny L,0,2,2
+Daniel L,Tony,0,2,2
+Daniel L,Walski,0,2,2
+David K,David O,0,2,2
+David K,Hamzah,1,1,2
+David K,Jackson,0,2,2
+David K,Juwan,1,1,2
+David K,Ryan S,0,2,2
+David K,Zoe,1,1,2
+David O,Kevin S,1,1,2
+David O,Mark,2,0,2
+David O,Nathan,0,2,2
+David O,Zane,2,0,2
+Eric K,Grace L,1,1,2
+Eric K,Jacob,1,1,2
+Eric K,Juwan,2,0,2
+Eric K,Zoe,1,1,2
+Ethan,Noah,0,2,2
+Ethan,Simon,0,2,2
+Felix,Nick D,2,0,2
+Felix,Thana,1,1,2
+Frank,Kevin S,2,0,2
+Frank,Patrick P,1,1,2
+Frank,Walski,1,1,2
+Grace,Noah,1,1,2
+Grace,Simon,0,2,2
+Grace,Travis,2,0,2
+Grant,Jim,0,2,2
+Hamzah,Noah,1,1,2
+Hamzah,Stephen,0,2,2
+Hamzah,Tony,0,2,2
+Jackson,Jesse Luong,2,0,2
+Jackson,Matt Y,2,0,2
+Jackson,Sonny L,2,0,2
+Jacob,Luke,0,2,2
+Jacob,Matt Y,0,2,2
+Jacob,Stephen,0,2,2
+Jacob,Wesley,1,1,2
+Jesse Luong,Juwan,2,0,2
+Jesse Luong,Nick D,1,1,2
+Jesse Luong,Noah,1,1,2
+Jim,Luke,1,1,2
+Jim,Matt Y,1,1,2
+Jim,Mike,2,0,2
+Jim,Nick D,1,1,2
+Jim,Noah,1,1,2
+John C,Marco,2,0,2
+John C,Stephen,1,1,2
+John K,Luis,0,2,2
+Juwan,Matt Y,1,1,2
+Juwan,Winston,1,1,2
+Karen,Nathan,1,1,2
+Kent,Mark,1,1,2
+Kent,Nick D,1,1,2
+Kevin S,Matt Y,2,0,2
+Kevin S,Nick D,1,1,2
+Kevin S,Rich,2,0,2
+Kevin S,Sonny L,2,0,2
+Kevin S,Stephen,2,0,2
+Kevin S,Zane,1,1,2
+Luis,Marco,2,0,2
+Luis,Matt H,2,0,2
+Luis,Stephen,0,2,2
+Luke,Travis,1,1,2
+Luke,Wesley,1,1,2
+Marco,Matt L,1,1,2
+Marco,Mike,0,2,2
+Marco,Wesley,1,1,2
+Marco,Zane,0,2,2
+Matt H,Nick D,1,1,2
+Matt H,Rob,1,1,2
+Matt H,Thana,1,1,2
+Matt H,Walski,1,1,2
+Matt L,Mike,0,2,2
+Maxime,Nathan,2,0,2
+Maxime,Thana,1,1,2
+Mike,Nathan,1,1,2
+Mike,Thana,0,2,2
+Mike,Travis,1,1,2
+Nathan,Patrick P,1,1,2
+Nathan,Travis,2,0,2
+Nathan,Zane,1,1,2
+Nathan,Zoe,2,0,2
+Nick D,Stephen,1,1,2
+Patrick H,Walski,0,2,2
+Patrick H,Zane,1,1,2
+Patrick P,Rich,2,0,2
+Patrick P,Simon,1,1,2
+Rob,Tony,0,2,2
+Sonny L,Thana,1,1,2
+Stephen,Wesley,2,0,2
+Stephen,Winston,0,2,2
+Tony,Will,1,1,2
+Tony,Zane,0,2,2
+Travis,Zane,0,2,2
+Walski,Wesley,1,1,2
+Aaron,Bradley Schlesinger,0,1,1
+Aaron,David K,1,0,1
+Aaron,Eric K,0,1,1
+Aaron,John C,0,1,1
+Aaron,Kevin S,1,0,1
+Aaron,Matt L,1,0,1
+Aaron,Nick D,0,1,1
+Aaron,Simon,1,0,1
+Aaron,Will,1,0,1
+Adam E,An,0,1,1
+Adam E,Collin,0,1,1
+Adam E,Luke,1,0,1
+Adam E,Mike,0,1,1
+Adam E,Nick D,0,1,1
+Adam S,Andrew D,0,1,1
+Adam S,Bastion,0,1,1
+Adam S,Bryce,1,0,1
+Adam S,Frank,1,0,1
+Adam S,Grant,0,1,1
+Adam S,Hamzah,0,1,1
+Adam S,Jesse Luong,0,1,1
+Adam S,John C,1,0,1
+Adam S,Kelvin,1,0,1
+Adam S,Kent,0,1,1
+Adam S,Kevin S,0,1,1
+Adam S,Marco,1,0,1
+Adam S,Patrick P,1,0,1
+Adam S,Rob,1,0,1
+Adam S,Travis,1,0,1
+Adam S,Trung,0,1,1
+Adam S,Winston,1,0,1
+Alan,Clayton,1,0,1
+Alan,Jacob,1,0,1
+Alan,Jesse Luong,1,0,1
+Alan,Noah,0,1,1
+Alberto,Collin,1,0,1
+Alberto,Frank,1,0,1
+Alberto,Luis,0,1,1
+Alberto,Luke,0,1,1
+Alex M,Collin,1,0,1
+Alex M,Grant,0,1,1
+An,Andrew N,0,1,1
+An,Andy,0,1,1
+An,Bradley Schlesinger,1,0,1
+An,Brian H,1,0,1
+An,Chris A,0,1,1
+An,Kent,1,0,1
+An,Kevin S,1,0,1
+An,Matt Y,1,0,1
+An,Nick D,0,1,1
+An,Reece,1,0,1
+An,Simon,1,0,1
+An,Travis,1,0,1
+Ana,David K,1,0,1
+Ana,Eric K,0,1,1
+Ana,Felix,1,0,1
+Ana,Jackson,0,1,1
+Ana,Jesse Luong,1,0,1
+Ana,Luke,0,1,1
+Ana,Nick D,0,1,1
+Ana,Thana,0,1,1
+Ana,Winston,1,0,1
+Andre,Clayton,1,0,1
+Andre,David K,1,0,1
+Andre,Eric K,0,1,1
+Andre,Grant,1,0,1
+Andre,Jackson,1,0,1
+Andre,Nathan,0,1,1
+Andre,Simon,1,0,1
+Andre,Thana,1,0,1
+Andrew D,Grant,1,0,1
+Andrew D,John C,0,1,1
+Andrew D,Luis,0,1,1
+Andrew D,Nick D,0,1,1
+Andrew D,Wesley,1,0,1
+Andrew K,Brian H,1,0,1
+Andrew K,Felix,1,0,1
+Andrew K,Ken,0,1,1
+Andrew K,Luke,1,0,1
+Andrew K,Matt Y,0,1,1
+Andrew K,Maxime,1,0,1
+Andrew K,Nick D,1,0,1
+Andrew K,Noah,0,1,1
+Andrew K,Simon,0,1,1
+Andrew N,Chris A,1,0,1
+Andrew N,Christiaan,1,0,1
+Andrew N,Daniel L,0,1,1
+Andrew N,Jesse Luong,0,1,1
+Andrew N,Luis,0,1,1
+Andrew N,Matt H,0,1,1
+Andrew N,Matt Y,0,1,1
+Andrew N,Nathan,0,1,1
+Andrew N,Nick D,0,1,1
+Andrew N,Rob,1,0,1
+Andrew N,Thana,0,1,1
+Andrew N,Travis,1,0,1
+Andrew N,Will,1,0,1
+Andy,Clayton,0,1,1
+Andy,Eric K,1,0,1
+Andy,Noah,0,1,1
+Bastion,David O,0,1,1
+Bastion,Jim,1,0,1
+Bastion,Juwan,1,0,1
+Bradley Schlesinger,Daniel C,1,0,1
+Bradley Schlesinger,David K,1,0,1
+Bradley Schlesinger,Jesse Luong,1,0,1
+Bradley Schlesinger,Jim,0,1,1
+Bradley Schlesinger,Kevin S,0,1,1
+Bradley Schlesinger,Nathan,0,1,1
+Bradley Schlesinger,Patrick H,0,1,1
+Bradley Schlesinger,Rob,1,0,1
+Bradley Schlesinger,Zoe,1,0,1
+Brett,Sonny J,1,0,1
+Brett,Thana,0,1,1
+Brian H,Jim,0,1,1
+Brian H,Kent,1,0,1
+Brian H,Luke,1,0,1
+Bryce,Daniel L,1,0,1
+Bryce,Luke,0,1,1
+Bryce,Matt Y,0,1,1
+Bryce,Simon,0,1,1
+Bryce,Stephen,1,0,1
+Bryce,Tony,0,1,1
+Bryce,Wesley,0,1,1
+Buncha,Collin,0,1,1
+Buncha,Nathan,0,1,1
+Buncha,Nick D,0,1,1
+Buncha,Noah,0,1,1
+Charles,Clayton,1,0,1
+Charles,Grant,0,1,1
+Charles,Jacob,1,0,1
+Charles,Kent,1,0,1
+Charles,Luke,1,0,1
+Charles,Mike,1,0,1
+Charles,Nick C,1,0,1
+Chris A,Frank,1,0,1
+Chris A,Grant,0,1,1
+Chris A,Jacob,1,0,1
+Chris A,Jesse Luong,0,1,1
+Chris A,John C,0,1,1
+Chris A,Juwan,0,1,1
+Chris A,Kent,1,0,1
+Chris A,Matt H,0,1,1
+Chris A,Parker,1,0,1
+Chris A,Rich,1,0,1
+Chris A,Rob,1,0,1
+Chris A,Vinnie,1,0,1
+Chris A,Wesley,0,1,1
+Chris A,Winston,0,1,1
+Chris A,Zane,0,1,1
+Christiaan,Jesse Luong,0,1,1
+Christiaan,Thana,0,1,1
+Christiaan,Zoe,0,1,1
+Clayton,Curtis,1,0,1
+Clayton,Grace,1,0,1
+Clayton,Jackson,0,1,1
+Clayton,Jesse Luong,1,0,1
+Clayton,John C,1,0,1
+Clayton,Kevin S,1,0,1
+Clayton,Maxime,1,0,1
+Clayton,Patrick H,1,0,1
+Clayton,Patrick P,1,0,1
+Clayton,Rob,1,0,1
+Clayton,Sonny L,0,1,1
+Clayton,Todd,1,0,1
+Clayton,Wesley,0,1,1
+Clayton,Winston,1,0,1
+Collin,David B,1,0,1
+Collin,Ivan,1,0,1
+Collin,Jackson,0,1,1
+Collin,Jesse M,1,0,1
+Collin,Kelvin,1,0,1
+Collin,Kevin S,1,0,1
+Collin,Patrick H,0,1,1
+Collin,Travis,1,0,1
+Collin,Trung,0,1,1
+Curtis,Eric K,1,0,1
+Curtis,Jackson,1,0,1
+Curtis,Jim,0,1,1
+Curtis,Sonny L,1,0,1
+Daniel C,Daniel L,1,0,1
+Daniel C,David K,1,0,1
+Daniel C,Kent,1,0,1
+Daniel C,Luke,1,0,1
+Daniel C,Nathan,1,0,1
+Daniel C,Noah,0,1,1
+Daniel C,Patrick H,0,1,1
+Daniel C,Stephen,1,0,1
+Daniel C,Walski,1,0,1
+Daniel L,Jim,1,0,1
+Daniel L,John C,0,1,1
+Daniel L,Kevin S,0,1,1
+Daniel L,Kian,0,1,1
+Daniel L,Luke,1,0,1
+Daniel L,Matt Y,1,0,1
+Daniel L,Mike,0,1,1
+Daniel L,Nathan,0,1,1
+Daniel L,Nick D,1,0,1
+Daniel L,Noah,0,1,1
+Daniel L,Peter,1,0,1
+Daniel L,Travis,1,0,1
+Daniel L,Wesley,0,1,1
+Daniel L,Zoe,0,1,1
+David B,David O,0,1,1
+David E,Stephen,0,1,1
+David E,Walski,0,1,1
+David K,Ethan,1,0,1
+David K,Frank,0,1,1
+David K,Grace L,0,1,1
+David K,Jesse Luong,0,1,1
+David K,John C,0,1,1
+David K,Kelvin,1,0,1
+David K,Kian,0,1,1
+David K,Luis,0,1,1
+David K,Marco,0,1,1
+David K,Mark,1,0,1
+David K,Mike,1,0,1
+David K,Rob,0,1,1
+David K,Todd,1,0,1
+David K,Walski,1,0,1
+David O,Grace,1,0,1
+David O,Hamzah,1,0,1
+David O,John C,0,1,1
+David O,John K,1,0,1
+David O,Ken,1,0,1
+David O,Luis,1,0,1
+David O,Matt Y,0,1,1
+David O,Patrick H,1,0,1
+David O,Patrick P,1,0,1
+David O,Tony,0,1,1
+David O,Walski,0,1,1
+David O,Wesley,0,1,1
+David O,Zoe,1,0,1
+Eric K,Hamzah,1,0,1
+Eric K,Karen,0,1,1
+Eric K,Kian,1,0,1
+Eric K,Luis,0,1,1
+Eric K,Mark,1,0,1
+Eric K,Maxime,1,0,1
+Eric K,Mike,1,0,1
+Eric K,Nick C,1,0,1
+Eric K,Reece,1,0,1
+Eric K,Todd,0,1,1
+Eric K,Vincent V,0,1,1
+Ethan,Grant,0,1,1
+Ethan,Hamzah,1,0,1
+Ethan,Jackson,0,1,1
+Ethan,Jacob,1,0,1
+Ethan,Mike,0,1,1
+Ethan,Nathan,0,1,1
+Ethan,Peter,1,0,1
+Ethan,Tony,1,0,1
+Ethan,Zoe,0,1,1
+Felix,Hamzah,0,1,1
+Felix,John C,1,0,1
+Felix,Kent,0,1,1
+Felix,Nick C,0,1,1
+Felix,Simon,0,1,1
+Frank,Matt H,0,1,1
+Frank,Stephen,1,0,1
+Frank,Tony,0,1,1
+Frank,Will,1,0,1
+Frank,Zane,0,1,1
+Gavin,Kevin S,1,0,1
+Gavin,Marco,0,1,1
+Gavin,Simon,0,1,1
+Gavin,Stephen,0,1,1
+Gavin,Vincent V,0,1,1
+Gavin,Zoe,1,0,1
+Grace,Jacob,0,1,1
+Grace,Jim,0,1,1
+Grace,Juwan,1,0,1
+Grace,Luke,0,1,1
+Grace,Matt Y,0,1,1
+Grace,Nick C,1,0,1
+Grace,Nick D,1,0,1
+Grace,Stephen,0,1,1
+Grace,Tony,1,0,1
+Grace L,Noah,0,1,1
+Grace L,Thana,1,0,1
+Grace L,Travis,1,0,1
+Grant,Jackson,0,1,1
+Grant,Jacob,0,1,1
+Grant,Luke,1,0,1
+Grant,Mike,0,1,1
+Grant,Nick D,0,1,1
+Grant,Patrick H,1,0,1
+Grant,Simon,1,0,1
+Grant,Stephen,0,1,1
+Grant,Zane,0,1,1
+Hamzah,Kevin S,0,1,1
+Hamzah,Nathan,0,1,1
+Hamzah,Nick D,1,0,1
+Hamzah,Simon,1,0,1
+Hamzah,Sonny L,0,1,1
+Hamzah,Travis,1,0,1
+Hamzah,Zoe,1,0,1
+Ivan,Noah,0,1,1
+Jack,Simon,0,1,1
+Jack,Thana,0,1,1
+Jackson,John C,0,1,1
+Jackson,Matt L,1,0,1
+Jackson,Nick C,0,1,1
+Jackson,Wesley,1,0,1
+Jackson,Winston,0,1,1
+Jacob,Jim,1,0,1
+Jacob,Marco,0,1,1
+Jacob,Simon,0,1,1
+Jacob,Thana,0,1,1
+Jacob,Travis,1,0,1
+Jacob,Walski,1,0,1
+Jacob,Zane,0,1,1
+Jesse Luong,Matt Y,1,0,1
+Jesse Luong,Winston,1,0,1
+Jesse Luong,Zoe,0,1,1
+Jim,Juwan,1,0,1
+Jim,Kent,0,1,1
+Jim,Mark,1,0,1
+Jim,Reece,1,0,1
+Jim,Stephen,1,0,1
+John C,Kevin S,0,1,1
+John C,Mike,0,1,1
+John C,Nathan,0,1,1
+John C,Tony,1,0,1
+John C,Wesley,1,0,1
+John K,Matt H,1,0,1
+Juwan,Luke,0,1,1
+Juwan,Nick C,0,1,1
+Juwan,Stephen,1,0,1
+Juwan,Zane,0,1,1
+Karen,Tony,1,0,1
+Kelvin,Nathan,0,1,1
+Ken,Nick D,0,1,1
+Ken,Simon,0,1,1
+Kent,Kian,0,1,1
+Kent,Luke,1,0,1
+Kent,Simon,0,1,1
+Kent,Zoe,1,0,1
+Kevin S,Mike,0,1,1
+Kevin S,Nathan,0,1,1
+Kevin S,Noah,1,0,1
+Kevin S,Tony,0,1,1
+Kevin S,Travis,1,0,1
+Kian,Matt Y,0,1,1
+Kian,Nathan,1,0,1
+Kian,Todd,1,0,1
+Luis,Matt Y,1,0,1
+Luis,Mike,1,0,1
+Luis,Rob,0,1,1
+Luis,Simon,1,0,1
+Luis,Sonny L,1,0,1
+Luis,Tony,1,0,1
+Luis,Wesley,1,0,1
+Luis,Zane,0,1,1
+Luke,Matt Y,0,1,1
+Luke,Nick C,1,0,1
+Luke,Nick D,0,1,1
+Luke,Todd,0,1,1
+Luke,Trung,0,1,1
+Luke,Winston,1,0,1
+Luke,Zoe,1,0,1
+Marco,Nick D,0,1,1
+Marco,Patrick H,0,1,1
+Marco,Patrick P,0,1,1
+Marco,Rich,1,0,1
+Mark,Nathan,0,1,1
+Mark,Noah,0,1,1
+Mark,Travis,0,1,1
+Matt H,Nathan,0,1,1
+Matt H,Patrick H,0,1,1
+Matt H,Patrick P,0,1,1
+Matt H,Zane,0,1,1
+Matt L,Simon,0,1,1
+Matt L,Stephen,0,1,1
+Matt L,Thana,1,0,1
+Matt L,Tony,1,0,1
+Matt L,Travis,0,1,1
+Matt L,Wesley,0,1,1
+Matt Y,Reece,1,0,1
+Matt Y,Travis,1,0,1
+Matt Y,Wesley,1,0,1
+Matt Y,Zane,1,0,1
+Maxime,Simon,1,0,1
+Mike,Nick D,0,1,1
+Mike,Noah,0,1,1
+Mike,Simon,0,1,1
+Mike,Stephen,0,1,1
+Mike,Tony,0,1,1
+Mike,Walski,1,0,1
+Nathan,Reece,1,0,1
+Nathan,Ryan S,1,0,1
+Nathan,Vincent V,0,1,1
+Nick C,Stephen,0,1,1
+Nick C,Travis,0,1,1
+Nick D,Sonny L,1,0,1
+Nick D,Travis,1,0,1
+Nick D,Wesley,1,0,1
+Nick D,Will,0,1,1
+Nick D,Zane,0,1,1
+Nick D,Zoe,1,0,1
+Noah,Patrick H,1,0,1
+Noah,Patrick P,1,0,1
+Noah,Vinnie,1,0,1
+Noah,Winston,1,0,1
+Parker,Patrick H,0,1,1
+Parker,Patrick P,1,0,1
+Parker,Simon,1,0,1
+Parker,Thana,0,1,1
+Parker,Walski,1,0,1
+Patrick H,Patrick P,0,1,1
+Patrick H,Rob,0,1,1
+Patrick H,Sonny L,0,1,1
+Patrick H,Thana,1,0,1
+Patrick H,Tony,0,1,1
+Patrick H,Travis,1,0,1
+Patrick P,Stephen,1,0,1
+Patrick P,Thana,1,0,1
+Patrick P,Tony,1,0,1
+Patrick P,Will,0,1,1
+PlaceHolderA,PlaceHolderB,1,0,1
+Reece,Thana,1,0,1
+Rich,Walski,0,1,1
+Rich,Will,0,1,1
+Rob,Simon,1,0,1
+Ryan S,Simon,1,0,1
+Simon,Sonny J,1,0,1
+Simon,Stephen,0,1,1
+Simon,Todd,1,0,1
+Simon,Tony,0,1,1
+Simon,Will,0,1,1
+Simon,Winston,0,1,1
+Simon,Zane,1,0,1
+Simon,Zoe,1,0,1
+Sonny L,Trung,0,1,1
+Sonny L,Walski,1,0,1
+Sonny L,Wesley,1,0,1
+Stephen,Todd,1,0,1
+Stephen,Will,1,0,1
+Thana,Zoe,0,1,1
+Travis,Walski,0,1,1
+Travis,Wesley,1,0,1
+Walski,Zane,1,0,1
+Will,Zane,1,0,1

@@ -6,7 +6,7 @@
 1,2,Dimir,Zane
 0,2,Rakdos,Sonny
 0,2,Naya,Evan K
-2,0,Rakdos,Matt
+2,0,Rakdos,Matt Y
 2,0,Abzan,Tony
 2,1,Azorius,Brian H
 2,1,Selesnya,Chris A
@@ -21,8 +21,8 @@
 0,1,5c,Simon
 0,1,Izzet,Michael D
 0,1,Sultai,John K
-0,1,Rakdos,Matt
-1,0,Mardu,Matt
+0,1,Rakdos,Matt Y
+1,0,Mardu,Matt Y
 2,0,Selesnya,Juwan
 2,1,Gruul,Nick R
 1,1,Azorius,Chris A
@@ -37,10 +37,10 @@
 1,1,Dimir,Simon
 1,1,Rakdos,Kian
 1,1,Rakdos,Andrew D
-0,2,Temur,Matt
+0,2,Temur,Matt Y
 0,2,Simic,Jacob
 0,2,Selesnya,Stephen
-2,0,Naya,Matt
+2,0,Naya,Matt Y
 2,0,Esper,Adam
 1,1,Sultai,Alan
 1,1,Orzhov,Tony
@@ -54,14 +54,14 @@
 1,1,4c no red,Adam
 1,1,Selesnya,Eric
 1,1,Dimir,Noah
-0,2,4c no green,Matt
+0,2,4c no green,Matt Y
 0,2,Rakdos,Jesse
 2,0,Rakdos,Simon
 2,0,Azorius,Eric
 1,1,Bant,Tony
 1,1,Boros,Luca
 1,1,Azorius,Bradley
-1,1,4c no red,Matt
+1,1,4c no red,Matt Y
 0,2,Orzhov,Alan
 0,2,Rakdos,Nico
 2,0,Rakdos,Angga
@@ -69,7 +69,7 @@
 1,1,Boros,John C
 1,1,Simic,Juwan
 1,1,5c,Alan
-1,1,Selesnya,Matt
+1,1,Selesnya,Matt Y
 0,2,Izzet,Nick D
 0,2,Azorius,Travis
 2,0,Rakdos,Matt Y
@@ -78,7 +78,7 @@
 1,1,Sultai,Adam
 1,1,Azorius,Collin
 1,1,Dimir,Thana
-0,2,Azorius,Matt H
+0,2,Azorius,Matt Y H
 0,2,Izzet,Clayton
 2,0,Dimir,Clayton
 1,0,Dimir,Tony

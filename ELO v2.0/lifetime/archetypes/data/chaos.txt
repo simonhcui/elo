@@ -1,0 +1,58 @@
+2,0,4c no black,Sonny
+2,0,Selesnya,Stephen
+1,1,Abzan,Luke
+1,1,Izzet,Chris A
+1,1,Boros,Simon
+1,1,Bant,Adam S
+0,2,Mardu,Travis
+0,2,Simic,Marco
+2,0,Naya,Stephen
+1,1,Dimir,Sonny
+1,1,Orzhov,Luke
+1,1,Bant,Hamzah
+1,1,Selesnya,Chris A
+0,2,Rakdos,Marco
+2,0,4c no red,Andrew N
+2,0,Izzet,Kevin S
+1,1,Selesnya,Will
+1,1,Gruul,Rob
+1,1,Izzet,Walski
+1,1,Azorius,Patrick P
+0,2,Mono B,Chris A
+0,2,Rakdos,Tony
+2,0,Golgari,Patrick P
+2,0,4c no green,Andrew N
+1,1,Bant,Walski
+1,1,Jund,Tony
+1,1,Orzhov,Travis
+1,1,Azorius,Kevin S
+0,2,Sultai,Rob
+0,2,Orzhov,Marco
+2,0,Boros,Chris A
+1,1,Simic,Luis
+1,1,Boros,Alberto
+1,1,Gruul,Kevin S
+1,1,Mardu,Sonny
+0,2,Grixis,Marco
+2,0,Abzan,Luis
+2,0,Azorius,Kevin S
+1,1,Temur,Alberto
+1,1,Rakdos,Chris A
+1,1,Mardu,Thana
+1,1,Boros,Stephen
+0,2,Orzhov,Marco
+0,2,Jeskai,Sonny
+2,0,Naya,Zoe
+2,0,Dimir,Jackson
+1,1,Simic,Jesse Luong
+1,1,Gruul,Thana
+1,1,Dimir,Matt L
+1,1,Esper,Daniel L
+0,2,Jund,Nick D
+0,2,Boros,Wesley
+2,0,Gruul,Nick D
+2,0,Grixis,Jackson
+1,1,Selesnya,Bradley Schlesinger
+1,1,Golgari,Zoe
+0,2,Boros,Thana
+0,2,Izzet,Jesse Luong
