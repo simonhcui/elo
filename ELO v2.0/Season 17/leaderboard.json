@@ -1,14 +1,14 @@
 [
     {
         "standing": "1",
-        "rank": "/images/rank/gold_1.jpg",
+        "rank": "/images/rank/plat_4.jpg",
         "name": "Clayton",
-        "win_percentage": "71.43%",
-        "wins_losses": "15-6",
-        "total_drafts": "10",
-        "elo": "1697",
-        "last_set": "WOE",
-        "last_date": "12-22-2026"
+        "win_percentage": "72.73%",
+        "wins_losses": "16-6",
+        "total_drafts": "11",
+        "elo": "1796",
+        "last_set": "SOS",
+        "last_date": "12-29-2026"
     },
     {
         "standing": "2",
@@ -23,25 +23,25 @@
     },
     {
         "standing": "3",
-        "rank": "/images/rank/plat_3.jpg",
+        "rank": "/images/rank/plat_2.jpg",
         "name": "Jim",
-        "win_percentage": "64.52%",
-        "wins_losses": "20-11",
-        "total_drafts": "16",
-        "elo": "2037",
-        "last_set": "FDN",
-        "last_date": "12-22-2026"
+        "win_percentage": "65.62%",
+        "wins_losses": "21-11",
+        "total_drafts": "17",
+        "elo": "2041",
+        "last_set": "SOS",
+        "last_date": "12-29-2026"
     },
     {
         "standing": "4",
-        "rank": "/images/rank/diamond_2.jpg",
-        "name": "Noah",
-        "win_percentage": "63.04%",
-        "wins_losses": "29-17",
-        "total_drafts": "23",
-        "elo": "1458",
-        "last_set": "FDN",
-        "last_date": "12-22-2026"
+        "rank": "/images/rank/mythic.jpg",
+        "name": "Eric K",
+        "win_percentage": "62.12%",
+        "wins_losses": "41-25",
+        "total_drafts": "33",
+        "elo": "1657",
+        "last_set": "SOS",
+        "last_date": "12-29-2026"
     },
     {
         "standing": "5",
@@ -56,14 +56,14 @@
     },
     {
         "standing": "6",
-        "rank": "/images/rank/mythic.jpg",
-        "name": "Eric K",
-        "win_percentage": "60.94%",
-        "wins_losses": "39-25",
-        "total_drafts": "32",
-        "elo": "1117",
-        "last_set": "WOE",
-        "last_date": "12-22-2026"
+        "rank": "/images/rank/diamond_4.jpg",
+        "name": "Noah",
+        "win_percentage": "60.42%",
+        "wins_losses": "29-19",
+        "total_drafts": "24",
+        "elo": "1121",
+        "last_set": "SOS",
+        "last_date": "12-29-2026"
     },
     {
         "standing": "7",
@@ -100,14 +100,14 @@
     },
     {
         "standing": "10",
-        "rank": "/images/rank/plat_2.jpg",
+        "rank": "/images/rank/plat_3.jpg",
         "name": "Thana",
-        "win_percentage": "52.24%",
-        "wins_losses": "35-32",
-        "total_drafts": "33",
-        "elo": "1520",
-        "last_set": "WOE",
-        "last_date": "12-22-2026"
+        "win_percentage": "50.72%",
+        "wins_losses": "35-34",
+        "total_drafts": "34",
+        "elo": "1270",
+        "last_set": "SOS",
+        "last_date": "12-29-2026"
     },
     {
         "standing": "11",
@@ -123,6 +123,17 @@
     {
         "standing": "12",
         "rank": "/images/rank/bronze_3.jpg",
+        "name": "Curtis",
+        "win_percentage": "50.00%",
+        "wins_losses": "5-5",
+        "total_drafts": "5",
+        "elo": "1502",
+        "last_set": "SOS",
+        "last_date": "12-29-2026"
+    },
+    {
+        "standing": "13",
+        "rank": "/images/rank/bronze_3.jpg",
         "name": "Nick D",
         "win_percentage": "50.00%",
         "wins_losses": "4-4",
@@ -132,29 +143,7 @@
         "last_date": "10-16-2026"
     },
     {
-        "standing": "13",
-        "rank": "/images/rank/bronze_3.jpg",
-        "name": "Curtis",
-        "win_percentage": "50.00%",
-        "wins_losses": "4-4",
-        "total_drafts": "4",
-        "elo": "1731",
-        "last_set": "MID",
-        "last_date": "12-11-2026"
-    },
-    {
         "standing": "14",
-        "rank": "/images/rank/bronze_2.jpg",
-        "name": "Bradley Schlesinger",
-        "win_percentage": "50.00%",
-        "wins_losses": "3-3",
-        "total_drafts": "3",
-        "elo": "1627",
-        "last_set": "WOE",
-        "last_date": "12-22-2026"
-    },
-    {
-        "standing": "15",
         "rank": "/images/rank/bronze_4.jpg",
         "name": "Felix",
         "win_percentage": "50.00%",
@@ -165,15 +154,26 @@
         "last_date": "12-19-2026"
     },
     {
-        "standing": "16",
-        "rank": "/images/rank/bronze_3.jpg",
-        "name": "An",
-        "win_percentage": "41.51%",
-        "wins_losses": "22-31",
-        "total_drafts": "26",
-        "elo": "1364",
+        "standing": "15",
+        "rank": "/images/rank/bronze_2.jpg",
+        "name": "Bradley Schlesinger",
+        "win_percentage": "50.00%",
+        "wins_losses": "3-3",
+        "total_drafts": "3",
+        "elo": "1627",
         "last_set": "WOE",
         "last_date": "12-22-2026"
+    },
+    {
+        "standing": "16",
+        "rank": "/images/rank/bronze_2.jpg",
+        "name": "An",
+        "win_percentage": "41.82%",
+        "wins_losses": "23-32",
+        "total_drafts": "27",
+        "elo": "1390",
+        "last_set": "SOS",
+        "last_date": "12-29-2026"
     },
     {
         "standing": "17",
@@ -221,6 +221,17 @@
     },
     {
         "standing": "21",
+        "rank": "/images/rank/bronze_3.jpg",
+        "name": "Luke",
+        "win_percentage": "33.33%",
+        "wins_losses": "9-18",
+        "total_drafts": "13",
+        "elo": "1459",
+        "last_set": "SOS",
+        "last_date": "12-29-2026"
+    },
+    {
+        "standing": "22",
         "rank": "/images/rank/bronze_4.jpg",
         "name": "Brian H",
         "win_percentage": "33.33%",
@@ -229,17 +240,6 @@
         "elo": "1047",
         "last_set": "TLA",
         "last_date": "10-23-2026"
-    },
-    {
-        "standing": "22",
-        "rank": "/images/rank/bronze_3.jpg",
-        "name": "Luke",
-        "win_percentage": "32.00%",
-        "wins_losses": "8-17",
-        "total_drafts": "12",
-        "elo": "1311",
-        "last_set": "FIN",
-        "last_date": "12-19-2026"
     },
     {
         "standing": "23",

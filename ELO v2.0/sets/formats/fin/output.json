@@ -1,0 +1,128 @@
+[
+    {
+        "rank": "1",
+        "archetype": "Orzhov",
+        "winrate": "69.39%",
+        "num_drafts": "24"
+    },
+    {
+        "rank": "2",
+        "archetype": "Selesnya",
+        "winrate": "62.07%",
+        "num_drafts": "15"
+    },
+    {
+        "rank": "3",
+        "archetype": "Golgari",
+        "winrate": "60.53%",
+        "num_drafts": "18"
+    },
+    {
+        "rank": "4",
+        "archetype": "Grixis",
+        "winrate": "57.69%",
+        "num_drafts": "13"
+    },
+    {
+        "rank": "5",
+        "archetype": "5c",
+        "winrate": "57.14%",
+        "num_drafts": "7"
+    },
+    {
+        "rank": "6",
+        "archetype": "Dimir",
+        "winrate": "55.17%",
+        "num_drafts": "15"
+    },
+    {
+        "rank": "7",
+        "archetype": "Bant",
+        "winrate": "53.33%",
+        "num_drafts": "7"
+    },
+    {
+        "rank": "8",
+        "archetype": "Esper",
+        "winrate": "50.00%",
+        "num_drafts": "6"
+    },
+    {
+        "rank": "9",
+        "archetype": "Abzan",
+        "winrate": "50.00%",
+        "num_drafts": "6"
+    },
+    {
+        "rank": "10",
+        "archetype": "Boros",
+        "winrate": "49.18%",
+        "num_drafts": "29"
+    },
+    {
+        "rank": "11",
+        "archetype": "Azorius",
+        "winrate": "48.39%",
+        "num_drafts": "30"
+    },
+    {
+        "rank": "12",
+        "archetype": "Temur",
+        "winrate": "46.67%",
+        "num_drafts": "7"
+    },
+    {
+        "rank": "13",
+        "archetype": "Jeskai",
+        "winrate": "46.15%",
+        "num_drafts": "6"
+    },
+    {
+        "rank": "14",
+        "archetype": "Simic",
+        "winrate": "45.45%",
+        "num_drafts": "5"
+    },
+    {
+        "rank": "15",
+        "archetype": "Izzet",
+        "winrate": "44.62%",
+        "num_drafts": "31"
+    },
+    {
+        "rank": "16",
+        "archetype": "Sultai",
+        "winrate": "44.00%",
+        "num_drafts": "24"
+    },
+    {
+        "rank": "17",
+        "archetype": "Naya",
+        "winrate": "43.75%",
+        "num_drafts": "8"
+    },
+    {
+        "rank": "18",
+        "archetype": "Rakdos",
+        "winrate": "41.67%",
+        "num_drafts": "19"
+    },
+    {
+        "rank": "19",
+        "archetype": "Gruul",
+        "winrate": "37.50%",
+        "num_drafts": "8"
+    },
+    {
+        "rank": "20",
+        "archetype": "Mardu",
+        "winrate": "30.00%",
+        "num_drafts": "5"
+    },
+    {
+        "rank": "21",
+        "archetype": "Jund",
+        "winrate": "18.18%",
+        "num_drafts": "5"
+    }
+]

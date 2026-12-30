@@ -13,13 +13,13 @@
   {
     "rank": "2",
     "name": "Clayton",
-    "win_percentage": "69.16%",
-    "wins_losses": "379-169",
-    "total_drafts": "265",
-    "glicko": "1763 ± 64",
-    "gxe": "73.15%",
-    "last_set": "WOE",
-    "last_date": "12-22-2026"
+    "win_percentage": "69.22%",
+    "wins_losses": "380-169",
+    "total_drafts": "266",
+    "glicko": "1767 ± 64",
+    "gxe": "73.48%",
+    "last_set": "SOS",
+    "last_date": "12-29-2026"
   },
   {
     "rank": "3",
@@ -46,13 +46,13 @@
   {
     "rank": "5",
     "name": "Nick D",
-    "win_percentage": "64.44%",
-    "wins_losses": "261-144",
-    "total_drafts": "188",
-    "glicko": "1676 ± 63",
-    "gxe": "66.23%",
+    "win_percentage": "64.62%",
+    "wins_losses": "263-144",
+    "total_drafts": "189",
+    "glicko": "1687 ± 63",
+    "gxe": "67.08%",
     "last_set": "Chaos",
-    "last_date": "12-22-2026"
+    "last_date": "12-29-2026"
   },
   {
     "rank": "6",
@@ -68,13 +68,13 @@
   {
     "rank": "7",
     "name": "Tony",
-    "win_percentage": "62.19%",
-    "wins_losses": "324-197",
-    "total_drafts": "260",
-    "glicko": "1653 ± 62",
-    "gxe": "64.17%",
-    "last_set": "Collin Cube",
-    "last_date": "12-17-2026"
+    "win_percentage": "62.14%",
+    "wins_losses": "325-198",
+    "total_drafts": "261",
+    "glicko": "1643 ± 62",
+    "gxe": "63.28%",
+    "last_set": "Chaos",
+    "last_date": "12-29-2026"
   },
   {
     "rank": "8",
@@ -90,13 +90,13 @@
   {
     "rank": "9",
     "name": "Matt Y",
-    "win_percentage": "60.28%",
-    "wins_losses": "299-197",
-    "total_drafts": "242",
-    "glicko": "1655 ± 62",
-    "gxe": "64.39%",
-    "last_set": "DSK",
-    "last_date": "12-22-2026"
+    "win_percentage": "60.24%",
+    "wins_losses": "300-198",
+    "total_drafts": "243",
+    "glicko": "1648 ± 62",
+    "gxe": "63.80%",
+    "last_set": "FIN",
+    "last_date": "12-29-2026"
   },
   {
     "rank": "10",
@@ -112,24 +112,24 @@
   {
     "rank": "11",
     "name": "Noah",
-    "win_percentage": "59.34%",
-    "wins_losses": "340-233",
-    "total_drafts": "281",
-    "glicko": "1664 ± 62",
-    "gxe": "65.20%",
-    "last_set": "FDN",
-    "last_date": "12-22-2026"
+    "win_percentage": "59.13%",
+    "wins_losses": "340-235",
+    "total_drafts": "282",
+    "glicko": "1640 ± 62",
+    "gxe": "63.05%",
+    "last_set": "SOS",
+    "last_date": "12-29-2026"
   },
   {
     "rank": "12",
     "name": "Eric K",
-    "win_percentage": "58.74%",
-    "wins_losses": "373-262",
-    "total_drafts": "310",
-    "glicko": "1661 ± 62",
-    "gxe": "64.86%",
-    "last_set": "WOE",
-    "last_date": "12-22-2026"
+    "win_percentage": "58.87%",
+    "wins_losses": "375-262",
+    "total_drafts": "311",
+    "glicko": "1680 ± 62",
+    "gxe": "66.50%",
+    "last_set": "SOS",
+    "last_date": "12-29-2026"
   },
   {
     "rank": "13",
@@ -145,13 +145,13 @@
   {
     "rank": "14",
     "name": "Chris A",
-    "win_percentage": "58.12%",
-    "wins_losses": "458-330",
-    "total_drafts": "385",
-    "glicko": "1577 ± 62",
-    "gxe": "57.26%",
-    "last_set": "MH2",
-    "last_date": "12-19-2026"
+    "win_percentage": "58.23%",
+    "wins_losses": "460-330",
+    "total_drafts": "386",
+    "glicko": "1592 ± 62",
+    "gxe": "58.70%",
+    "last_set": "Chaos",
+    "last_date": "12-29-2026"
   },
   {
     "rank": "15",
@@ -167,13 +167,13 @@
   {
     "rank": "16",
     "name": "Jim",
-    "win_percentage": "56.52%",
-    "wins_losses": "52-40",
-    "total_drafts": "46",
-    "glicko": "1698 ± 63",
-    "gxe": "68.04%",
-    "last_set": "FDN",
-    "last_date": "12-22-2026"
+    "win_percentage": "56.84%",
+    "wins_losses": "54-41",
+    "total_drafts": "48",
+    "glicko": "1696 ± 63",
+    "gxe": "67.86%",
+    "last_set": "FIN",
+    "last_date": "12-29-2026"
   },
   {
     "rank": "17",
@@ -332,13 +332,13 @@
   {
     "rank": "31",
     "name": "Thana",
-    "win_percentage": "45.95%",
-    "wins_losses": "238-280",
-    "total_drafts": "252",
-    "glicko": "1575 ± 63",
-    "gxe": "57.15%",
-    "last_set": "WOE",
-    "last_date": "12-22-2026"
+    "win_percentage": "45.98%",
+    "wins_losses": "240-282",
+    "total_drafts": "254",
+    "glicko": "1581 ± 62",
+    "gxe": "57.65%",
+    "last_set": "FIN",
+    "last_date": "12-29-2026"
   },
   {
     "rank": "32",
@@ -354,13 +354,13 @@
   {
     "rank": "33",
     "name": "An",
-    "win_percentage": "43.75%",
-    "wins_losses": "42-54",
-    "total_drafts": "47",
-    "glicko": "1575 ± 62",
-    "gxe": "57.10%",
-    "last_set": "WOE",
-    "last_date": "12-22-2026"
+    "win_percentage": "44.00%",
+    "wins_losses": "44-56",
+    "total_drafts": "49",
+    "glicko": "1576 ± 62",
+    "gxe": "57.24%",
+    "last_set": "FIN",
+    "last_date": "12-29-2026"
   },
   {
     "rank": "34",
@@ -387,13 +387,13 @@
   {
     "rank": "36",
     "name": "Luke",
-    "win_percentage": "39.49%",
-    "wins_losses": "154-236",
-    "total_drafts": "193",
-    "glicko": "1495 ± 63",
-    "gxe": "49.54%",
+    "win_percentage": "39.34%",
+    "wins_losses": "155-239",
+    "total_drafts": "195",
+    "glicko": "1492 ± 63",
+    "gxe": "49.26%",
     "last_set": "FIN",
-    "last_date": "12-19-2026"
+    "last_date": "12-29-2026"
   },
   {
     "rank": "37",
@@ -464,13 +464,13 @@
   {
     "rank": "43",
     "name": "Marco",
-    "win_percentage": "24.24%",
-    "wins_losses": "64-200",
-    "total_drafts": "136",
-    "glicko": "1334 ± 64",
-    "gxe": "34.63%",
+    "win_percentage": "24.44%",
+    "wins_losses": "65-201",
+    "total_drafts": "137",
+    "glicko": "1338 ± 64",
+    "gxe": "35.03%",
     "last_set": "Chaos",
-    "last_date": "12-17-2026"
+    "last_date": "12-29-2026"
   },
   {
     "rank": "44",

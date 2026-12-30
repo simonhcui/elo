@@ -56,3 +56,11 @@
 1,1,Golgari,Zoe
 0,2,Boros,Thana
 0,2,Izzet,Jesse Luong
+2,0,Bant,Nick D
+2,0,Gruul,Chris A
+1,1,Rakdos,Marco
+1,1,Sultai,Wesley
+1,1,Jeskai,Bryce
+1,1,Sultai,Tony
+0,2,Gruul,Matt L
+0,2,Azorius,Daniel L

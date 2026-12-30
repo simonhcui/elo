@@ -292,3 +292,9 @@
 1,1,Dimir,Thana
 0,2,Azorius,Simon
 0,2,Boros,David K
+2,0,Grixis,Thana
+1,1,Selesnya,Jim
+1,1,Abzan,Curtis
+1,1,Izzet,An
+1,1,Orzhov,Matt Y
+0,2,Azorius,Luke
