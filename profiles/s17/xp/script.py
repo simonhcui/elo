@@ -13,7 +13,17 @@ def level(xp):
         'Invoker': 970,
         'Sorcerer': 1280,
         'Battlemage': 1720,
-        'Archmage': 2300
+        'Archmage': 2300,
+        'Prodigy II': 2460,
+        'Apprentice II': 2520,
+        'Task Mage II': 2600,
+        'Adept II': 2700,
+        'Spellshaper II': 2840,
+        'Guildmage II': 3020,
+        'Invoker II': 3270,
+        'Sorcerer II': 3580,
+        'Battlemage II': 4020,
+        'Archmage II': 4600
     }
     
     last_threshold = 0
@@ -43,6 +53,12 @@ def experience(player):
     nick_d_s16 = 25
     daniel_l_s16 = 25
     jackson_s17 = 50
+    clayton_s17 = 125
+    jim_s17 = 50
+    eric_s17 = 25
+    sonny_s17 = 100
+    walski_s17 = 50
+    marco_s17 = 25
 
     champ_xp = {
         'nick d': 575 + nick_d_s16,
@@ -50,19 +66,19 @@ def experience(player):
         'matt y': 400 + matt_s16,
         'evan s': 225,
         'tony': 500 + tony_s16,
-        'clayton': 900 + clayton_s16,
+        'clayton': 900 + clayton_s16 + clayton_s17,
         'chris a': 425 + chris_s16,
         'alberto': 225,
         'alan': 350,
         'noah': 350 + noah_s16,
-        'eric k': 375 + eric_s16,
+        'eric k': 375 + eric_s16 + eric_s17,
         'john k': 100,
         'jacob': 300,
-        'sonny': 100,
-        'walski': 400 + walski_s16,
+        'sonny l': 100 + sonny_s17,
+        'walski': 400 + walski_s16 + walski_s17,
         'stephen': 25,
         'kevin s': 300,
-        'marco': 250 + marco_s16,
+        'marco': 250 + marco_s16 + marco_s17,
         'adam s': 75,
         'luis': 275,
         'collin': 75 + collin_s16,
@@ -73,7 +89,8 @@ def experience(player):
         'david o': david_o_s16,
         'jackson': jackson_s16,
         'daniel l': daniel_l_s16,
-        'jackson': jackson_s17
+        'jackson': jackson_s17,
+        'jim': jim_s17
     }
 
     played = False
@@ -116,8 +133,8 @@ def experience(player):
 
 def main():
     players = ['adam s', 'alan', 'alberto', 'andrew d', 'chris a', 'clayton', 'collin', 'david o', 'david k', 'daniel l', 'eric k', 'evan s', 'jackson', 'jacob', 'john k', 'juwan', 'kevin s', 'luca', 
-               'luis', 'luke', 'marco', 'matt y', 'nick d', 'noah', 'simon', 'sonny', 'stephen', 'todd', 'tony', 'travis', 'walski', 'zane', 'frank', 'thana', 'aaron', 
-               'mike', 'ana', 'david k', 'patrick h', 'nick c', 'nathan', 'grant', 'felix', 'jackson']
+               'luis', 'luke', 'marco', 'matt y', 'nick d', 'noah', 'simon', 'sonny l', 'stephen', 'todd', 'tony', 'travis', 'walski', 'zane', 'frank', 'thana', 'aaron', 
+               'mike', 'ana', 'david k', 'patrick h', 'nick c', 'nathan', 'grant', 'felix', 'jackson', 'an', 'brian h', 'jim']
     for player in players:
         experience(player)
 

@@ -2,13 +2,13 @@ adam s,1237,Invoker,267,267/310
 alan,884,Guildmage,164,164/250
 alberto,584,Spellshaper,44,44/180
 andrew d,374,Task Mage,74,74/100
-chris a,2484,Archmage,184,184/-2300
-clayton,2327,Archmage,27,27/-2300
+chris a,2491,Prodigy II,31,31/60
+clayton,2456,Archmage,156,156/160
 collin,1172,Invoker,202,202/310
 david o,647,Spellshaper,107,107/180
 david k,284,Apprentice,64,64/80
-daniel l,116,Beginner,116,-44/0
-eric k,1929,Battlemage,209,209/580
+daniel l,117,Beginner,117,-43/0
+eric k,1961,Battlemage,241,241/580
 evan s,586,Spellshaper,46,46/180
 jackson,253,Apprentice,33,33/80
 jacob,814,Guildmage,94,94/250
@@ -17,21 +17,21 @@ juwan,781,Guildmage,61,61/250
 kevin s,914,Guildmage,194,194/250
 luca,215,Prodigy,55,55/60
 luis,846,Guildmage,126,126/250
-luke,655,Spellshaper,115,115/180
-marco,653,Spellshaper,113,113/180
-matt y,1564,Sorcerer,284,284/440
-nick d,1570,Sorcerer,290,290/440
-noah,1751,Battlemage,31,31/580
+luke,660,Spellshaper,120,120/180
+marco,682,Spellshaper,142,142/180
+matt y,1568,Sorcerer,288,288/440
+nick d,1577,Sorcerer,297,297/440
+noah,1752,Battlemage,32,32/580
 simon,1351,Sorcerer,71,71/440
-sonny,107,Beginner,107,-53/0
+sonny l,934,Guildmage,214,214/250
 stephen,867,Guildmage,147,147/250
 todd,328,Task Mage,28,28/100
-tony,1832,Battlemage,112,112/580
+tony,1836,Battlemage,116,116/580
 travis,315,Task Mage,15,15/100
-walski,1424,Sorcerer,144,144/440
+walski,1474,Sorcerer,194,194/440
 zane,501,Adept,101,101/140
 frank,252,Apprentice,32,32/80
-thana,1041,Invoker,71,71/310
+thana,1049,Invoker,79,79/310
 aaron,279,Apprentice,59,59/80
 mike,191,Prodigy,31,31/60
 ana,188,Prodigy,28,28/60
@@ -42,3 +42,6 @@ nathan,1134,Invoker,164,164/310
 grant,161,Prodigy,1,1/60
 felix,178,Prodigy,18,18/60
 jackson,253,Apprentice,33,33/80
+an,181,Prodigy,21,21/60
+brian h,159,Beginner,159,-1/0
+jim,260,Apprentice,40,40/80
